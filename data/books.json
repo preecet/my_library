@@ -1,0 +1,4705 @@
+{
+  "updatedAt": "2026-12-14T15:40:00Z",
+  "platforms": {
+    "perlego": {
+      "label": "Perlego",
+      "color": "#e05a47",
+      "baseUrl": "https://www.perlego.com"
+    },
+    "everand": {
+      "label": "Everand",
+      "color": "#1e7b85",
+      "baseUrl": "https://www.everand.com"
+    },
+    "internet-archive": {
+      "label": "Internet Archive",
+      "color": "#4b5563",
+      "baseUrl": "https://archive.org"
+    }
+  },
+  "books": [
+    {
+      "id": "perlego-3424689",
+      "title": "Lonesome Dove (versione italiana)",
+      "authors": [
+        "Larry McMurtry",
+        "Margherita Emo"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3424689/lonesome-dove-versione-italiana-pdf",
+      "cover": "https://img.perlego.com/book-covers/3424689/thumbnail_9788858427354.jpg",
+      "status": "reading",
+      "shelves": [
+        "Continue Reading"
+      ],
+      "year": 2017,
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "perlego-5059204",
+      "title": "Deep Down Things",
+      "authors": [
+        "Bruce A. Schumm"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5059204/deep-down-things-the-breathtaking-beauty-of-particle-physics-pdf",
+      "cover": "https://img.perlego.com/book-covers/5059204/9780801898969_300_450.webp",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2004,
+      "addedAt": "2026-12-02",
+      "publisher": "Johns Hopkins University Press",
+      "isbn": "9780801898969",
+      "language": "English"
+    },
+    {
+      "id": "perlego-110540",
+      "title": "The Philosophy of Space and Time",
+      "authors": [
+        "Hans Reichenbach"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/110540/the-philosophy-of-space-and-time-pdf",
+      "cover": "https://img.perlego.com/book-covers/110540/9780486138039_300_450.webp",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Dover Publications",
+      "isbn": "9780486138039",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1444013",
+      "title": "Concepts of Force",
+      "authors": [
+        "Max Jammer"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1444013/concepts-of-force-pdf",
+      "cover": "https://img.perlego.com/book-covers/1444013/9780486150567_300_450.webp",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Dover Publications",
+      "isbn": "9780486150567",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4426836",
+      "title": "The Social Paradox",
+      "authors": [
+        "William von Hippel"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4426836/the-social-paradox-autonomy-connection-and-why-we-need-both-to-find-happiness-pdf",
+      "cover": "https://img.perlego.com/book-covers/4426836/9780063319271_300_450.webp",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2025,
+      "addedAt": "2026-12-02",
+      "publisher": "Harper",
+      "isbn": "9780063319271",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5235049",
+      "title": "The Hunger Game",
+      "authors": [
+        "Aimee Donnellan"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5235049/the-hunger-game-the-inside-story-of-glp1s-and-the-race-to-cure-obesity-pdf",
+      "cover": "https://img.perlego.com/book-covers/5235049/9780008719104_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2025,
+      "addedAt": "2026-12-02",
+      "publisher": "Fourth Estate",
+      "isbn": "9780008719104",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1725441",
+      "title": "Designing the Molecular World",
+      "authors": [
+        "Philip Ball",
+        "Philip De Greff Ball"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1725441/designing-the-molecular-world-chemistry-at-the-frontier-pdf",
+      "cover": "https://img.perlego.com/book-covers/1725441/9780691219394_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2020,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691219394",
+      "language": "English"
+    },
+    {
+      "id": "perlego-733764",
+      "title": "The Calculus Gallery",
+      "authors": [
+        "William Dunham"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/733764/the-calculus-gallery-masterpieces-from-newton-to-lebesgue-pdf",
+      "cover": "https://img.perlego.com/book-covers/733764/9780691184548_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2018,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691184548",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5230854",
+      "title": "The Universe Speaks in Numbers",
+      "authors": [
+        "Graham Farmelo"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5230854/the-universe-speaks-in-numbers-how-modern-maths-reveals-natures-deepest-secrets-pdf",
+      "cover": "https://img.perlego.com/book-covers/5230854/9780571321810_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2019,
+      "addedAt": "2026-12-02",
+      "publisher": "Faber & Faber",
+      "isbn": "9780571321810",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5230585",
+      "title": "The Strangest Man",
+      "authors": [
+        "Graham Farmelo"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5230585/the-strangest-man-the-hidden-life-of-paul-dirac-quantum-genius-pdf",
+      "cover": "https://img.perlego.com/book-covers/5230585/9780571250073_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2009,
+      "addedAt": "2026-12-02",
+      "publisher": "Faber & Faber",
+      "isbn": "9780571250073",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5230813",
+      "title": "Churchill's Bomb",
+      "authors": [
+        "Graham Farmelo"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5230813/churchills-bomb-pdf",
+      "cover": "https://img.perlego.com/book-covers/5230813/9780571300280_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2013,
+      "addedAt": "2026-12-02",
+      "publisher": "Faber & Faber",
+      "isbn": "9780571300280",
+      "language": "English"
+    },
+    {
+      "id": "perlego-739470",
+      "title": "Fashion, Faith, and Fantasy in the New Physics of the Universe",
+      "authors": [
+        "Roger Penrose"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/739470/fashion-faith-and-fantasy-in-the-new-physics-of-the-universe-pdf",
+      "cover": "https://img.perlego.com/book-covers/739470/9781400880287_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2016,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400880287",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4518031",
+      "title": "Fashion, Faith, and Fantasy in the New Physics of the Universe",
+      "authors": [
+        "Roger Penrose"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4518031/fashion-faith-and-fantasy-in-the-new-physics-of-the-universe-pdf",
+      "cover": "https://img.perlego.com/book-covers/4518031/9780691264318_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691264318",
+      "language": "English"
+    },
+    {
+      "id": "perlego-2699829",
+      "title": "The Cyclic Universe - A Conversation with Roger Penrose",
+      "authors": [
+        "Howard Burton"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2699829/the-cyclic-universe-a-conversation-with-roger-penrose-pdf",
+      "cover": "https://img.perlego.com/book-covers/2699829/9781771700818_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2021,
+      "addedAt": "2026-12-02",
+      "publisher": "Ideas Roadshow",
+      "isbn": "9781771700818",
+      "language": "English"
+    },
+    {
+      "id": "perlego-740789",
+      "title": "Gary Larson and The Far Side",
+      "authors": [
+        "Kerry D. Soper"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/740789/gary-larson-and-the-far-side-pdf",
+      "cover": "https://img.perlego.com/book-covers/740789/9781496817297_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2018,
+      "addedAt": "2026-12-02",
+      "publisher": "University Press of Mississippi",
+      "isbn": "9781496817297",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3576052",
+      "title": "Cloud Atlas by David Mitchell (Book Analysis)",
+      "authors": [
+        "Bright Summaries"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3576052/cloud-atlas-by-david-mitchell-book-analysis-detailed-summary-analysis-and-reading-guide-pdf",
+      "cover": "https://img.perlego.com/book-covers/3576052/9782808014700_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2019,
+      "addedAt": "2026-12-02",
+      "publisher": "BrightSummaries.com",
+      "isbn": "9782808014700",
+      "language": "English"
+    },
+    {
+      "id": "perlego-696234",
+      "title": "Trilobite! (Text Only)",
+      "authors": [
+        "Richard Fortey"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/696234/trilobite-text-only-pdf",
+      "cover": "https://img.perlego.com/book-covers/696234/9780007380060_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2010,
+      "addedAt": "2026-12-02",
+      "publisher": "Flamingo",
+      "isbn": "9780007380060",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3546029",
+      "title": "Boojums All the Way through",
+      "authors": [
+        "N. David Mermin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3546029/boojums-all-the-way-through-communicating-science-in-a-prosaic-age-pdf",
+      "cover": "https://img.perlego.com/book-covers/3546029/9780511876769_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 1990,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9780511876769",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4226833",
+      "title": "Why Quark Rhymes with Pork",
+      "authors": [
+        "N. David Mermin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4226833/why-quark-rhymes-with-pork-and-other-scientific-diversions-pdf",
+      "cover": "https://img.perlego.com/book-covers/4226833/9781316474198_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2025,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781316474198",
+      "language": "English"
+    },
+    {
+      "id": "perlego-734379",
+      "title": "It's About Time",
+      "authors": [
+        "N. David Mermin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/734379/its-about-time-understanding-einsteins-relativity-pdf",
+      "cover": "https://img.perlego.com/book-covers/734379/9781400830848_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2009,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400830848",
+      "language": "English"
+    },
+    {
+      "id": "perlego-852688",
+      "title": "Modern Differential Geometry for Physicists",
+      "authors": [
+        "Chris J Isham"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/852688/modern-differential-geometry-for-physicists-pdf",
+      "cover": "https://img.perlego.com/book-covers/852688/9789813102965_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 1999,
+      "addedAt": "2026-12-02",
+      "publisher": "WSPC",
+      "isbn": "9789813102965",
+      "language": "English"
+    },
+    {
+      "id": "perlego-950124",
+      "title": "How to Predict the Unpredictable",
+      "authors": [
+        "William Poundstone"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/950124/how-to-predict-the-unpredictable-the-art-of-outsmarting-almost-everybody-pdf",
+      "cover": "https://img.perlego.com/book-covers/950124/9781780744087_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2014,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9781780744087",
+      "language": "English"
+    },
+    {
+      "id": "perlego-2569831",
+      "title": "How Do You Fight a Horse-Sized Duck?",
+      "authors": [
+        "William Poundstone"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2569831/how-do-you-fight-a-horsesized-duck-and-other-perplexing-puzzles-from-the-toughest-interviews-in-the-world-pdf",
+      "cover": "https://img.perlego.com/book-covers/2569831/9780861540082_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2021,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9780861540082",
+      "language": "English"
+    },
+    {
+      "id": "perlego-950616",
+      "title": "Head in the Cloud",
+      "authors": [
+        "William Poundstone"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/950616/head-in-the-cloud-dispatches-from-a-postfact-world-pdf",
+      "cover": "https://img.perlego.com/book-covers/950616/9781786072856_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2017,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9781786072856",
+      "language": "English"
+    },
+    {
+      "id": "perlego-950189",
+      "title": "How to Predict Everything",
+      "authors": [
+        "William Poundstone"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/950189/how-to-predict-everything-the-formula-transforming-what-we-know-about-life-and-the-universe-pdf",
+      "cover": "https://img.perlego.com/book-covers/950189/9781786075727_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2019,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9781786075727",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1442204",
+      "title": "Priceless",
+      "authors": [
+        "William Poundstone"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1442204/priceless-the-hidden-psychology-of-value-pdf",
+      "cover": "https://img.perlego.com/book-covers/1442204/9781780740331_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2011,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9781780740331",
+      "language": "English"
+    },
+    {
+      "id": "perlego-950089",
+      "title": "Are You Smart Enough to Work at Google?",
+      "authors": [
+        "William Poundstone"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/950089/are-you-smart-enough-to-work-at-google-fiendish-interview-questions-and-puzzles-from-the-worlds-top-companies-pdf",
+      "cover": "https://img.perlego.com/book-covers/950089/9781780740751_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9781780740751",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4189381",
+      "title": "Earth",
+      "authors": [
+        "Chris Packham",
+        "Andrew Cohen"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4189381/earth-over-4-billion-years-in-the-making-pdf",
+      "cover": "https://img.perlego.com/book-covers/4189381/9780008654580_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2023,
+      "addedAt": "2026-12-02",
+      "publisher": "William Collins",
+      "isbn": "9780008654580",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1148101",
+      "title": "Time and Chance",
+      "authors": [
+        "David Z Albert",
+        "David Z. ALBERT"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1148101/time-and-chance-pdf",
+      "cover": "https://img.perlego.com/book-covers/1148101/9780674020139_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2009,
+      "addedAt": "2026-12-02",
+      "publisher": "Harvard University Press",
+      "isbn": "9780674020139",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5529147",
+      "title": "A Guess at the Riddle",
+      "authors": [
+        "David Z Albert"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5529147/a-guess-at-the-riddle-essays-on-the-physical-underpinnings-of-quantum-mechanics-pdf",
+      "cover": "https://img.perlego.com/book-covers/5529147/9780674294820_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2023,
+      "addedAt": "2026-12-02",
+      "publisher": "Harvard University Press",
+      "isbn": "9780674294820",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1147572",
+      "title": "After Physics",
+      "authors": [
+        "David Z Albert",
+        "David Z. Albert"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1147572/after-physics-pdf",
+      "cover": "https://img.perlego.com/book-covers/1147572/9780674735507_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "Harvard University Press",
+      "isbn": "9780674735507",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3575883",
+      "title": "Kafka on the Shore by Haruki Murakami (Book Analysis)",
+      "authors": [
+        "Bright Summaries"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3575883/kafka-on-the-shore-by-haruki-murakami-book-analysis-detailed-summary-analysis-and-reading-guide-pdf",
+      "cover": "https://img.perlego.com/book-covers/3575883/9782808018630_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2019,
+      "addedAt": "2026-12-02",
+      "publisher": "BrightSummaries.com",
+      "isbn": "9782808018630",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4219516",
+      "title": "Complexity and the Arrow of Time",
+      "authors": [
+        "Charles H. Lineweaver",
+        "Paul C. W. Davies",
+        "Michael Ruse"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4219516/complexity-and-the-arrow-of-time-pdf",
+      "cover": "https://img.perlego.com/book-covers/4219516/9781107273269_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2013,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781107273269",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4220347",
+      "title": "From Matter to Life",
+      "authors": [
+        "Sara Imari Walker",
+        "Paul C. W. Davies",
+        "George F. R. Ellis"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4220347/from-matter-to-life-information-and-causality-pdf",
+      "cover": "https://img.perlego.com/book-covers/4220347/9781108116862_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2017,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781108116862",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1612460",
+      "title": "Quantum Mechanics, Second edition",
+      "authors": [
+        "Paul C.W. Davies",
+        "David S. Betts"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1612460/quantum-mechanics-second-edition-pdf",
+      "cover": "https://img.perlego.com/book-covers/1612460/9781351420402_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2018,
+      "addedAt": "2026-12-02",
+      "publisher": "CRC Press",
+      "isbn": "9781351420402",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4225336",
+      "title": "Information and the Nature of Reality",
+      "authors": [
+        "Paul Davies",
+        "Niels Henrik Gregersen"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4225336/information-and-the-nature-of-reality-from-physics-to-metaphysics-pdf",
+      "cover": "https://img.perlego.com/book-covers/4225336/9781139899857_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2014,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781139899857",
+      "language": "English"
+    },
+    {
+      "id": "perlego-2787103",
+      "title": "Cosmic Blueprint",
+      "authors": [
+        "Paul Davies"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2787103/cosmic-blueprint-new-discoveries-in-natures-ability-to-order-universe-pdf",
+      "cover": "https://img.perlego.com/book-covers/2787103/9781599470306_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2004,
+      "addedAt": "2026-12-02",
+      "publisher": "Templeton Press",
+      "isbn": "9781599470306",
+      "language": "English"
+    },
+    {
+      "id": "perlego-592604",
+      "title": "Professor at Large",
+      "authors": [
+        "John Cleese"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/592604/professor-at-large-the-cornell-years-pdf",
+      "cover": "https://img.perlego.com/book-covers/592604/9781501716591_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2018,
+      "addedAt": "2026-12-02",
+      "publisher": "Cornell University Press",
+      "isbn": "9781501716591",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1709373",
+      "title": "The Last Stargazers",
+      "authors": [
+        "Emily Levesque"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1709373/the-last-stargazers-the-enduring-story-of-astronomys-vanishing-explorers-pdf",
+      "cover": "https://img.perlego.com/book-covers/1709373/9781786078247_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2020,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9781786078247",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4230317",
+      "title": "Cosmology",
+      "authors": [
+        "Daniel Baumann"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4230317/cosmology-pdf",
+      "cover": "https://img.perlego.com/book-covers/4230317/9781108952279_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781108952279",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5537756",
+      "title": "A Pocket History of Human Evolution",
+      "authors": [
+        "Silvana Condemi",
+        "François Savatier"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5537756/a-pocket-history-of-human-evolution-how-we-became-sapiens-pdf",
+      "cover": "https://img.perlego.com/book-covers/5537756/9781615196050_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2019,
+      "addedAt": "2026-12-02",
+      "publisher": "The Experiment",
+      "isbn": "9781615196050",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3286884",
+      "title": "Seven Modern Plagues",
+      "authors": [
+        "Mark Jerome Walters"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3286884/seven-modern-plagues-and-how-we-are-causing-them-pdf",
+      "cover": "https://img.perlego.com/book-covers/3286884/9781610914666_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2014,
+      "addedAt": "2026-12-02",
+      "publisher": "Island Press",
+      "isbn": "9781610914666",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3769557",
+      "title": "Collider",
+      "authors": [
+        "Paul Halpern"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3769557/collider-the-search-for-the-worlds-smallest-particles-pdf",
+      "cover": "https://img.perlego.com/book-covers/3769557/9780470486214_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2009,
+      "addedAt": "2026-12-02",
+      "publisher": "Trade Paper Press",
+      "isbn": "9780470486214",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3769925",
+      "title": "Edge of the Universe",
+      "authors": [
+        "Paul Halpern"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3769925/edge-of-the-universe-a-voyage-to-the-cosmic-horizon-and-beyond-pdf",
+      "cover": "https://img.perlego.com/book-covers/3769925/9781118234600_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Trade Paper Press",
+      "isbn": "9781118234600",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3769743",
+      "title": "The Great Beyond",
+      "authors": [
+        "Paul Halpern"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3769743/the-great-beyond-higher-dimensions-parallel-universes-and-the-extraordinary-search-for-a-theory-of-everything-pdf",
+      "cover": "https://img.perlego.com/book-covers/3769743/9780470325322_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2008,
+      "addedAt": "2026-12-02",
+      "publisher": "Trade Paper Press",
+      "isbn": "9780470325322",
+      "language": "English"
+    },
+    {
+      "id": "perlego-852259",
+      "title": "Birds and Frogs",
+      "authors": [
+        "Freeman J Dyson"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/852259/birds-and-frogs-selected-papers-of-freeman-dyson-19902014-pdf",
+      "cover": "https://img.perlego.com/book-covers/852259/9789814602884_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "WSPC",
+      "isbn": "9789814602884",
+      "language": "English"
+    },
+    {
+      "id": "perlego-687636",
+      "title": "The Earth",
+      "authors": [
+        "Richard Fortey"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/687636/the-earth-an-intimate-history-text-only-pdf",
+      "cover": "https://img.perlego.com/book-covers/687636/9780007373338_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2010,
+      "addedAt": "2026-12-02",
+      "publisher": "HarperCollins",
+      "isbn": "9780007373338",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1250267",
+      "title": "Alien Oceans",
+      "authors": [
+        "Kevin Hand"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1250267/alien-oceans-the-search-for-life-in-the-depths-of-space-pdf",
+      "cover": "https://img.perlego.com/book-covers/1250267/9780691189642_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2020,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691189642",
+      "language": "English"
+    },
+    {
+      "id": "perlego-847059",
+      "title": "More And Different: Notes From A Thoughtful Curmudgeon",
+      "authors": [
+        "Philip W Anderson"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/847059/more-and-different-notes-from-a-thoughtful-curmudgeon-notes-from-a-thoughtful-curmudgeon-pdf",
+      "cover": "https://img.perlego.com/book-covers/847059/9789814350143_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2011,
+      "addedAt": "2026-12-02",
+      "publisher": "World Scientific",
+      "isbn": "9789814350143",
+      "language": "English"
+    },
+    {
+      "id": "perlego-113153",
+      "title": "Lucifer's Legacy",
+      "authors": [
+        "Frank Close"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/113153/lucifers-legacy-the-meaning-of-asymmetry-pdf",
+      "cover": "https://img.perlego.com/book-covers/113153/9780486782140_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2013,
+      "addedAt": "2026-12-02",
+      "publisher": "Dover Publications",
+      "isbn": "9780486782140",
+      "language": "English"
+    },
+    {
+      "id": "perlego-695754",
+      "title": "Crown and Country",
+      "authors": [
+        "David Starkey"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/695754/crown-and-country-a-history-of-england-through-the-monarchy-pdf",
+      "cover": "https://img.perlego.com/book-covers/695754/9780007424825_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2010,
+      "addedAt": "2026-12-02",
+      "publisher": "HarperPress",
+      "isbn": "9780007424825",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3525928",
+      "title": "Existential Physics",
+      "authors": [
+        "Sabine Hossenfelder"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3525928/existential-physics-a-scientists-guide-to-lifes-biggest-questions-pdf",
+      "cover": "https://img.perlego.com/book-covers/3525928/9781838950378_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Atlantic Books",
+      "isbn": "9781838950378",
+      "language": "English"
+    },
+    {
+      "id": "perlego-2773871",
+      "title": "Quantum Paradoxes",
+      "authors": [
+        "Yakir Aharonov",
+        "Daniel Rohrlich"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2773871/quantum-paradoxes-quantum-theory-for-the-perplexed-pdf",
+      "cover": "https://img.perlego.com/book-covers/2773871/9783527619122_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2008,
+      "addedAt": "2026-12-02",
+      "publisher": "Wiley-VCH",
+      "isbn": "9783527619122",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1605235",
+      "title": "Black Holes, Wormholes and Time Machines",
+      "authors": [
+        "Jim Al-Khalili"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1605235/black-holes-wormholes-and-time-machines-pdf",
+      "cover": "https://img.perlego.com/book-covers/1605235/9781439885604_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2016,
+      "addedAt": "2026-12-02",
+      "publisher": "CRC Press",
+      "isbn": "9781439885604",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1852980",
+      "title": "Perspectives in Computation",
+      "authors": [
+        "Robert Geroch"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1852980/perspectives-in-computation-pdf",
+      "cover": "https://img.perlego.com/book-covers/1852980/9780226288567_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2009,
+      "addedAt": "2026-12-02",
+      "publisher": "University of Chicago Press",
+      "isbn": "9780226288567",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1853066",
+      "title": "Mathematical Physics",
+      "authors": [
+        "Robert Geroch"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1853066/mathematical-physics-pdf",
+      "cover": "https://img.perlego.com/book-covers/1853066/9780226223063_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "University of Chicago Press",
+      "isbn": "9780226223063",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1852855",
+      "title": "General Relativity from A to B",
+      "authors": [
+        "Robert Geroch"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1852855/general-relativity-from-a-to-b-pdf",
+      "cover": "https://img.perlego.com/book-covers/1852855/9780226190792_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2013,
+      "addedAt": "2026-12-02",
+      "publisher": "University of Chicago Press",
+      "isbn": "9780226190792",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4223741",
+      "title": "Quantum Field Theory and the Standard Model",
+      "authors": [
+        "Matthew D. Schwartz"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4223741/quantum-field-theory-and-the-standard-model-pdf",
+      "cover": "https://img.perlego.com/book-covers/4223741/9781108980388_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2013,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781108980388",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3188401",
+      "title": "Infinity in the Palm of Your Hand",
+      "authors": [
+        "Marcus Chown"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3188401/infinity-in-the-palm-of-your-hand-fifty-wonders-that-reveal-an-extraordinary-universe-pdf",
+      "cover": "https://img.perlego.com/book-covers/3188401/9781782439509_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2018,
+      "addedAt": "2026-12-02",
+      "publisher": "Michael O'Mara",
+      "isbn": "9781782439509",
+      "language": "English"
+    },
+    {
+      "id": "perlego-854720",
+      "title": "From Quarks to Pions",
+      "authors": [
+        "Michael Creutz"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/854720/from-quarks-to-pions-chiral-symmetry-and-confinement-pdf",
+      "cover": "https://img.perlego.com/book-covers/854720/9789813229259_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2018,
+      "addedAt": "2026-12-02",
+      "publisher": "WSPC",
+      "isbn": "9789813229259",
+      "language": "English"
+    },
+    {
+      "id": "perlego-851791",
+      "title": "50 Years of Quarks",
+      "authors": [
+        "Harald Fritzsch",
+        "Murray Gell-Mann"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/851791/50-years-of-quarks-pdf",
+      "cover": "https://img.perlego.com/book-covers/851791/9789814618120_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "WSPC",
+      "isbn": "9789814618120",
+      "language": "English"
+    },
+    {
+      "id": "perlego-849817",
+      "title": "Facts And Mysteries In Elementary Particle Physics",
+      "authors": [
+        "Martinus J G Veltman"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/849817/facts-and-mysteries-in-elementary-particle-physics-pdf",
+      "cover": "https://img.perlego.com/book-covers/849817/9789812563026_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2003,
+      "addedAt": "2026-12-02",
+      "publisher": "World Scientific",
+      "isbn": "9789812563026",
+      "language": "English"
+    },
+    {
+      "id": "perlego-854531",
+      "title": "Facts and Mysteries in Elementary Particle Physics",
+      "authors": [
+        "Martinus J G Veltman"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/854531/facts-and-mysteries-in-elementary-particle-physics-pdf",
+      "cover": "https://img.perlego.com/book-covers/854531/9789813237070_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2018,
+      "addedAt": "2026-12-02",
+      "publisher": "WSPC",
+      "isbn": "9789813237070",
+      "language": "English"
+    },
+    {
+      "id": "perlego-850374",
+      "title": "Fundamental Forces Of Nature: The Story Of Gauge Fields",
+      "authors": [
+        "Kerson Huang"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/850374/fundamental-forces-of-nature-the-story-of-gauge-fields-the-story-of-gauge-fields-pdf",
+      "cover": "https://img.perlego.com/book-covers/850374/9789812770714_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2007,
+      "addedAt": "2026-12-02",
+      "publisher": "World Scientific",
+      "isbn": "9789812770714",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5460818",
+      "title": "LLM and Generative AI",
+      "authors": [
+        "Kerrie Holley"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5460818/llm-and-generative-ai-navigating-the-generative-age-of-llms-agentic-ai-and-compound-systems-english-edition-pdf",
+      "cover": "https://img.perlego.com/book-covers/5460818/9789365898682_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2026,
+      "addedAt": "2026-12-02",
+      "publisher": "BPB Publications",
+      "isbn": "9789365898682",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3898655",
+      "title": "Fry's Ties",
+      "authors": [
+        "Stephen Fry"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3898655/frys-ties-the-life-and-times-of-a-tie-collection-pdf",
+      "cover": "https://img.perlego.com/book-covers/3898655/9781797222929_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2023,
+      "addedAt": "2026-12-02",
+      "publisher": "Chronicle Books LLC",
+      "isbn": "9781797222929",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3523238",
+      "title": "The Importance of Being Interested",
+      "authors": [
+        "Robin Ince"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3523238/the-importance-of-being-interested-adventures-in-scientific-curiosity-pdf",
+      "cover": "https://img.perlego.com/book-covers/3523238/9781786492630_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2021,
+      "addedAt": "2026-12-02",
+      "publisher": "Atlantic Books",
+      "isbn": "9781786492630",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4224406",
+      "title": "Einstein's Mirror",
+      "authors": [
+        "Tony Hey",
+        "Patrick Walters"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4224406/einsteins-mirror-pdf",
+      "cover": "https://img.perlego.com/book-covers/4224406/9781139334631_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 1997,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781139334631",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3856761",
+      "title": "Feynman Lectures on Computation",
+      "authors": [
+        "Tony Hey"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3856761/feynman-lectures-on-computation-anniversary-edition-pdf",
+      "cover": "https://img.perlego.com/book-covers/3856761/9781000855746_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2023,
+      "addedAt": "2026-12-02",
+      "publisher": "CRC Press",
+      "isbn": "9781000855746",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4225773",
+      "title": "The Computing Universe",
+      "authors": [
+        "Tony Hey",
+        "Gyuri Pápay"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4225773/the-computing-universe-a-journey-through-a-revolution-pdf",
+      "cover": "https://img.perlego.com/book-covers/4225773/9781316121047_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2014,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781316121047",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4219627",
+      "title": "Quantum Computing since Democritus",
+      "authors": [
+        "Scott Aaronson"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4219627/quantum-computing-since-democritus-pdf",
+      "cover": "https://img.perlego.com/book-covers/4219627/9781107302105_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2013,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781107302105",
+      "language": "English"
+    },
+    {
+      "id": "perlego-569642",
+      "title": "30-Second Theories",
+      "authors": [
+        "Martin Rees",
+        "Paul Parsons",
+        "Susan Blackmore"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/569642/30second-theories-the-50-most-thoughtprovoking-theories-in-science-pdf",
+      "cover": "https://img.perlego.com/book-covers/569642/9781848314528_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2010,
+      "addedAt": "2026-12-02",
+      "publisher": "Icon Books",
+      "isbn": "9781848314528",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3707730",
+      "title": "From Here to Infinity",
+      "authors": [
+        "Martin Rees"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3707730/from-here-to-infinity-scientific-horizons-pdf",
+      "cover": "https://img.perlego.com/book-covers/3707730/9781847657503_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2011,
+      "addedAt": "2026-12-02",
+      "publisher": "Profile Books",
+      "isbn": "9781847657503",
+      "language": "English"
+    },
+    {
+      "id": "perlego-740047",
+      "title": "Our Cosmic Habitat",
+      "authors": [
+        "Martin Rees"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/740047/our-cosmic-habitat-new-edition-pdf",
+      "cover": "https://img.perlego.com/book-covers/740047/9781400888986_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2017,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400888986",
+      "language": "English"
+    },
+    {
+      "id": "perlego-2489838",
+      "title": "On the Future",
+      "authors": [
+        "Martin Rees"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2489838/on-the-future-prospects-for-humanity-pdf",
+      "cover": "https://img.perlego.com/book-covers/2489838/9780691231051_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2021,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691231051",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3286086",
+      "title": "The End of Astronauts",
+      "authors": [
+        "Donald Goldsmith",
+        "Martin Rees"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3286086/the-end-of-astronauts-why-robots-are-the-future-of-exploration-pdf",
+      "cover": "https://img.perlego.com/book-covers/3286086/9780674276215_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Belknap Press",
+      "isbn": "9780674276215",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3724785",
+      "title": "If Science is to Save Us",
+      "authors": [
+        "Martin Rees"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3724785/if-science-is-to-save-us-pdf",
+      "cover": "https://img.perlego.com/book-covers/3724785/9781509554218_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Polity",
+      "isbn": "9781509554218",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4223590",
+      "title": "Gravity's Fatal Attraction",
+      "authors": [
+        "Mitchell Begelman",
+        "Martin Rees"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4223590/gravitys-fatal-attraction-black-holes-in-the-universe-pdf",
+      "cover": "https://img.perlego.com/book-covers/4223590/9781108874922_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2020,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781108874922",
+      "language": "English"
+    },
+    {
+      "id": "perlego-850494",
+      "title": "Legacy Of Albert Einstein, The: A Collection Of Essays In Celebration Of The Year Of Physics",
+      "authors": [
+        "Spenta R Wadia"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/850494/legacy-of-albert-einstein-the-a-collection-of-essays-in-celebration-of-the-year-of-physics-a-collection-of-essays-in-celebration-of-the-year-of-physics-pdf",
+      "cover": "https://img.perlego.com/book-covers/850494/9789812772718_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2006,
+      "addedAt": "2026-12-02",
+      "publisher": "World Scientific",
+      "isbn": "9789812772718",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1628034",
+      "title": "The Standard Model and Beyond",
+      "authors": [
+        "Paul Langacker"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1628034/the-standard-model-and-beyond-pdf",
+      "cover": "https://img.perlego.com/book-covers/1628034/9781498763240_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2017,
+      "addedAt": "2026-12-02",
+      "publisher": "CRC Press",
+      "isbn": "9781498763240",
+      "language": "English"
+    },
+    {
+      "id": "perlego-845785",
+      "title": "Neutrinos In Physics And Astrophysics From: 10-33 To 10+28 Cm (Tasi 1998)",
+      "authors": [
+        "Paul G Langacker"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/845785/neutrinos-in-physics-and-astrophysics-from-1033-to-1028-cm-tasi-1998-from-1033-to-1028-cm-pdf",
+      "cover": "https://img.perlego.com/book-covers/845785/9789812813497_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2000,
+      "addedAt": "2026-12-02",
+      "publisher": "World Scientific",
+      "isbn": "9789812813497",
+      "language": "English"
+    },
+    {
+      "id": "perlego-739800",
+      "title": "Can the Laws of Physics Be Unified?",
+      "authors": [
+        "Paul Langacker"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/739800/can-the-laws-of-physics-be-unified-pdf",
+      "cover": "https://img.perlego.com/book-covers/739800/9781400885503_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2017,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400885503",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5170073",
+      "title": "Gravity's Kiss",
+      "authors": [
+        "Harry Collins"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5170073/gravitys-kiss-the-detection-of-gravitational-waves-pdf",
+      "cover": "https://img.perlego.com/book-covers/5170073/9780262340052_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2017,
+      "addedAt": "2026-12-02",
+      "publisher": "The MIT Press",
+      "isbn": "9780262340052",
+      "language": "English"
+    },
+    {
+      "id": "perlego-775160",
+      "title": "The Poetics of the Everyday",
+      "authors": [
+        "Siobhan Phillips"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/775160/the-poetics-of-the-everyday-creative-repetition-in-modern-american-verse-pdf",
+      "cover": "https://img.perlego.com/book-covers/775160/9780231520294_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2009,
+      "addedAt": "2026-12-02",
+      "publisher": "Columbia University Press",
+      "isbn": "9780231520294",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4530690",
+      "title": "Genius at Play",
+      "authors": [
+        "Siobhan Roberts"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4530690/genius-at-play-the-curious-mind-of-john-horton-conway-pdf",
+      "cover": "https://img.perlego.com/book-covers/4530690/9780691267517_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691267517",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4541183",
+      "title": "The Man Who Saved Geometry",
+      "authors": [
+        "Siobhan Roberts"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4541183/the-man-who-saved-geometry-the-multidimensional-mind-of-donald-coxeter-pdf",
+      "cover": "https://img.perlego.com/book-covers/4541183/9780691264752_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691264752",
+      "language": "English"
+    },
+    {
+      "id": "perlego-738705",
+      "title": "The Cosmic Web",
+      "authors": [
+        "J. Richard Gott"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/738705/the-cosmic-web-mysterious-architecture-of-the-universe-pdf",
+      "cover": "https://img.perlego.com/book-covers/738705/9781400873289_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2016,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400873289",
+      "language": "English"
+    },
+    {
+      "id": "perlego-740034",
+      "title": "Welcome to the Universe",
+      "authors": [
+        "Neil deGrasse Tyson",
+        "Michael A. Strauss",
+        "J. Richard Gott"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/740034/welcome-to-the-universe-the-problem-book-pdf",
+      "cover": "https://img.perlego.com/book-covers/740034/9781400888993_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2017,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400888993",
+      "language": "English"
+    },
+    {
+      "id": "perlego-735452",
+      "title": "Elliptic Tales",
+      "authors": [
+        "Avner Ash",
+        "Robert Gross"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/735452/elliptic-tales-curves-counting-and-number-theory-pdf",
+      "cover": "https://img.perlego.com/book-covers/735452/9781400841714_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400841714",
+      "language": "English"
+    },
+    {
+      "id": "perlego-734995",
+      "title": "Fearless Symmetry",
+      "authors": [
+        "Avner Ash",
+        "Robert Gross"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/734995/fearless-symmetry-exposing-the-hidden-patterns-of-numbers-new-edition-pdf",
+      "cover": "https://img.perlego.com/book-covers/734995/9781400837779_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2008,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400837779",
+      "language": "English"
+    },
+    {
+      "id": "perlego-739492",
+      "title": "Summing It Up",
+      "authors": [
+        "Avner Ash",
+        "Robert Gross"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/739492/summing-it-up-from-one-plus-one-to-modern-number-theory-pdf",
+      "cover": "https://img.perlego.com/book-covers/739492/9781400880539_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2016,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400880539",
+      "language": "English"
+    },
+    {
+      "id": "perlego-736007",
+      "title": "The Cosmic Cocktail",
+      "authors": [
+        "Katherine Freese"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/736007/the-cosmic-cocktail-three-parts-dark-matter-pdf",
+      "cover": "https://img.perlego.com/book-covers/736007/9781400850075_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2014,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400850075",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1677293",
+      "title": "Anthropic Bias",
+      "authors": [
+        "Nick Bostrom"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1677293/anthropic-bias-observation-selection-effects-in-science-and-philosophy-pdf",
+      "cover": "https://img.perlego.com/book-covers/1677293/9781136710995_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2013,
+      "addedAt": "2026-12-02",
+      "publisher": "Routledge",
+      "isbn": "9781136710995",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4266169",
+      "title": "Plankton",
+      "authors": [
+        "Tom Jackson",
+        "Jennifer Parker",
+        "Andrew Hirst"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4266169/plankton-a-worldwide-guide-pdf",
+      "cover": "https://img.perlego.com/book-covers/4266169/9780691256085_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691256085",
+      "language": "English"
+    },
+    {
+      "id": "perlego-689542",
+      "title": "The Gecko’s Foot",
+      "authors": [
+        "Peter Forbes"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/689542/the-geckos-foot-how-scientists-are-taking-a-leaf-from-natures-book-pdf",
+      "cover": "https://img.perlego.com/book-covers/689542/9780007405473_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2010,
+      "addedAt": "2026-12-02",
+      "publisher": "Harper Perennial",
+      "isbn": "9780007405473",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4342321",
+      "title": "Black Holes, Wormholes and Time Machines",
+      "authors": [
+        "Jim Al-Khalili"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4342321/black-holes-wormholes-and-time-machines-pdf",
+      "cover": "https://img.perlego.com/book-covers/4342321/9781040063019_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2016,
+      "addedAt": "2026-12-02",
+      "publisher": "CRC Press",
+      "isbn": "9781040063019",
+      "language": "English"
+    },
+    {
+      "id": "perlego-2666224",
+      "title": "What the Future Looks Like",
+      "authors": [
+        "Jim Al-Khalili"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2666224/what-the-future-looks-like-scientists-predict-the-next-great-discoveries-and-reveal-how-todays-breakthroughs-are-already-shaping-our-world-pdf",
+      "cover": "https://img.perlego.com/book-covers/2666224/9781615194711_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2018,
+      "addedAt": "2026-12-02",
+      "publisher": "The Experiment",
+      "isbn": "9781615194711",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3590890",
+      "title": "Aliens",
+      "authors": [
+        "Jim Al-Khalili"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3590890/aliens-ce-que-la-science-sait-de-la-vie-dans-lunivers-pdf",
+      "cover": "https://img.perlego.com/book-covers/3590890/9782889144877_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2018,
+      "addedAt": "2026-12-02",
+      "publisher": "QUANTO",
+      "isbn": "9782889144877",
+      "language": "French"
+    },
+    {
+      "id": "perlego-2998362",
+      "title": "The Joy of Science",
+      "authors": [
+        "Jim Al-Khalili"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2998362/the-joy-of-science-pdf",
+      "cover": "https://img.perlego.com/book-covers/2998362/9780691235660_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691235660",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1131131",
+      "title": "The World According to Physics",
+      "authors": [
+        "Jim Al-Khalili"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1131131/the-world-according-to-physics-pdf",
+      "cover": "https://img.perlego.com/book-covers/1131131/9780691201672_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2020,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691201672",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3708119",
+      "title": "What's Next?",
+      "authors": [
+        "Jim Al-Khalili"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3708119/whats-next-even-scientists-cant-predict-the-future-or-can-they-pdf",
+      "cover": "https://img.perlego.com/book-covers/3708119/9781782833765_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2017,
+      "addedAt": "2026-12-02",
+      "publisher": "Profile Books",
+      "isbn": "9781782833765",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1384756",
+      "title": "The Large-Scale Structure of the Universe",
+      "authors": [
+        "P. J. E. Peebles",
+        "P. James E. Peebles"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1384756/the-largescale-structure-of-the-universe-pdf",
+      "cover": "https://img.perlego.com/book-covers/1384756/9780691206714_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2020,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691206714",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1384763",
+      "title": "Principles of Physical Cosmology",
+      "authors": [
+        "P. J. E. Peebles",
+        "P. James E. Peebles"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1384763/principles-of-physical-cosmology-pdf",
+      "cover": "https://img.perlego.com/book-covers/1384763/9780691206721_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2020,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691206721",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1320435",
+      "title": "Cosmology’s Century",
+      "authors": [
+        "P. J. E. Peebles",
+        "P. James E. Peebles"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1320435/cosmologys-century-an-inside-history-of-our-modern-understanding-of-the-universe-pdf",
+      "cover": "https://img.perlego.com/book-covers/1320435/9780691201665_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2020,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691201665",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3166445",
+      "title": "The Whole Truth",
+      "authors": [
+        "P. J. E. Peebles",
+        "P. James E. Peebles"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3166445/the-whole-truth-a-cosmologists-reflections-on-the-search-for-objective-reality-pdf",
+      "cover": "https://img.perlego.com/book-covers/3166445/9780691231365_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691231365",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5170018",
+      "title": "Deep Learning",
+      "authors": [
+        "Ian Goodfellow",
+        "Yoshua Bengio",
+        "Aaron Courville",
+        "Francis Bach"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5170018/deep-learning-pdf",
+      "cover": "https://img.perlego.com/book-covers/5170018/9780262337373_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2016,
+      "addedAt": "2026-12-02",
+      "publisher": "The MIT Press",
+      "isbn": "9780262337373",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1856853",
+      "title": "Quantum Mechanics in Hilbert Space",
+      "authors": [
+        "Eduard Prugovecki"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1856853/quantum-mechanics-in-hilbert-space-pdf",
+      "cover": "https://img.perlego.com/book-covers/1856853/9780080873541_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2003,
+      "addedAt": "2026-12-02",
+      "publisher": "Academic Press",
+      "isbn": "9780080873541",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4227914",
+      "title": "The Philosophy of Cosmology",
+      "authors": [
+        "Khalil Chamcham",
+        "Joseph Silk",
+        "John D. Barrow",
+        "Simon Saunders"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4227914/the-philosophy-of-cosmology-pdf",
+      "cover": "https://img.perlego.com/book-covers/4227914/9781316996034_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2017,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781316996034",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4219157",
+      "title": "Gravity from the Ground Up",
+      "authors": [
+        "Bernard Schutz"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4219157/gravity-from-the-ground-up-an-introductory-guide-to-gravity-and-general-relativity-pdf",
+      "cover": "https://img.perlego.com/book-covers/4219157/9780511251900_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2003,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9780511251900",
+      "language": "English"
+    },
+    {
+      "id": "perlego-2388004",
+      "title": "The Universe Within",
+      "authors": [
+        "Neil Turok"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2388004/the-universe-within-pdf",
+      "cover": "https://img.perlego.com/book-covers/2388004/9781770892255_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "House of Anansi Press",
+      "isbn": "9781770892255",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5230982",
+      "title": "From Quantum to Cosmos",
+      "authors": [
+        "Neil Turok"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5230982/from-quantum-to-cosmos-the-universe-within-pdf",
+      "cover": "https://img.perlego.com/book-covers/5230982/9780571299492_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Faber & Faber",
+      "isbn": "9780571299492",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4225862",
+      "title": "Covariant Loop Quantum Gravity",
+      "authors": [
+        "Carlo Rovelli",
+        "Francesca Vidotto"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4225862/covariant-loop-quantum-gravity-an-elementary-introduction-to-quantum-gravity-and-spinfoam-theory-pdf",
+      "cover": "https://img.perlego.com/book-covers/4225862/9781316147290_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2014,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781316147290",
+      "language": "English"
+    },
+    {
+      "id": "perlego-608231",
+      "title": "General Relativity: The most beautiful of theories",
+      "authors": [
+        "Carlo Rovelli"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/608231/general-relativity-the-most-beautiful-of-theories-applications-and-trends-after-100-years-pdf",
+      "cover": "https://img.perlego.com/book-covers/608231/9783110383645_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "De Gruyter",
+      "isbn": "9783110383645",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3290480",
+      "title": "Helgoland",
+      "authors": [
+        "Carlo Rovelli",
+        "Francesc Massana"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3290480/helgoland-pdf",
+      "cover": "https://img.perlego.com/book-covers/3290480/9788433944542_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Editorial Anagrama",
+      "isbn": "9788433944542",
+      "language": "Catalan"
+    },
+    {
+      "id": "perlego-3545907",
+      "title": "General Relativity: The Essentials",
+      "authors": [
+        "Carlo Rovelli"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3545907/general-relativity-the-essentials-pdf",
+      "cover": "https://img.perlego.com/book-covers/3545907/9781009033183_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2021,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781009033183",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4227410",
+      "title": "Constructibility",
+      "authors": [
+        "Keith J. Devlin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4227410/constructibility-pdf",
+      "cover": "https://img.perlego.com/book-covers/4227410/9781316731703_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2017,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781316731703",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3770688",
+      "title": "Life By the Numbers",
+      "authors": [
+        "Keith Devlin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3770688/life-by-the-numbers-pdf",
+      "cover": "https://img.perlego.com/book-covers/3770688/9780471672999_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 1999,
+      "addedAt": "2026-12-02",
+      "publisher": "Trade Paper Press",
+      "isbn": "9780471672999",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4877535",
+      "title": "The Computer as Crucible",
+      "authors": [
+        "Jonathan Borwein",
+        "Keith Devlin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4877535/the-computer-as-crucible-an-introduction-to-experimental-mathematics-pdf",
+      "cover": "https://img.perlego.com/book-covers/4877535/9781040188200_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2008,
+      "addedAt": "2026-12-02",
+      "publisher": "A K Peters/CRC Press",
+      "isbn": "9781040188200",
+      "language": "English"
+    },
+    {
+      "id": "perlego-739708",
+      "title": "Finding Fibonacci",
+      "authors": [
+        "Keith Devlin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/739708/finding-fibonacci-the-quest-to-rediscover-the-forgotten-mathematical-genius-who-changed-the-world-pdf",
+      "cover": "https://img.perlego.com/book-covers/739708/9781400885534_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2017,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400885534",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1575653",
+      "title": "Sets, Functions, and Logic",
+      "authors": [
+        "Keith Devlin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1575653/sets-functions-and-logic-an-introduction-to-abstract-mathematics-third-edition-pdf",
+      "cover": "https://img.perlego.com/book-covers/1575653/9781482286021_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2018,
+      "addedAt": "2026-12-02",
+      "publisher": "Chapman and Hall/CRC",
+      "isbn": "9781482286021",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1686997",
+      "title": "Mathematics Education for a New Era",
+      "authors": [
+        "Keith Devlin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1686997/mathematics-education-for-a-new-era-video-games-as-a-medium-for-learning-pdf",
+      "cover": "https://img.perlego.com/book-covers/1686997/9781439867716_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2011,
+      "addedAt": "2026-12-02",
+      "publisher": "A K Peters/CRC Press",
+      "isbn": "9781439867716",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4318904",
+      "title": "Nonlinear Dynamics and Chaos",
+      "authors": [
+        "Steven H Strogatz"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4318904/nonlinear-dynamics-and-chaos-with-applications-to-physics-biology-chemistry-and-engineering-pdf",
+      "cover": "https://img.perlego.com/book-covers/4318904/9780429676277_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "Chapman and Hall/CRC",
+      "isbn": "9780429676277",
+      "language": "English"
+    },
+    {
+      "id": "perlego-734646",
+      "title": "The Calculus of Friendship",
+      "authors": [
+        "Steven Strogatz"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/734646/the-calculus-of-friendship-what-a-teacher-and-a-student-learned-about-life-while-corresponding-about-math-pdf",
+      "cover": "https://img.perlego.com/book-covers/734646/9781400830886_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2011,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400830886",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3523107",
+      "title": "Infinite Powers",
+      "authors": [
+        "Steven Strogatz"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3523107/infinite-powers-the-story-of-calculus-the-language-of-the-universe-pdf",
+      "cover": "https://img.perlego.com/book-covers/3523107/9781786492968_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2019,
+      "addedAt": "2026-12-02",
+      "publisher": "Atlantic Books",
+      "isbn": "9781786492968",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3523145",
+      "title": "The Joy of X",
+      "authors": [
+        "Steven Strogatz"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3523145/the-joy-of-x-a-guided-tour-of-mathematics-from-one-to-infinity-pdf",
+      "cover": "https://img.perlego.com/book-covers/3523145/9780857898456_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Atlantic Books",
+      "isbn": "9780857898456",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3707992",
+      "title": "Professor Stewart's Casebook of Mathematical Mysteries",
+      "authors": [
+        "Ian Stewart"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3707992/professor-stewarts-casebook-of-mathematical-mysteries-pdf",
+      "cover": "https://img.perlego.com/book-covers/3707992/9781847654328_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2014,
+      "addedAt": "2026-12-02",
+      "publisher": "Profile Books",
+      "isbn": "9781847654328",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3708071",
+      "title": "Calculating the Cosmos",
+      "authors": [
+        "Ian Stewart"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3708071/calculating-the-cosmos-how-mathematics-unveils-the-universe-pdf",
+      "cover": "https://img.perlego.com/book-covers/3708071/9781782831501_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2016,
+      "addedAt": "2026-12-02",
+      "publisher": "Profile Books",
+      "isbn": "9781782831501",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3708009",
+      "title": "Professor Stewart's Incredible Numbers",
+      "authors": [
+        "Ian Stewart"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3708009/professor-stewarts-incredible-numbers-pdf",
+      "cover": "https://img.perlego.com/book-covers/3708009/9781782831587_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "Profile Books",
+      "isbn": "9781782831587",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3708189",
+      "title": "Do Dice Play God?",
+      "authors": [
+        "Ian Stewart"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3708189/do-dice-play-god-the-mathematics-of-uncertainty-pdf",
+      "cover": "https://img.perlego.com/book-covers/3708189/9781782834014_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2019,
+      "addedAt": "2026-12-02",
+      "publisher": "Profile Books",
+      "isbn": "9781782834014",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3707844",
+      "title": "Professor Stewart's Hoard of Mathematical Treasures",
+      "authors": [
+        "Ian Stewart"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3707844/professor-stewarts-hoard-of-mathematical-treasures-pdf",
+      "cover": "https://img.perlego.com/book-covers/3707844/9781847652621_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2010,
+      "addedAt": "2026-12-02",
+      "publisher": "Profile Books",
+      "isbn": "9781847652621",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3708115",
+      "title": "Significant Figures",
+      "authors": [
+        "Ian Stewart"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3708115/significant-figures-lives-and-works-of-trailblazing-mathematicians-pdf",
+      "cover": "https://img.perlego.com/book-covers/3708115/9781782831495_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2017,
+      "addedAt": "2026-12-02",
+      "publisher": "Profile Books",
+      "isbn": "9781782831495",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4880274",
+      "title": "Algebraic Number Theory and Fermat's Last Theorem",
+      "authors": [
+        "Ian Stewart",
+        "David Tall"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4880274/algebraic-number-theory-and-fermats-last-theorem-pdf",
+      "cover": "https://img.perlego.com/book-covers/4880274/9781040226841_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2025,
+      "addedAt": "2026-12-02",
+      "publisher": "Chapman and Hall/CRC",
+      "isbn": "9781040226841",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5061086",
+      "title": "Time Travel",
+      "authors": [
+        "Paul J. Nahin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5061086/time-travel-a-writers-guide-to-the-real-science-of-plausible-time-travel-pdf",
+      "cover": "https://img.perlego.com/book-covers/5061086/9781421401201_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2011,
+      "addedAt": "2026-12-02",
+      "publisher": "Johns Hopkins University Press",
+      "isbn": "9781421401201",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5362364",
+      "title": "The Delicate Art of Brute Force",
+      "authors": [
+        "Paul J. Nahin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5362364/the-delicate-art-of-brute-force-how-to-compute-it-when-you-cant-solve-it-pdf",
+      "cover": "https://img.perlego.com/book-covers/5362364/9780691289625_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2026,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691289625",
+      "language": "English"
+    },
+    {
+      "id": "perlego-734720",
+      "title": "Mrs. Perkins's Electric Quilt",
+      "authors": [
+        "Paul Nahin",
+        "Paul J. Nahin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/734720/mrs-perkinss-electric-quilt-and-other-intriguing-stories-of-mathematical-physics-pdf",
+      "cover": "https://img.perlego.com/book-covers/734720/9781400833467_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2009,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400833467",
+      "language": "English"
+    },
+    {
+      "id": "perlego-735292",
+      "title": "Number-Crunching",
+      "authors": [
+        "Paul Nahin",
+        "Paul J. Nahin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/735292/numbercrunching-taming-unruly-computational-problems-from-mathematical-physics-to-science-fiction-pdf",
+      "cover": "https://img.perlego.com/book-covers/735292/9781400839582_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2011,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400839582",
+      "language": "English"
+    },
+    {
+      "id": "perlego-735580",
+      "title": "The Logician and the Engineer",
+      "authors": [
+        "Paul Nahin",
+        "Paul J. Nahin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/735580/the-logician-and-the-engineer-how-george-boole-and-claude-shannon-created-the-information-age-pdf",
+      "cover": "https://img.perlego.com/book-covers/735580/9781400844654_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400844654",
+      "language": "English"
+    },
+    {
+      "id": "perlego-735855",
+      "title": "Will You Be Alive 10 Years from Now?",
+      "authors": [
+        "Paul Nahin",
+        "Paul J. Nahin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/735855/will-you-be-alive-10-years-from-now-and-numerous-other-curious-questions-in-probability-pdf",
+      "cover": "https://img.perlego.com/book-covers/735855/9781400848379_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2013,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400848379",
+      "language": "English"
+    },
+    {
+      "id": "perlego-733816",
+      "title": "How to Fall Slower Than Gravity",
+      "authors": [
+        "Paul Nahin",
+        "Paul J. Nahin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/733816/how-to-fall-slower-than-gravity-and-other-everyday-and-not-so-everyday-uses-of-mathematics-and-physical-reasoning-pdf",
+      "cover": "https://img.perlego.com/book-covers/733816/9780691185026_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2018,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691185026",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1244414",
+      "title": "Hot Molecules, Cold Electrons",
+      "authors": [
+        "Paul Nahin",
+        "Paul J. Nahin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1244414/hot-molecules-cold-electrons-from-the-mathematics-of-heat-to-the-development-of-the-transatlantic-telegraph-cable-pdf",
+      "cover": "https://img.perlego.com/book-covers/1244414/9780691199948_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2020,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691199948",
+      "language": "English"
+    },
+    {
+      "id": "perlego-2566827",
+      "title": "In Pursuit of Zeta-3",
+      "authors": [
+        "Paul Nahin",
+        "Paul J. Nahin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2566827/in-pursuit-of-zeta3-the-worlds-most-mysterious-unsolved-math-problem-pdf",
+      "cover": "https://img.perlego.com/book-covers/2566827/9780691227597_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2021,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691227597",
+      "language": "English"
+    },
+    {
+      "id": "perlego-735378",
+      "title": "When Least Is Best",
+      "authors": [
+        "Paul Nahin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/735378/when-least-is-best-how-mathematicians-discovered-many-clever-ways-to-make-things-as-small-or-as-large-as-possible-pdf",
+      "cover": "https://img.perlego.com/book-covers/735378/9781400841363_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2011,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400841363",
+      "language": "English"
+    },
+    {
+      "id": "perlego-735440",
+      "title": "Duelling Idiots and Other Probability Puzzlers",
+      "authors": [
+        "Paul Nahin",
+        "Paul J. Nahin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/735440/duelling-idiots-and-other-probability-puzzlers-pdf",
+      "cover": "https://img.perlego.com/book-covers/735440/9781400843046_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400843046",
+      "language": "English"
+    },
+    {
+      "id": "perlego-735703",
+      "title": "Digital Dice",
+      "authors": [
+        "Paul Nahin",
+        "Paul J. Nahin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/735703/digital-dice-computational-solutions-to-practical-probability-problems-pdf",
+      "cover": "https://img.perlego.com/book-covers/735703/9781400846115_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2013,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400846115",
+      "language": "English"
+    },
+    {
+      "id": "perlego-739490",
+      "title": "In Praise of Simple Physics",
+      "authors": [
+        "Paul Nahin",
+        "Paul J. Nahin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/739490/in-praise-of-simple-physics-the-science-and-mathematics-behind-everyday-questions-pdf",
+      "cover": "https://img.perlego.com/book-covers/739490/9781400880515_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2016,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400880515",
+      "language": "English"
+    },
+    {
+      "id": "perlego-735136",
+      "title": "Dr. Euler's Fabulous Formula",
+      "authors": [
+        "Paul Nahin",
+        "Paul J. Nahin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/735136/dr-eulers-fabulous-formula-cures-many-mathematical-ills-pdf",
+      "cover": "https://img.perlego.com/book-covers/735136/9781400838479_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2011,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400838479",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5504008",
+      "title": "Crick",
+      "authors": [
+        "Matthew Cobb"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5504008/crick-a-mind-in-motion-from-dna-to-the-brain-pdf",
+      "cover": "https://img.perlego.com/book-covers/5504008/9781800811065_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2025,
+      "addedAt": "2026-12-02",
+      "publisher": "Profile Books",
+      "isbn": "9781800811065",
+      "language": "English"
+    },
+    {
+      "id": "perlego-669246",
+      "title": "Seeing Further",
+      "authors": [
+        "Bill Bryson"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/669246/seeing-further-the-story-of-science-and-the-royal-society-pdf",
+      "cover": "https://img.perlego.com/book-covers/669246/9780007358007_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2010,
+      "addedAt": "2026-12-02",
+      "publisher": "HarperPress",
+      "isbn": "9780007358007",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3866712",
+      "title": "Notes from a Small Island",
+      "authors": [
+        "Bill Bryson",
+        "Tim Whitnall"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3866712/notes-from-a-small-island-stage-version-pdf",
+      "cover": "https://img.perlego.com/book-covers/3866712/9781788506700_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2023,
+      "addedAt": "2026-12-02",
+      "publisher": "Nick Hern Books",
+      "isbn": "9781788506700",
+      "language": "English"
+    },
+    {
+      "id": "perlego-669353",
+      "title": "Shakespeare",
+      "authors": [
+        "Bill Bryson"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/669353/shakespeare-pdf",
+      "cover": "https://img.perlego.com/book-covers/669353/9780007368969_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "William Collins",
+      "isbn": "9780007368969",
+      "language": "English"
+    },
+    {
+      "id": "perlego-599432",
+      "title": "The Mother Tongue",
+      "authors": [
+        "Bill Bryson"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/599432/the-mother-tongue-english-and-how-it-got-that-way-pdf",
+      "cover": "https://img.perlego.com/book-covers/599432/9780062417442_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "William Morrow Paperbacks",
+      "isbn": "9780062417442",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3251678",
+      "title": "Life in the Universe, 5th Edition",
+      "authors": [
+        "Jeffrey Bennett",
+        "Seth Shostak",
+        "Nicholas Schneider",
+        "Meredith MacGregor"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3251678/life-in-the-universe-5th-edition-pdf",
+      "cover": "https://img.perlego.com/book-covers/3251678/9780691241791_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691241791",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1456687",
+      "title": "Bonk",
+      "authors": [
+        "Mary Roach"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1456687/bonk-the-curious-coupling-of-sex-and-science-pdf",
+      "cover": "https://img.perlego.com/book-covers/1456687/9781847676061_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2009,
+      "addedAt": "2026-12-02",
+      "publisher": "Canongate Books",
+      "isbn": "9781847676061",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1147781",
+      "title": "Curious Behavior",
+      "authors": [
+        "Robert R. Provine"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1147781/curious-behavior-yawning-laughing-hiccupping-and-beyond-pdf",
+      "cover": "https://img.perlego.com/book-covers/1147781/9780674071568_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Belknap Press",
+      "isbn": "9780674071568",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1511353",
+      "title": "Group Theory for the Standard Model of Particle Physics and Beyond",
+      "authors": [
+        "Ken J. Barnes"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1511353/group-theory-for-the-standard-model-of-particle-physics-and-beyond-pdf",
+      "cover": "https://img.perlego.com/book-covers/1511353/9781439895207_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2010,
+      "addedAt": "2026-12-02",
+      "publisher": "CRC Press",
+      "isbn": "9781439895207",
+      "language": "English"
+    },
+    {
+      "id": "perlego-569711",
+      "title": "13.8",
+      "authors": [
+        "John Gribbin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/569711/138-the-quest-to-find-the-true-age-of-the-universe-and-the-theory-of-everything-pdf",
+      "cover": "https://img.perlego.com/book-covers/569711/9781848319196_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "Icon Books",
+      "isbn": "9781848319196",
+      "language": "English"
+    },
+    {
+      "id": "perlego-2790632",
+      "title": "Eight Improbable Possibilities",
+      "authors": [
+        "John Gribbin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2790632/eight-improbable-possibilities-the-mystery-of-the-moon-and-other-implausible-scientific-truths-pdf",
+      "cover": "https://img.perlego.com/book-covers/2790632/9781785787362_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2021,
+      "addedAt": "2026-12-02",
+      "publisher": "Icon Books",
+      "isbn": "9781785787362",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3569620",
+      "title": "Nine Musings on Time",
+      "authors": [
+        "John Gribbin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3569620/nine-musings-on-time-science-fiction-science-fact-and-the-truth-about-time-travel-pdf",
+      "cover": "https://img.perlego.com/book-covers/3569620/9781785789182_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Icon Books",
+      "isbn": "9781785789182",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4163589",
+      "title": "Ten Tantalising Truths",
+      "authors": [
+        "John Gribbin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4163589/ten-tantalising-truths-why-the-sky-is-blue-and-other-big-answers-to-simple-questions-pdf",
+      "cover": "https://img.perlego.com/book-covers/4163589/9781837731121_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2023,
+      "addedAt": "2026-12-02",
+      "publisher": "Icon Books",
+      "isbn": "9781837731121",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4741391",
+      "title": "Against the Odds",
+      "authors": [
+        "John Gribbin & Mary Gribbin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4741391/against-the-odds-women-pioneers-of-science-pdf",
+      "cover": "https://img.perlego.com/book-covers/4741391/9781837731312_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2025,
+      "addedAt": "2026-12-02",
+      "publisher": "Icon Books",
+      "isbn": "9781837731312",
+      "language": "English"
+    },
+    {
+      "id": "perlego-112809",
+      "title": "Get a Grip on Physics",
+      "authors": [
+        "John Gribbin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/112809/get-a-grip-on-physics-pdf",
+      "cover": "https://img.perlego.com/book-covers/112809/9780486289700_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2013,
+      "addedAt": "2026-12-02",
+      "publisher": "Dover Publications",
+      "isbn": "9780486289700",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5253883",
+      "title": "Computing with Quantum Cats",
+      "authors": [
+        "John Gribbin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5253883/computing-with-quantum-cats-from-colossus-to-qubits-pdf",
+      "cover": "https://img.perlego.com/book-covers/5253883/9781616149222_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2014,
+      "addedAt": "2026-12-02",
+      "publisher": "Prometheus",
+      "isbn": "9781616149222",
+      "language": "English"
+    },
+    {
+      "id": "perlego-692822",
+      "title": "Science",
+      "authors": [
+        "John Gribbin",
+        "Mary Gribbin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/692822/science-a-history-in-100-experiments-pdf",
+      "cover": "https://img.perlego.com/book-covers/692822/9780008145613_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2016,
+      "addedAt": "2026-12-02",
+      "publisher": "William Collins",
+      "isbn": "9780008145613",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1610568",
+      "title": "Seven Pillars of Science",
+      "authors": [
+        "John Gribbin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1610568/seven-pillars-of-science-the-incredible-lightness-of-ice-and-other-scientific-surprises-pdf",
+      "cover": "https://img.perlego.com/book-covers/1610568/9781785786570_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2020,
+      "addedAt": "2026-12-02",
+      "publisher": "Icon Books",
+      "isbn": "9781785786570",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5248750",
+      "title": "On The Origin of Evolution",
+      "authors": [
+        "John Gribbin",
+        "Mary Gribbin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5248750/on-the-origin-of-evolution-tracing-darwins-dangerous-idea-from-aristotle-to-dna-pdf",
+      "cover": "https://img.perlego.com/book-covers/5248750/9781633887060_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Prometheus",
+      "isbn": "9781633887060",
+      "language": "English"
+    },
+    {
+      "id": "perlego-569650",
+      "title": "Einstein's Masterwork",
+      "authors": [
+        "John Gribbin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/569650/einsteins-masterwork-1915-and-the-general-theory-of-relativity-pdf",
+      "cover": "https://img.perlego.com/book-covers/569650/9781848318540_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "Icon Books",
+      "isbn": "9781848318540",
+      "language": "English"
+    },
+    {
+      "id": "perlego-569719",
+      "title": "Richard Feynman",
+      "authors": [
+        "John Gribbin",
+        "Mary Gribbin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/569719/richard-feynman-a-life-in-science-pdf",
+      "cover": "https://img.perlego.com/book-covers/569719/9781785783739_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2018,
+      "addedAt": "2026-12-02",
+      "publisher": "Icon Books",
+      "isbn": "9781785783739",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3536043",
+      "title": "Impossible, Possible, and Improbable",
+      "authors": [
+        "John Gribbin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3536043/impossible-possible-and-improbable-science-stranger-than-fiction-pdf",
+      "cover": "https://img.perlego.com/book-covers/3536043/9781785788840_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Icon Books",
+      "isbn": "9781785788840",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3222926",
+      "title": "What Is Dark Matter?",
+      "authors": [
+        "Peter Fisher"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3222926/what-is-dark-matter-pdf",
+      "cover": "https://img.perlego.com/book-covers/3222926/9780691185910_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691185910",
+      "language": "English"
+    },
+    {
+      "id": "perlego-969123",
+      "title": "Dark Matter and Dark Energy",
+      "authors": [
+        "Brian Clegg"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/969123/dark-matter-and-dark-energy-the-hidden-95-of-the-universe-pdf",
+      "cover": "https://img.perlego.com/book-covers/969123/9781785785696_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2019,
+      "addedAt": "2026-12-02",
+      "publisher": "Icon Books",
+      "isbn": "9781785785696",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1601784",
+      "title": "Algebraic Number Theory and Fermat's Last Theorem",
+      "authors": [
+        "Ian Stewart",
+        "David Tall"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1601784/algebraic-number-theory-and-fermats-last-theorem-pdf",
+      "cover": "https://img.perlego.com/book-covers/1601784/9781498738408_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "Chapman and Hall/CRC",
+      "isbn": "9781498738408",
+      "language": "English"
+    },
+    {
+      "id": "perlego-110828",
+      "title": "Concepts of Modern Mathematics",
+      "authors": [
+        "Ian Stewart"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/110828/concepts-of-modern-mathematics-pdf",
+      "cover": "https://img.perlego.com/book-covers/110828/9780486134956_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Dover Publications",
+      "isbn": "9780486134956",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3707782",
+      "title": "Seventeen Equations that Changed the World",
+      "authors": [
+        "Ian Stewart",
+        "John Davey"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3707782/seventeen-equations-that-changed-the-world-pdf",
+      "cover": "https://img.perlego.com/book-covers/3707782/9781847657695_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Profile Books",
+      "isbn": "9781847657695",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3707840",
+      "title": "The Great Mathematical Problems",
+      "authors": [
+        "Ian Stewart"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3707840/the-great-mathematical-problems-pdf",
+      "cover": "https://img.perlego.com/book-covers/3707840/9781847653512_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2013,
+      "addedAt": "2026-12-02",
+      "publisher": "Profile Books",
+      "isbn": "9781847653512",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3566444",
+      "title": "Galois Theory",
+      "authors": [
+        "Ian Stewart"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3566444/galois-theory-pdf",
+      "cover": "https://img.perlego.com/book-covers/3566444/9781000644081_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Chapman and Hall/CRC",
+      "isbn": "9781000644081",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5238736",
+      "title": "I Wish They'd Taught Me That",
+      "authors": [
+        "Robin Pemantle",
+        "Julian Joseph Gould"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5238736/i-wish-theyd-taught-me-that-overlooked-and-omitted-topics-in-mathematics-pdf",
+      "cover": "https://img.perlego.com/book-covers/5238736/9781040442715_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2025,
+      "addedAt": "2026-12-02",
+      "publisher": "A K Peters/CRC Press",
+      "isbn": "9781040442715",
+      "language": "English"
+    },
+    {
+      "id": "perlego-569607",
+      "title": "Atomic",
+      "authors": [
+        "Jim Baggott"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/569607/atomic-the-first-war-of-physics-and-the-secret-history-of-the-atom-bomb-193949-pdf",
+      "cover": "https://img.perlego.com/book-covers/569607/9781848319936_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "Icon Books",
+      "isbn": "9781848319936",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5267897",
+      "title": "A First Graduate Course in Quantum Field Theory",
+      "authors": [
+        "Travis S. Taylor"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5267897/a-first-graduate-course-in-quantum-field-theory-for-doctoral-level-physics-pdf",
+      "cover": "https://img.perlego.com/book-covers/5267897/9781040609002_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2026,
+      "addedAt": "2026-12-02",
+      "publisher": "CRC Press",
+      "isbn": "9781040609002",
+      "language": "English"
+    },
+    {
+      "id": "perlego-949947",
+      "title": "Half Life",
+      "authors": [
+        "Frank Close"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/949947/half-life-pdf",
+      "cover": "https://img.perlego.com/book-covers/949947/9781780745824_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9781780745824",
+      "language": "English"
+    },
+    {
+      "id": "perlego-847672",
+      "title": "A First Step to Mathematical Olympiad Problems",
+      "authors": [
+        "Derek Holton"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/847672/a-first-step-to-mathematical-olympiad-problems-pdf",
+      "cover": "https://img.perlego.com/book-covers/847672/9789814365253_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2009,
+      "addedAt": "2026-12-02",
+      "publisher": "WSPC",
+      "isbn": "9789814365253",
+      "language": "English"
+    },
+    {
+      "id": "perlego-850475",
+      "title": "Introduction To Black Holes, Information And The String Theory Revolution, An: The Holographic Universe",
+      "authors": [
+        "Leonard Susskind",
+        "James Lindesay"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/850475/introduction-to-black-holes-information-and-the-string-theory-revolution-an-the-holographic-universe-the-holographic-universe-pdf",
+      "cover": "https://img.perlego.com/book-covers/850475/9789812563095_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2004,
+      "addedAt": "2026-12-02",
+      "publisher": "World Scientific",
+      "isbn": "9789812563095",
+      "language": "English"
+    },
+    {
+      "id": "perlego-734834",
+      "title": "The Nature of Space and Time",
+      "authors": [
+        "Stephen Hawking",
+        "Roger Penrose"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/734834/the-nature-of-space-and-time-pdf",
+      "cover": "https://img.perlego.com/book-covers/734834/9781400834747_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2010,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400834747",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3859193",
+      "title": "Was sind Raum und Zeit?",
+      "authors": [
+        "Stephen Hawking",
+        "Roger Penrose",
+        "Claus Kiefer"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3859193/was-sind-raum-und-zeit-pdf",
+      "cover": "https://img.perlego.com/book-covers/3859193/9783608116779_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2021,
+      "addedAt": "2026-12-02",
+      "publisher": "Klett-Cotta",
+      "isbn": "9783608116779",
+      "language": "German"
+    },
+    {
+      "id": "perlego-1710428",
+      "title": "Mathematical Mind-Benders",
+      "authors": [
+        "Peter Winkler"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1710428/mathematical-mindbenders-pdf",
+      "cover": "https://img.perlego.com/book-covers/1710428/9781568815077_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2007,
+      "addedAt": "2026-12-02",
+      "publisher": "A K Peters/CRC Press",
+      "isbn": "9781568815077",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4342305",
+      "title": "Mathematical Puzzles",
+      "authors": [
+        "Peter Winkler"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4342305/mathematical-puzzles-a-connoisseurs-collection-pdf",
+      "cover": "https://img.perlego.com/book-covers/4342305/9781040055700_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2003,
+      "addedAt": "2026-12-02",
+      "publisher": "A K Peters/CRC Press",
+      "isbn": "9781040055700",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4342281",
+      "title": "Mathematical Puzzles",
+      "authors": [
+        "Peter Winkler"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4342281/mathematical-puzzles-revised-edition-pdf",
+      "cover": "https://img.perlego.com/book-covers/4342281/9781040049532_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "A K Peters/CRC Press",
+      "isbn": "9781040049532",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4501185",
+      "title": "Irresponsible Traveller",
+      "authors": [
+        "Ben Fogle",
+        "Michael Palin",
+        "Jonathan Scott",
+        "Hilary Bradt",
+        "Simon King",
+        "Simon Calder",
+        "Jennifer Barclay",
+        "Adrian Phillips"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4501185/irresponsible-traveller-tales-of-scrapes-and-narrow-escapes-pdf",
+      "cover": "https://img.perlego.com/book-covers/4501185/9781784771010_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2014,
+      "addedAt": "2026-12-02",
+      "notes": "No longer available on Perlego",
+      "publisher": "Bradt Travel Guides",
+      "isbn": "9781784771010",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3513382",
+      "title": "The Trials of Life",
+      "authors": [
+        "David Attenborough"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3513382/the-trials-of-life-a-natural-history-of-animal-behaviour-pdf",
+      "cover": "https://img.perlego.com/book-covers/3513382/9780008477882_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "William Collins",
+      "isbn": "9780008477882",
+      "language": "English"
+    },
+    {
+      "id": "perlego-743496",
+      "title": "Life on Earth",
+      "authors": [
+        "David Attenborough"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/743496/life-on-earth-pdf",
+      "cover": "https://img.perlego.com/book-covers/743496/9780008294298_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2018,
+      "addedAt": "2026-12-02",
+      "publisher": "William Collins",
+      "isbn": "9780008294298",
+      "language": "English"
+    },
+    {
+      "id": "perlego-2998682",
+      "title": "Living Planet",
+      "authors": [
+        "David Attenborough"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2998682/living-planet-the-web-of-life-on-earth-pdf",
+      "cover": "https://img.perlego.com/book-covers/2998682/9780008477844_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2021,
+      "addedAt": "2026-12-02",
+      "publisher": "William Collins",
+      "isbn": "9780008477844",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4259361",
+      "title": "The Life of Birds",
+      "authors": [
+        "David Attenborough"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4259361/the-life-of-birds-pdf",
+      "cover": "https://img.perlego.com/book-covers/4259361/9780008638979_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2023,
+      "addedAt": "2026-12-02",
+      "publisher": "William Collins",
+      "isbn": "9780008638979",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5229746",
+      "title": "Different Times",
+      "authors": [
+        "David Stubbs"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5229746/different-times-a-history-of-british-comedy-pdf",
+      "cover": "https://img.perlego.com/book-covers/5229746/9780571353484_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2023,
+      "addedAt": "2026-12-02",
+      "publisher": "Faber & Faber",
+      "isbn": "9780571353484",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4893698",
+      "title": "The Coming Wave",
+      "authors": [
+        "Mustafa Suleyman",
+        "Michael Bhaskar",
+        "Andreas Wirthensohn"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4893698/the-coming-wave-knstliche-intelligenz-macht-und-das-grte-dilemma-des-21-jahrhunderts-pdf",
+      "cover": "https://img.perlego.com/book-covers/4893698/9783406814136_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "C.H.Beck",
+      "isbn": "9783406814136",
+      "language": "German"
+    },
+    {
+      "id": "perlego-4334729",
+      "title": "Libertine London",
+      "authors": [
+        "Julie Peakman"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4334729/libertine-london-sex-in-the-eighteenthcentury-metropolis-pdf",
+      "cover": "https://img.perlego.com/book-covers/4334729/9781789148916_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "Reaktion Books",
+      "isbn": "9781789148916",
+      "language": "English"
+    },
+    {
+      "id": "perlego-738815",
+      "title": "Fearful Symmetry",
+      "authors": [
+        "Anthony Zee"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/738815/fearful-symmetry-the-search-for-beauty-in-modern-physics-pdf",
+      "cover": "https://img.perlego.com/book-covers/738815/9781400874507_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400874507",
+      "language": "English"
+    },
+    {
+      "id": "perlego-740188",
+      "title": "On Gravity",
+      "authors": [
+        "Anthony Zee"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/740188/on-gravity-a-brief-tour-of-a-weighty-subject-pdf",
+      "cover": "https://img.perlego.com/book-covers/740188/9781400890309_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2018,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400890309",
+      "language": "English"
+    },
+    {
+      "id": "perlego-739556",
+      "title": "Group Theory in a Nutshell for Physicists",
+      "authors": [
+        "Anthony Zee"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/739556/group-theory-in-a-nutshell-for-physicists-pdf",
+      "cover": "https://img.perlego.com/book-covers/739556/9781400881185_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2016,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400881185",
+      "language": "English"
+    },
+    {
+      "id": "perlego-734880",
+      "title": "Quantum Field Theory in a Nutshell",
+      "authors": [
+        "Anthony Zee"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/734880/quantum-field-theory-in-a-nutshell-second-edition-pdf",
+      "cover": "https://img.perlego.com/book-covers/734880/9781400835324_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2010,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400835324",
+      "language": "English"
+    },
+    {
+      "id": "perlego-735794",
+      "title": "Einstein Gravity in a Nutshell",
+      "authors": [
+        "Anthony Zee"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/735794/einstein-gravity-in-a-nutshell-pdf",
+      "cover": "https://img.perlego.com/book-covers/735794/9781400847457_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2013,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400847457",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1426501",
+      "title": "Fly by Night Physics",
+      "authors": [
+        "Anthony Zee",
+        "A. Zee"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1426501/fly-by-night-physics-how-physicists-use-the-backs-of-envelopes-pdf",
+      "cover": "https://img.perlego.com/book-covers/1426501/9780691207735_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2020,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691207735",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3566266",
+      "title": "Quantum Field Theory, as Simply as Possible",
+      "authors": [
+        "Anthony Zee"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3566266/quantum-field-theory-as-simply-as-possible-pdf",
+      "cover": "https://img.perlego.com/book-covers/3566266/9780691239279_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2023,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691239279",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4937573",
+      "title": "Top Ten Ideas of Physics",
+      "authors": [
+        "Anthony Zee"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4937573/top-ten-ideas-of-physics-foundations-for-understanding-the-universe-pdf",
+      "cover": "https://img.perlego.com/book-covers/4937573/9780691225814_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2025,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691225814",
+      "language": "English"
+    },
+    {
+      "id": "perlego-779637",
+      "title": "The Making of the Atomic Bomb",
+      "authors": [
+        "Richard Rhodes"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/779637/the-making-of-the-atomic-bomb-pdf",
+      "cover": "https://img.perlego.com/book-covers/779637/9781439126226_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Simon & Schuster",
+      "isbn": "9781439126226",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4609246",
+      "title": "The Impossible Man",
+      "authors": [
+        "Patchen Barss"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4609246/the-impossible-man-roger-penrose-and-the-cost-of-genius-pdf",
+      "cover": "https://img.perlego.com/book-covers/4609246/9781838959333_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "Atlantic Books",
+      "isbn": "9781838959333",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4223136",
+      "title": "Spacetime and Geometry",
+      "authors": [
+        "Sean M. Carroll"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4223136/spacetime-and-geometry-an-introduction-to-general-relativity-pdf",
+      "cover": "https://img.perlego.com/book-covers/4223136/9781108775557_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2019,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781108775557",
+      "language": "English"
+    },
+    {
+      "id": "perlego-950404",
+      "title": "The Particle at the End of the Universe",
+      "authors": [
+        "Sean Carroll"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/950404/the-particle-at-the-end-of-the-universe-winner-of-the-royal-society-winton-prize-pdf",
+      "cover": "https://img.perlego.com/book-covers/950404/9781780742335_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9781780742335",
+      "language": "English"
+    },
+    {
+      "id": "perlego-950148",
+      "title": "From Eternity to Here",
+      "authors": [
+        "Sean Carroll"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/950148/from-eternity-to-here-the-quest-for-the-ultimate-theory-of-time-pdf",
+      "cover": "https://img.perlego.com/book-covers/950148/9781851688906_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2011,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9781851688906",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1440427",
+      "title": "The Big Picture",
+      "authors": [
+        "Sean Carroll"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1440427/the-big-picture-on-the-origins-of-life-meaning-and-the-universe-itself-pdf",
+      "cover": "https://img.perlego.com/book-covers/1440427/9781780746074_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2016,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9781780746074",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1394317",
+      "title": "Something Deeply Hidden",
+      "authors": [
+        "Sean Carroll"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1394317/something-deeply-hidden-quantum-worlds-and-the-emergence-of-spacetime-pdf",
+      "cover": "https://img.perlego.com/book-covers/1394317/9781786076342_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2019,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9781786076342",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3260196",
+      "title": "The Biggest Ideas in the Universe 1",
+      "authors": [
+        "Sean Carroll"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3260196/the-biggest-ideas-in-the-universe-1-space-time-and-motion-pdf",
+      "cover": "https://img.perlego.com/book-covers/3260196/9780861542895_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9780861542895",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4628092",
+      "title": "The Biggest Ideas in the Universe 2",
+      "authors": [
+        "Sean Carroll"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4628092/the-biggest-ideas-in-the-universe-2-quanta-and-fields-pdf",
+      "cover": "https://img.perlego.com/book-covers/4628092/9780861548156_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9780861548156",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4530758",
+      "title": "The Elements of Marie Curie",
+      "authors": [
+        "Dava Sobel"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4530758/the-elements-of-marie-curie-how-the-glow-of-radium-lit-a-path-for-women-in-science-pdf",
+      "cover": "https://img.perlego.com/book-covers/4530758/9780008536930_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "Fourth Estate",
+      "isbn": "9780008536930",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5170957",
+      "title": "Splinters of Infinity",
+      "authors": [
+        "Mark Wolverton"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5170957/splinters-of-infinity-cosmic-rays-and-the-clash-of-two-nobel-prizewinning-scientists-over-the-secrets-of-creation-pdf",
+      "cover": "https://img.perlego.com/book-covers/5170957/9780262377836_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "The MIT Press",
+      "isbn": "9780262377836",
+      "language": "English"
+    },
+    {
+      "id": "perlego-848610",
+      "title": "Dark Matter In The Universe (Second Edition) - 4th Jerusalem Winter School For Theoretical Physics Lectures",
+      "authors": [
+        "John N Bahcall",
+        "Tsvi Piran",
+        "Steven Weinberg"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/848610/dark-matter-in-the-universe-second-edition-4th-jerusalem-winter-school-for-theoretical-physics-lectures-pdf",
+      "cover": "https://img.perlego.com/book-covers/848610/9789812567185_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2004,
+      "addedAt": "2026-12-02",
+      "publisher": "World Scientific",
+      "isbn": "9789812567185",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4220718",
+      "title": "Lectures on Astrophysics",
+      "authors": [
+        "Steven Weinberg"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4220718/lectures-on-astrophysics-pdf",
+      "cover": "https://img.perlego.com/book-covers/4220718/9781108246187_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2019,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781108246187",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4229873",
+      "title": "Foundations of Modern Physics",
+      "authors": [
+        "Steven Weinberg"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4229873/foundations-of-modern-physics-pdf",
+      "cover": "https://img.perlego.com/book-covers/4229873/9781108897884_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2021,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781108897884",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4226536",
+      "title": "Lectures on Quantum Mechanics",
+      "authors": [
+        "Steven Weinberg"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4226536/lectures-on-quantum-mechanics-pdf",
+      "cover": "https://img.perlego.com/book-covers/4226536/9781316372036_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781316372036",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5161544",
+      "title": "Steven Weinberg: A Life in Physics",
+      "authors": [
+        "Steven Weinberg"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5161544/steven-weinberg-a-life-in-physics-pdf",
+      "cover": "https://img.perlego.com/book-covers/5161544/9781009513456_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9781009513456",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4844719",
+      "title": "Superintelligence",
+      "authors": [
+        "Nick Bostrom"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4844719/superintelligence-pdf",
+      "cover": "https://img.perlego.com/book-covers/4844719/9782100877614_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "Dunod",
+      "isbn": "9782100877614",
+      "language": "French"
+    },
+    {
+      "id": "perlego-4357096",
+      "title": "Deep Utopia",
+      "authors": [
+        "Nick Bostrom"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4357096/deep-utopia-life-and-meaning-in-a-solved-world-pdf",
+      "cover": "https://img.perlego.com/book-covers/4357096/9781646871735_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "notes": "No longer available on Perlego",
+      "publisher": "Ideapress Publishing",
+      "isbn": "9781646871735",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3884537",
+      "title": "The Sciences",
+      "authors": [
+        "James Trefil",
+        "Robert M. Hazen"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3884537/the-sciences-an-integrated-approach-pdf",
+      "cover": "https://img.perlego.com/book-covers/3884537/9781119845812_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2022,
+      "addedAt": "2026-12-02",
+      "publisher": "Wiley",
+      "isbn": "9781119845812",
+      "language": "English"
+    },
+    {
+      "id": "perlego-2836550",
+      "title": "Gauge Theories Of Strong, Weak, And Electromagnetic Interactions",
+      "authors": [
+        "Chris Quigg"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2836550/gauge-theories-of-strong-weak-and-electromagnetic-interactions-pdf",
+      "cover": "https://img.perlego.com/book-covers/2836550/9780429709036_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2021,
+      "addedAt": "2026-12-02",
+      "publisher": "CRC Press",
+      "isbn": "9780429709036",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4664845",
+      "title": "Grace in All Simplicity",
+      "authors": [
+        "Robert N. Cahn",
+        "Chris Quigg"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4664845/grace-in-all-simplicity-beauty-truth-and-wonders-on-the-path-to-the-higgs-boson-and-new-laws-of-nature-pdf",
+      "cover": "https://img.perlego.com/book-covers/4664845/9781639364824_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2023,
+      "addedAt": "2026-12-02",
+      "publisher": "Pegasus Books",
+      "isbn": "9781639364824",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4938979",
+      "title": "Ends of the Earth",
+      "authors": [
+        "Neil Shubin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4938979/ends-of-the-earth-journeys-to-the-polar-regions-in-search-of-life-the-cosmos-and-our-future-pdf",
+      "cover": "https://img.perlego.com/book-covers/4938979/9780861542871_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2025,
+      "addedAt": "2026-12-02",
+      "publisher": "Oneworld Publications",
+      "isbn": "9780861542871",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5232854",
+      "title": "Outcast",
+      "authors": [
+        "Oliver Basciano"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5232854/outcast-in-search-of-leprosy-a-misunderstood-disease-pdf",
+      "cover": "https://img.perlego.com/book-covers/5232854/9780571384327_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2025,
+      "addedAt": "2026-12-02",
+      "publisher": "Faber & Faber",
+      "isbn": "9780571384327",
+      "language": "English"
+    },
+    {
+      "id": "perlego-870196",
+      "title": "Bridge Endings - The End Game Made Easy with 30 Common Basic Positions, 24 Endplays Teaching Hands, and 50 Double Dummy Problems",
+      "authors": [
+        "Raphael Cioffi"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/870196/bridge-endings-the-end-game-made-easy-with-30-common-basic-positions-24-endplays-teaching-hands-and-50-double-dummy-problems-pdf",
+      "cover": "https://img.perlego.com/book-covers/870196/9781447483632_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2013,
+      "addedAt": "2026-12-02",
+      "publisher": "Joseph. Press",
+      "isbn": "9781447483632",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5362837",
+      "title": "Love Machines",
+      "authors": [
+        "James Muldoon"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5362837/love-machines-how-artificial-intelligence-is-transforming-our-relationships-pdf",
+      "cover": "https://img.perlego.com/book-covers/5362837/9780571399284_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2026,
+      "addedAt": "2026-12-02",
+      "publisher": "Faber & Faber",
+      "isbn": "9780571399284",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3757588",
+      "title": "The Liars of Nature and the Nature of Liars",
+      "authors": [
+        "Lixing Sun"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3757588/the-liars-of-nature-and-the-nature-of-liars-cheating-and-deception-in-the-living-world-pdf",
+      "cover": "https://img.perlego.com/book-covers/3757588/9780691245737_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2023,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691245737",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5358608",
+      "title": "Geology",
+      "authors": [
+        "David Bainbridge"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5358608/geology-an-illustrated-history-pdf",
+      "cover": "https://img.perlego.com/book-covers/5358608/9780691286747_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2026,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691286747",
+      "language": "English"
+    },
+    {
+      "id": "perlego-3898452",
+      "title": "Free Agents",
+      "authors": [
+        "Kevin J. Mitchell",
+        "Kevin Mitchell"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/3898452/free-agents-how-evolution-gave-us-free-will-pdf",
+      "cover": "https://img.perlego.com/book-covers/3898452/9780691226224_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2023,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9780691226224",
+      "language": "English"
+    },
+    {
+      "id": "perlego-4617570",
+      "title": "The New Empire of AI",
+      "authors": [
+        "Rachel Adams"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/4617570/the-new-empire-of-ai-the-future-of-global-inequality-pdf",
+      "cover": "https://img.perlego.com/book-covers/4617570/9781509553112_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2024,
+      "addedAt": "2026-12-02",
+      "publisher": "Polity",
+      "isbn": "9781509553112",
+      "language": "English"
+    },
+    {
+      "id": "perlego-2554746",
+      "title": "Introduction to Math Olympiad Problems",
+      "authors": [
+        "Michael A. Radin"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2554746/introduction-to-math-olympiad-problems-pdf",
+      "cover": "https://img.perlego.com/book-covers/2554746/9781000396737_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2021,
+      "addedAt": "2026-12-02",
+      "publisher": "Chapman and Hall/CRC",
+      "isbn": "9781000396737",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1002306",
+      "title": "Discover the World of Microbes",
+      "authors": [
+        "Gerhard Gottschalk"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1002306/discover-the-world-of-microbes-bacteria-archaea-viruses-pdf",
+      "cover": "https://img.perlego.com/book-covers/1002306/9783527669394_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2012,
+      "addedAt": "2026-12-02",
+      "publisher": "Wiley-Blackwell",
+      "isbn": "9783527669394",
+      "language": "English"
+    },
+    {
+      "id": "perlego-738706",
+      "title": "The Quotable Feynman",
+      "authors": [
+        "Richard P. Feynman",
+        "Michelle Feynman",
+        "Michelle C. Feynman",
+        "Michelle Feynman"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/738706/the-quotable-feynman-pdf",
+      "cover": "https://img.perlego.com/book-covers/738706/9781400874231_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2015,
+      "addedAt": "2026-12-02",
+      "publisher": "Princeton University Press",
+      "isbn": "9781400874231",
+      "language": "English"
+    },
+    {
+      "id": "perlego-850399",
+      "title": "Selected Papers Of Richard Feynman (With Commentary)",
+      "authors": [
+        "Laurie M Brown"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/850399/selected-papers-of-richard-feynman-with-commentary-with-commentary-pdf",
+      "cover": "https://img.perlego.com/book-covers/850399/9789812385468_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2000,
+      "addedAt": "2026-12-02",
+      "publisher": "World Scientific",
+      "isbn": "9789812385468",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5519220",
+      "title": "The Electron",
+      "authors": [
+        "Brian Clegg"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5519220/the-electron-a-biography-pdf",
+      "cover": "https://img.perlego.com/book-covers/5519220/9781837733330_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2026,
+      "addedAt": "2026-12-02",
+      "publisher": "Icon Books",
+      "isbn": "9781837733330",
+      "language": "English"
+    },
+    {
+      "id": "perlego-2697381",
+      "title": "Ten Days in Physics that Shook the World",
+      "authors": [
+        "Brian Clegg"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2697381/ten-days-in-physics-that-shook-the-world-how-physicists-transformed-everyday-life-pdf",
+      "cover": "https://img.perlego.com/book-covers/2697381/9781785787485_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2021,
+      "addedAt": "2026-12-02",
+      "publisher": "Icon Books",
+      "isbn": "9781785787485",
+      "language": "English"
+    },
+    {
+      "id": "perlego-2773889",
+      "title": "Quantum Mechanics and Quantum Information",
+      "authors": [
+        "Moses Fayngold",
+        "Vadim Fayngold"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/2773889/quantum-mechanics-and-quantum-information-a-guide-through-the-quantum-world-pdf",
+      "cover": "https://img.perlego.com/book-covers/2773889/9783527674725_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2013,
+      "addedAt": "2026-12-02",
+      "publisher": "Wiley-VCH",
+      "isbn": "9783527674725",
+      "language": "English"
+    },
+    {
+      "id": "perlego-1693690",
+      "title": "Quantum Computation and Quantum Information",
+      "authors": [
+        "Michael A. Nielsen",
+        "Isaac L. Chuang"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/1693690/quantum-computation-and-quantum-information-10th-anniversary-edition-pdf",
+      "cover": "https://img.perlego.com/book-covers/1693690/9780511985249_300_450.jpg",
+      "status": "want-to-read",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2010,
+      "addedAt": "2026-12-02",
+      "publisher": "Cambridge University Press",
+      "isbn": "9780511985249",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5476281",
+      "title": "Pioneers in AI",
+      "authors": [
+        "Miquel Noguer Alonso"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5476281/pioneers-in-ai-openai-and-the-builders-of-artificial-intelligence-pdf",
+      "cover": "https://img.perlego.com/book-covers/5476281/9781394381708_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2026,
+      "addedAt": "2026-12-02",
+      "publisher": "Wiley",
+      "isbn": "9781394381708",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5487686",
+      "title": "Artificial Intelligence in Neuroscience",
+      "authors": [
+        "Li Su"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5487686/artificial-intelligence-in-neuroscience-pdf",
+      "cover": "https://img.perlego.com/book-covers/5487686/9781394278862_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2026,
+      "addedAt": "2026-12-02",
+      "publisher": "Wiley",
+      "isbn": "9781394278862",
+      "language": "English"
+    },
+    {
+      "id": "perlego-5265447",
+      "title": "Contemporary Quantum Philosophy",
+      "authors": [
+        "Guolin Wu"
+      ],
+      "platform": "perlego",
+      "url": "https://www.perlego.com/book/5265447/contemporary-quantum-philosophy-pdf",
+      "cover": "https://img.perlego.com/book-covers/5265447/9781040451564_300_450.jpg",
+      "status": "reading",
+      "shelves": [
+        "My first bookshelf"
+      ],
+      "year": 2025,
+      "addedAt": "2026-12-02",
+      "publisher": "Routledge",
+      "isbn": "9781040451564",
+      "language": "English"
+    }
+  ]
+}

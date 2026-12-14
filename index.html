@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Library — Cross-Platform Bookshelf</title>
+  <meta name="description" content="Personal bookshelf uniting books from Perlego, Everand, Internet Archive, and more." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b84a39' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+          </svg>
+        </span>
+        <div>
+          <h1>My Library</h1>
+          <p class="subtitle" id="library-summary">Loading books…</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-secondary" id="open-import-btn" aria-haspopup="dialog">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="17 8 12 3 7 8" />
+            <line x1="12" y1="3" x2="12" y2="15" />
+          </svg>
+          <span>Import / Update</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="controls-panel" aria-label="Filter and search books">
+      <div class="platform-tabs" id="platform-tabs" role="tablist" aria-label="Filter by platform"></div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Search by title, author, shelf, or publisher…"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="filter-group">
+          <label class="sr-only" for="status-filter">Reading status</label>
+          <select id="status-filter" class="select-control">
+            <option value="all">All Statuses</option>
+            <option value="reading">Reading</option>
+            <option value="want-to-read">Want to Read</option>
+            <option value="finished">Finished</option>
+          </select>
+
+          <label class="sr-only" for="shelf-filter">Shelf or tag</label>
+          <select id="shelf-filter" class="select-control">
+            <option value="all">All Shelves</option>
+          </select>
+
+          <label class="sr-only" for="sort-select">Sort books</label>
+          <select id="sort-select" class="select-control">
+            <option value="added-desc">Recently Added</option>
+            <option value="title-asc">Title (A–Z)</option>
+            <option value="author-asc">Author (A–Z)</option>
+            <option value="platform-asc">Platform</option>
+          </select>
+
+          <div class="view-toggle" role="group" aria-label="View layout">
+            <button type="button" class="view-btn active" data-view="grid" aria-label="Cover grid view" title="Grid view">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1" />
+                <rect x="14" y="3" width="7" height="7" rx="1" />
+                <rect x="3" y="14" width="7" height="7" rx="1" />
+                <rect x="14" y="14" width="7" height="7" rx="1" />
+              </svg>
+            </button>
+            <button type="button" class="view-btn" data-view="list" aria-label="List view" title="List view">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="8" y1="6" x2="21" y2="6" />
+                <line x1="8" y1="12" x2="21" y2="12" />
+                <line x1="8" y1="18" x2="21" y2="18" />
+                <circle cx="4" cy="6" r="1" />
+                <circle cx="4" cy="12" r="1" />
+                <circle cx="4" cy="18" r="1" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="results-bar">
+        <span id="results-count">Showing 0 books</span>
+        <button type="button" class="text-btn hidden" id="clear-filters-btn">Reset filters</button>
+      </div>
+    </section>
+
+    <div id="unsaved-banner" class="unsaved-banner hidden" role="status">
+      <span>Previewing imported changes locally. Download <code>books.json</code> and replace <code>data/books.json</code> in your repo to publish.</span>
+      <div class="unsaved-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="banner-download-btn">Download books.json</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="banner-reset-btn">Discard preview</button>
+      </div>
+    </div>
+
+    <section id="books-container" class="books-grid" aria-live="polite"></section>
+
+    <section id="empty-state" class="empty-state hidden">
+      <p class="empty-title">No matching books found</p>
+      <p class="empty-desc">Try clearing a filter or adjusting your search query.</p>
+      <button type="button" class="btn btn-secondary" id="empty-reset-btn">Show all books</button>
+    </section>
+  </main>
+
+  <!-- Book Detail Modal -->
+  <dialog id="book-modal" class="modal" aria-labelledby="modal-title">
+    <div class="modal-card detail-card">
+      <button type="button" class="modal-close" id="close-book-modal" aria-label="Close details">&times;</button>
+      <div class="detail-layout">
+        <div class="detail-cover-wrap" id="modal-cover-wrap"></div>
+        <div class="detail-info">
+          <div class="detail-badges" id="modal-badges"></div>
+          <h2 id="modal-title"></h2>
+          <p class="detail-authors" id="modal-authors"></p>
+          <dl class="detail-meta" id="modal-meta"></dl>
+          <div class="detail-shelves" id="modal-shelves"></div>
+          <div class="detail-actions">
+            <a id="modal-open-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+              Open Book
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Import / Export Modal -->
+  <dialog id="import-modal" class="modal" aria-labelledby="import-modal-title">
+    <div class="modal-card import-card">
+      <button type="button" class="modal-close" id="close-import-modal" aria-label="Close import dialog">&times;</button>
+      <h2 id="import-modal-title">Import or Update Library</h2>
+      <p class="modal-desc">
+        Upload a Perlego <code>.ris</code> reference list (from Perlego's <em>Download reference list</em> button) or a <code>.json</code> export, preview the merge here, then download the updated <code>data/books.json</code> to commit to GitHub Pages.
+      </p>
+
+      <div class="import-section">
+        <label class="field-label" for="import-file">Upload .RIS or .JSON file</label>
+        <input type="file" id="import-file" accept=".ris,.json,application/json,text/plain" class="file-input" />
+      </div>
+
+      <div class="import-section">
+        <label class="field-label" for="import-shelf">Shelf name (used for .RIS imports)</label>
+        <input type="text" id="import-shelf" class="select-control" style="width: 100%;" placeholder="e.g. My first bookshelf" />
+      </div>
+
+      <div class="import-section">
+        <label class="field-label" for="import-textarea">Or paste .RIS / .JSON content</label>
+        <textarea id="import-textarea" rows="6" placeholder='Paste Perlego .ris text (TY  - BOOK ...) or JSON ({ "books": [...] })'></textarea>
+      </div>
+
+      <div class="import-options">
+        <label class="radio-option">
+          <input type="radio" name="import-mode" value="merge" checked />
+          <span>Merge (keep existing books, update matches)</span>
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="import-mode" value="replace-platform" />
+          <span>Replace books for the imported platform only</span>
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="import-mode" value="replace-all" />
+          <span>Replace entire library</span>
+        </label>
+      </div>
+
+      <p id="import-feedback" class="import-feedback hidden"></p>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="download-current-btn">Download current books.json</button>
+        <button type="button" class="btn btn-primary" id="apply-import-btn">Preview Import</button>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Static bookshelf powered by <code>data/books.json</code></span>
+      <span id="last-updated"></span>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
