@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T15:40:00Z",
+  "updatedAt": "2026-12-15T14:43:00Z",
   "platforms": {
     "perlego": {
       "label": "Perlego",
@@ -4700,6 +4700,2924 @@
       "publisher": "Routledge",
       "isbn": "9781040451564",
       "language": "English"
+    },
+    {
+      "id": "everand-163215222",
+      "title": "The Well-Spoken Thesaurus: The Most Powerful Ways to Say Everyday Words and Phrases",
+      "authors": [
+        "Tom Heehler"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/163215222/The-Well-Spoken-Thesaurus-The-Most-Powerful-Ways-to-Say-Everyday-Words-and-Phrases",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/163215222/298x396/cdf269a2b3/1796897455?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 2% read · 911 pages | 894 pages to go"
+    },
+    {
+      "id": "everand-1079606419",
+      "title": "The Philosophy of Space and Time",
+      "authors": [
+        "Hans Reichenbach"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/1079606419/The-Philosophy-of-Space-and-Time",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/1079606419/298x396/83a0d75915/1792457215?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 44% read · 552 pages | 308 pages to go"
+    },
+    {
+      "id": "everand-1079607563",
+      "title": "Concepts of Force",
+      "authors": [
+        "Max Jammer"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/1079607563/Concepts-of-Force",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/1079607563/298x396/f1818451bb/1792451238?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 70% read · 445 pages | 133 pages to go"
+    },
+    {
+      "id": "everand-821702520",
+      "title": "The Social Paradox: Autonomy, Connection, and Why We Need Both to Find Happiness",
+      "authors": [
+        "William von Hippel"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/821702520",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/821702520/396x396/369eb8afed/1796357580?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 8 hours | 8 hrs left"
+    },
+    {
+      "id": "everand-948870954",
+      "title": "The Hunger Game: The Inside Story of GLP-1s and the Race to Cure Obesity",
+      "authors": [
+        "Aimee Donnellan"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/948870954",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/948870954/396x396/f677b7ce46/1795177287?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 7 hours | 7 hrs left"
+    },
+    {
+      "id": "everand-1013842494",
+      "title": "Project Maven: A Marine Colonel, His Team, and the Dawn of AI Warfare",
+      "authors": [
+        "Katrina Manson"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/1013842494",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/1013842494/396x396/236ecb76f6/1783542694?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 13 hours | 13 hrs left"
+    },
+    {
+      "id": "everand-677609700",
+      "title": "How Life Works: A User’s Guide to the New Biology",
+      "authors": [
+        "Philip Ball"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/677609700/How-Life-Works-A-User-s-Guide-to-the-New-Biology",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/677609700/298x396/a4dd64923d/1790873678?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 24% read · 852 pages | 647 pages to go"
+    },
+    {
+      "id": "everand-524446938",
+      "title": "Collins English Dictionary and Thesaurus Essential",
+      "authors": [
+        "Collins Dictionaries"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/524446938/Collins-English-Dictionary-and-Thesaurus-Essential",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/524446938/298x396/8c86c413b6/1754012844?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 91% read · 5,142 pages | 454 pages to go"
+    },
+    {
+      "id": "everand-373000370",
+      "title": "1000 Words to Expand Your Vocabulary",
+      "authors": [
+        "Joseph Piercy"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/373000370/1000-Words-to-Expand-Your-Vocabulary",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/373000370/298x396/e8ba1a336e/1757963555?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 7% read · 296 pages | 275 pages to go"
+    },
+    {
+      "id": "everand-641481120",
+      "title": "Infinite Powers: The Story of Calculus - The Language of the Universe",
+      "authors": [
+        "Steven Strogatz"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/641481120/Infinite-Powers-The-Story-of-Calculus-The-Language-of-the-Universe",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/641481120/298x396/c04f98454f/1754051432?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 562 pages | 562 pages to go"
+    },
+    {
+      "id": "everand-637499882",
+      "title": "Infinite Powers: How Calculus Reveals the Secrets of the Universe",
+      "authors": [
+        "Steven Strogatz"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/637499882",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/637499882/396x396/7d5012e01a/1783607558?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 10 hours | 10 hrs left"
+    },
+    {
+      "id": "everand-641540750",
+      "title": "The Joy of X: A Guided Tour of Mathematics, from One to Infinity",
+      "authors": [
+        "Steven Strogatz"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/641540750/The-Joy-of-X-A-Guided-Tour-of-Mathematics-from-One-to-Infinity",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/641540750/298x396/9de3a726cf/1784149203?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 376 pages | 376 pages to go"
+    },
+    {
+      "id": "everand-637499827",
+      "title": "The Joy of X: A Guided Tour of Math, from One to Infinity",
+      "authors": [
+        "Steven Strogatz"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/637499827",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/637499827/396x396/95fd69d28a/1789662759?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 6 hours | 6 hrs left"
+    },
+    {
+      "id": "everand-224253700",
+      "title": "How to Read a Book",
+      "authors": [
+        "Mortimer J. Adler"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/224253700/How-to-Read-a-Book",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/224253700/298x396/4f9f7af81c/1795190510?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 654 pages | 654 pages to go"
+    },
+    {
+      "id": "everand-627870655",
+      "title": "Why Science Does Not Disprove God",
+      "authors": [
+        "Amir Aczel"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/627870655",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/627870655/396x396/3c9fa4b846/1796756073?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 6 hours | 6 hrs left"
+    },
+    {
+      "id": "everand-635366800",
+      "title": "The Precipice: Existential Risk and the Future of Humanity",
+      "authors": [
+        "Toby Ord"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/635366800",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/635366800/396x396/27a36534bb/1785339142?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 8 hours | 8 hrs left"
+    },
+    {
+      "id": "everand-731294963",
+      "title": "Vector: A Surprising Story of Space, Time, and Mathematical Transformation",
+      "authors": [
+        "Robyn Arianrhod"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/731294963/Vector-A-Surprising-Story-of-Space-Time-and-Mathematical-Transformation",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/731294963/298x396/e8dc640022/1790875826?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 8% read · 738 pages | 681 pages to go"
+    },
+    {
+      "id": "everand-171088030",
+      "title": "Letters on Wave Mechanics: Correspondence with H. A. Lorentz, Max Planck, and Erwin Schrödinger",
+      "authors": [
+        "Albert Einstein"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/171088030/Letters-on-Wave-Mechanics-Correspondence-with-H-A-Lorentz-Max-Planck-and-Erwin-Schrodinger",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/171088030/298x396/988e5f415b/1796672122?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 16% read · 130 pages | 109 pages to go"
+    },
+    {
+      "id": "everand-239234349",
+      "title": "The Wind in the Willows",
+      "authors": [
+        "Kenneth Grahame"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/239234349/The-Wind-in-the-Willows",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/239234349/298x396/fceeb2eeee/1795823859?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 16% read · 233 pages | 196 pages to go"
+    },
+    {
+      "id": "everand-206815045",
+      "title": "Two Thousand Inspiring Quotations",
+      "authors": [
+        "Silvio Famularo"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/206815045/Two-Thousand-Inspiring-Quotations",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/206815045/298x396/eeefc6950d/1758043572?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 13% read · 321 pages | 279 pages to go"
+    },
+    {
+      "id": "everand-266616540",
+      "title": "Walking the Jurassic Coast: Dorset and East Devon: The walks, the rocks, the fossils",
+      "authors": [
+        "Ronald Turnbull"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/266616540/Walking-the-Jurassic-Coast-Dorset-and-East-Devon-The-walks-the-rocks-the-fossils",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/266616540/298x396/df673ec7d7/1779184421?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 95% read · 412 pages | 21 pages to go"
+    },
+    {
+      "id": "everand-682019147",
+      "title": "The Story of the Brain in 10½ Cells",
+      "authors": [
+        "Richard Wingate"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/682019147/The-Story-of-the-Brain-in-10-Cells",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/682019147/298x396/ac29890ed8/1752021978?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 233 pages | 233 pages to go"
+    },
+    {
+      "id": "everand-662217250",
+      "title": "Ender's Game",
+      "authors": [
+        "Orson Scott Card"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/662217250",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/662217250/396x396/00139b7e63/1780718406?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 11 hours | 11 hrs left"
+    },
+    {
+      "id": "everand-590694408",
+      "title": "The Vital Question: Why is life the way it is?",
+      "authors": [
+        "Nick Lane"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/590694408/The-Vital-Question-Why-is-life-the-way-it-is",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/590694408/298x396/2378e85bc5/1769462136?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 584 pages | 584 pages to go"
+    },
+    {
+      "id": "everand-633709725",
+      "title": "Head in the Cloud: Why Knowing Things Still Matters When Facts Are So Easy to Look Up",
+      "authors": [
+        "William Poundstone"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/633709725",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/633709725/396x396/89f65e6aa9/1785339504?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 8 hours | 8 hrs left"
+    },
+    {
+      "id": "everand-246534756",
+      "title": "Priceless: the myth of fair value (and how to take advantage of it)",
+      "authors": [
+        "William Poundstone"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/246534756/Priceless-the-myth-of-fair-value-and-how-to-take-advantage-of-it",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/246534756/298x396/611362cc15/1779814515?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 475 pages | 475 pages to go"
+    },
+    {
+      "id": "everand-694489765",
+      "title": "Strange Beauty",
+      "authors": [
+        "George Johnson"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/694489765/Strange-Beauty",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/694489765/298x396/7f0ab9ee16/1777684961?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 805 pages | 805 pages to go"
+    },
+    {
+      "id": "everand-662335995",
+      "title": "What Makes Time Special?",
+      "authors": [
+        "Craig Callender"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/662335995",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/662335995/396x396/d0779a041d/1789651156?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 35% listened · 16 hours | 10 hrs 21 mins left"
+    },
+    {
+      "id": "everand-391989681",
+      "title": "Professor at Large: The Cornell Years",
+      "authors": [
+        "John Cleese"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/391989681/Professor-at-Large-The-Cornell-Years",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/391989681/298x396/a5f7ea2f90/1778355025?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 3% read · 345 pages | 334 pages to go"
+    },
+    {
+      "id": "everand-638169466",
+      "title": "A Pocket History of Human Evolution: How We Became Sapiens",
+      "authors": [
+        "Silvana Condemi"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/638169466",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/638169466/396x396/aae3930732/1789636317?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 3 hours | 3 hrs left"
+    },
+    {
+      "id": "everand-1056868175",
+      "title": "A Pocket History of Human Evolution: How We Became Sapiens",
+      "authors": [
+        "Silvana Condemi"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/1056868175/A-Pocket-History-of-Human-Evolution-How-We-Became-Sapiens",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/1056868175/298x396/746d4056c0/1795211831?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 197 pages | 197 pages to go"
+    },
+    {
+      "id": "everand-1041081388",
+      "title": "Vanished Giants: The Lost World of the Ice Age",
+      "authors": [
+        "Anthony J. Stuart"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/1041081388/Vanished-Giants-The-Lost-World-of-the-Ice-Age",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/1041081388/298x396/ad62fae7c9/1794613340?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 5% read · 552 pages | 526 pages to go"
+    },
+    {
+      "id": "everand-629981603",
+      "title": "The Wind in the Willows",
+      "authors": [
+        "Kenneth Grahame"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/629981603",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/629981603/396x396/25373bc045/1785356972?v=1",
+      "status": "reading",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 7 hours | 6 hrs 59 mins left"
+    },
+    {
+      "id": "everand-939496232",
+      "title": "What’s Really Going On in Machine Learning? Some Minimal Models",
+      "authors": [
+        "Stephen Wolfram"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/939496232/What-s-Really-Going-On-in-Machine-Learning-Some-Minimal-Models",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/939496232/298x396/31ca47c83e/1782821971?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 107 pages | 107 pages to go"
+    },
+    {
+      "id": "everand-608604267",
+      "title": "Transformer: The Deep Chemistry of Life and Death",
+      "authors": [
+        "Nick Lane"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/608604267/Transformer-The-Deep-Chemistry-of-Life-and-Death",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/608604267/298x396/2af9d46d5c/1791229776?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 577 pages | 577 pages to go"
+    },
+    {
+      "id": "everand-624275598",
+      "title": "The Great Gatsby",
+      "authors": [
+        "F. Scott Fitzgerald"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/624275598",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/624275598/396x396/e7363c5a05/1783004266?v=1",
+      "status": "finished",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 100% listened"
+    },
+    {
+      "id": "everand-225115406",
+      "title": "The Great Gatsby: The Only Authorized Edition",
+      "authors": [
+        "F. Scott Fitzgerald"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/225115406/The-Great-Gatsby-The-Only-Authorized-Edition",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/225115406/298x396/f0889d2765/1795189284?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 230 pages | 230 pages to go"
+    },
+    {
+      "id": "everand-794684535",
+      "title": "The Mapp & Lucia Collection: Volume 1",
+      "authors": [
+        "E. F. Benson"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/794684535",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/794684535/396x396/66c288a78d/1785627452?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 27 hours | 27 hrs left"
+    },
+    {
+      "id": "everand-712106874",
+      "title": "Never Let Me Go: 20th anniversary edition",
+      "authors": [
+        "Kazuo Ishiguro"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/712106874",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/712106874/396x396/3968086b64/1795047566?v=1",
+      "status": "finished",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 100% listened"
+    },
+    {
+      "id": "everand-587756728",
+      "title": "Life Ascending: The Ten Great Inventions of Evolution",
+      "authors": [
+        "Nick Lane"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/587756728/Life-Ascending-The-Ten-Great-Inventions-of-Evolution",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/587756728/298x396/1e7c2b8198/1757788337?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 520 pages | 520 pages to go"
+    },
+    {
+      "id": "everand-515132382",
+      "title": "Computation and the Future of the Human Condition",
+      "authors": [
+        "Stephen Wolfram"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/515132382/Computation-and-the-Future-of-the-Human-Condition",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/515132382/298x396/7cd963d0fd/1752175834?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 50 pages | 50 pages to go"
+    },
+    {
+      "id": "everand-579534090",
+      "title": "The Shape of a Life: One Mathematician's Search for the Universe's Hidden Geometry",
+      "authors": [
+        "Shing-Tung Yau"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/579534090/The-Shape-of-a-Life-One-Mathematician-s-Search-for-the-Universe-s-Hidden-Geometry",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/579534090/298x396/f4ca233396/1797028225?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 536 pages | 536 pages to go"
+    },
+    {
+      "id": "everand-641477734",
+      "title": "The Equations of Life: How Physics Shapes Evolution",
+      "authors": [
+        "Charles Cockell"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/641477734/The-Equations-of-Life-How-Physics-Shapes-Evolution",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/641477734/298x396/b7aa7ca4f4/1754364631?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 537 pages | 537 pages to go"
+    },
+    {
+      "id": "everand-757685951",
+      "title": "The Hotel Avocado: The number one bestselling novel from the multi-million selling author",
+      "authors": [
+        "Bob Mortimer"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/757685951/The-Hotel-Avocado-The-number-one-bestselling-novel-from-the-multi-million-selling-author",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/757685951/298x396/df80a31bcd/1795189587?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 418 pages | 418 pages to go"
+    },
+    {
+      "id": "everand-505640505",
+      "title": "Troy: The Greek Myths Reimagined",
+      "authors": [
+        "Stephen Fry"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/505640505/Troy-The-Greek-Myths-Reimagined",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/505640505/298x396/ff5c5c362c/1757862128?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 545 pages | 545 pages to go"
+    },
+    {
+      "id": "everand-451959845",
+      "title": "Heroes: The Greek Myths Reimagined",
+      "authors": [
+        "Stephen Fry"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/451959845/Heroes-The-Greek-Myths-Reimagined",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/451959845/298x396/5757a2ce75/1757899082?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 649 pages | 649 pages to go"
+    },
+    {
+      "id": "everand-641528807",
+      "title": "Existential Physics: A Scientist's Guide to Life's Biggest Questions",
+      "authors": [
+        "Sabine Hossenfelder"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/641528807/Existential-Physics-A-Scientist-s-Guide-to-Life-s-Biggest-Questions",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/641528807/298x396/d2600c8ff6/1757759719?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 367 pages | 367 pages to go"
+    },
+    {
+      "id": "everand-336810769",
+      "title": "801 Things You Should Know: From Greek Philosophy to Today's Technology, Theories, Events, Discoveries, Trends, and Movements That Matter",
+      "authors": [
+        "David Olsen"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/336810769/801-Things-You-Should-Know-From-Greek-Philosophy-to-Today-s-Technology-Theories-Events-Discoveries-Trends-and-Movements-That-Matter",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/336810769/298x396/7da3231fd3/1796921667?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 263 pages | 263 pages to go"
+    },
+    {
+      "id": "everand-472063415",
+      "title": "Void: The Strange Physics of Nothing",
+      "authors": [
+        "James Owen Weatherall"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/472063415/Void-The-Strange-Physics-of-Nothing",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/472063415/298x396/2652469fe5/1797305985?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 284 pages | 284 pages to go"
+    },
+    {
+      "id": "everand-590867984",
+      "title": "The Biggest Ideas in the Universe 1: Space, Time and Motion",
+      "authors": [
+        "Sean Carroll"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/590867984/The-Biggest-Ideas-in-the-Universe-1-Space-Time-and-Motion",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/590867984/298x396/f5f8e94b08/1762488527?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 417 pages | 417 pages to go"
+    },
+    {
+      "id": "everand-433020235",
+      "title": "The Particle at the End of the Universe: Winner of the Royal Society Winton Prize",
+      "authors": [
+        "Sean Carroll"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/433020235/The-Particle-at-the-End-of-the-Universe-Winner-of-the-Royal-Society-Winton-Prize",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/433020235/298x396/897b1857f0/1765425143?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 501 pages | 501 pages to go"
+    },
+    {
+      "id": "everand-209286894",
+      "title": "Dracula",
+      "authors": [
+        "Bram Stoker"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/209286894/Dracula",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/209286894/298x396/37bd06f631/1796067714?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 591 pages | 591 pages to go"
+    },
+    {
+      "id": "everand-647676756",
+      "title": "In Search of Schrödinger’s Cat: Quantum Physics and Reality",
+      "authors": [
+        "John Gribbin"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/647676756",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/647676756/396x396/f75855335e/1778975454?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 9 hours | 9 hrs left"
+    },
+    {
+      "id": "everand-992049247",
+      "title": "Deep Utopia: Life and Meaning in a Solved World",
+      "authors": [
+        "Nick Bostrom"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/992049247/Deep-Utopia-Life-and-Meaning-in-a-Solved-World",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/992049247/298x396/bd533c45cf/1795191426?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 863 pages | 863 pages to go"
+    },
+    {
+      "id": "everand-647873691",
+      "title": "Beren and Lúthien",
+      "authors": [
+        "J. R. R. Tolkien"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/647873691",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/647873691/396x396/6b28fb5ab1/1760681595?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 6 hours | 6 hrs left"
+    },
+    {
+      "id": "everand-932861849",
+      "title": "Frankenstein",
+      "authors": [
+        "Mary Shelley"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/932861849/Frankenstein",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/932861849/298x396/f1b609596b/1782856771?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 299 pages | 299 pages to go"
+    },
+    {
+      "id": "everand-433020154",
+      "title": "Are You Smart Enough to Work at Google?: Fiendish Interview Questions and Puzzles from the World's Top Companies",
+      "authors": [
+        "William Poundstone"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/433020154/Are-You-Smart-Enough-to-Work-at-Google-Fiendish-Interview-Questions-and-Puzzles-from-the-World-s-Top-Companies",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/433020154/298x396/b6925f12d1/1765425078?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 386 pages | 386 pages to go"
+    },
+    {
+      "id": "everand-295399399",
+      "title": "Jekyll and Hyde",
+      "authors": [
+        "Robert Louis Stevenson"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/295399399/Jekyll-and-Hyde",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/295399399/298x396/659907e778/1794234646?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 108 pages | 108 pages to go"
+    },
+    {
+      "id": "everand-451006893",
+      "title": "Some Assembly Required: Decoding Four Billion Years of Life, from Ancient Fossils to DNA",
+      "authors": [
+        "Neil Shubin"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/451006893/Some-Assembly-Required-Decoding-Four-Billion-Years-of-Life-from-Ancient-Fossils-to-DNA",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/451006893/298x396/a6e81584d5/1762490978?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 345 pages | 345 pages to go"
+    },
+    {
+      "id": "everand-919718141",
+      "title": "Replaceable You: Adventures in Human Anatomy",
+      "authors": [
+        "Mary Roach"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/919718141/Replaceable-You-Adventures-in-Human-Anatomy",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/919718141/298x396/4c931ab22f/1794925340?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 373 pages | 373 pages to go"
+    },
+    {
+      "id": "everand-641478141",
+      "title": "My Early Life",
+      "authors": [
+        "Winston Churchill"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/641478141/My-Early-Life",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/641478141/298x396/55c90ff5fd/1754038649?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 509 pages | 509 pages to go"
+    },
+    {
+      "id": "everand-711235382",
+      "title": "The Complete Mapp and Lucia, Vol. 1",
+      "authors": [
+        "E. F. Benson"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/711235382",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/711235382/396x396/376dc3faf1/1781160290?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 26 hours | 26 hrs left"
+    },
+    {
+      "id": "everand-263910703",
+      "title": "Queen Lucia",
+      "authors": [
+        "E. F. Benson"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/263910703/Queen-Lucia",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/263910703/298x396/fb60ef2401/1758025162?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 340 pages | 340 pages to go"
+    },
+    {
+      "id": "everand-366684179",
+      "title": "MAPP AND LUCIA: Enriched edition. From Riseholme to Tilling, invitations and gossip decide who's in charge",
+      "authors": [
+        "E. F. Benson"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/366684179/MAPP-AND-LUCIA-Enriched-edition-From-Riseholme-to-Tilling-invitations-and-gossip-decide-who-s-in-charge",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/366684179/298x396/86174e1a7b/1796218955?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 2,158 pages | 2,158 pages to go"
+    },
+    {
+      "id": "everand-641258284",
+      "title": "The Sellout",
+      "authors": [
+        "Paul Beatty"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/641258284",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/641258284/396x396/1d252a8b70/1784288961?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 9 hours | 9 hrs left"
+    },
+    {
+      "id": "everand-649245335",
+      "title": "The Silmarillion",
+      "authors": [
+        "J. R. R. Tolkien"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/649245335",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/649245335/396x396/7e058208f0/1788230794?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 14 hours | 14 hrs left"
+    },
+    {
+      "id": "everand-711586622",
+      "title": "100 Greatest Poems",
+      "authors": [
+        "Charles Baudelaire"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/711586622",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/711586622/396x396/be3471d810/1796105151?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 3 hours | 3 hrs left"
+    },
+    {
+      "id": "everand-819981754",
+      "title": "The Hitchhiker's Guide To The Galaxy: Primary Phase",
+      "authors": [
+        "Douglas Adams"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/819981754",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/819981754/396x396/edffa2ac01/1794556377?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 3 hours | 3 hrs left"
+    },
+    {
+      "id": "everand-812711762",
+      "title": "The Demon in the Machine: How Hidden Webs of Information Are Finally Solving the Mystery of Life",
+      "authors": [
+        "Paul Davies"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/812711762/The-Demon-in-the-Machine-How-Hidden-Webs-of-Information-Are-Finally-Solving-the-Mystery-of-Life",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/812711762/298x396/64fbbf525d/1794474889?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 386 pages | 386 pages to go"
+    },
+    {
+      "id": "everand-813575798",
+      "title": "The Origin of Life",
+      "authors": [
+        "Paul Davies"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/813575798/The-Origin-of-Life",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/813575798/298x396/c058b772a0/1796808594?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 441 pages | 441 pages to go"
+    },
+    {
+      "id": "everand-813579017",
+      "title": "The Goldilocks Enigma: Why is the Universe Just Right for Life?",
+      "authors": [
+        "Paul Davies"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/813579017/The-Goldilocks-Enigma-Why-is-the-Universe-Just-Right-for-Life",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/813579017/298x396/fbe596525b/1795248655?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 568 pages | 568 pages to go"
+    },
+    {
+      "id": "everand-812748839",
+      "title": "What's Eating the Universe?: And Other Cosmic Questions",
+      "authors": [
+        "Paul Davies"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/812748839/What-s-Eating-the-Universe-And-Other-Cosmic-Questions",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/812748839/298x396/c20528d806/1794908095?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 217 pages | 217 pages to go"
+    },
+    {
+      "id": "everand-813587176",
+      "title": "The Character of Physical Law",
+      "authors": [
+        "Richard P Feynman"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/813587176/The-Character-of-Physical-Law",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/813587176/298x396/b1f8d5e131/1795249219?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 267 pages | 267 pages to go"
+    },
+    {
+      "id": "everand-813588055",
+      "title": "God and the New Physics",
+      "authors": [
+        "Paul Davies"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/813588055/God-and-the-New-Physics",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/813588055/298x396/176b2e709a/1795854673?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 450 pages | 450 pages to go"
+    },
+    {
+      "id": "everand-813590452",
+      "title": "About Time: Einstein's Unfinished Revolution",
+      "authors": [
+        "Paul Davies"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/813590452/About-Time-Einstein-s-Unfinished-Revolution",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/813590452/298x396/a0050a3c82/1793347147?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 565 pages | 565 pages to go"
+    },
+    {
+      "id": "everand-813587760",
+      "title": "How to Build a Time Machine",
+      "authors": [
+        "Paul Davies"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/813587760/How-to-Build-a-Time-Machine",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/813587760/298x396/f8e1f8aa66/1797326627?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 160 pages | 160 pages to go"
+    },
+    {
+      "id": "everand-495235279",
+      "title": "The Code Breaker",
+      "authors": [
+        "Walter Isaacson"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/495235279/The-Code-Breaker",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/495235279/298x396/58581d8015/1796650365?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 932 pages | 932 pages to go"
+    },
+    {
+      "id": "everand-366352174",
+      "title": "Clockwork Boys",
+      "authors": [
+        "T. Kingfisher"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/366352174/Clockwork-Boys",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/366352174/298x396/57cf483022/1793953002?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 324 pages | 324 pages to go"
+    },
+    {
+      "id": "everand-637918753",
+      "title": "A Wizard's Guide to Defensive Baking",
+      "authors": [
+        "T. Kingfisher"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/637918753",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/637918753/396x396/f75cd41241/1789661612?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 8 hours | 8 hrs left"
+    },
+    {
+      "id": "everand-467994387",
+      "title": "A Wizard's Guide To Defensive Baking",
+      "authors": [
+        "T. Kingfisher"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/467994387/A-Wizard-s-Guide-To-Defensive-Baking",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/467994387/298x396/2f8faf0aac/1768025968?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 345 pages | 345 pages to go"
+    },
+    {
+      "id": "everand-641482854",
+      "title": "Botanical Folk Tales of Britain and Ireland",
+      "authors": [
+        "Lisa Schneidau"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/641482854/Botanical-Folk-Tales-of-Britain-and-Ireland",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/641482854/298x396/007f4a9797/1787600049?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 242 pages | 242 pages to go"
+    },
+    {
+      "id": "everand-641385762",
+      "title": "Botanical Folk Tales of Britain and Ireland",
+      "authors": [
+        "Lisa Schneidau"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/641385762",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/641385762/396x396/f4decb3cbd/1772810121?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 4 hours | 4 hrs left"
+    },
+    {
+      "id": "everand-745335592",
+      "title": "Sipsworth",
+      "authors": [
+        "Simon Van Booy"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/745335592/Sipsworth",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/745335592/298x396/f6c84fd9de/1788237755?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 223 pages | 223 pages to go"
+    },
+    {
+      "id": "everand-743787013",
+      "title": "Sipsworth",
+      "authors": [
+        "Simon Van Booy"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/743787013",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/743787013/396x396/a46b79e7fd/1785587416?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 5 hours | 5 hrs left"
+    },
+    {
+      "id": "everand-187107518",
+      "title": "Les Misérables",
+      "authors": [
+        "Victor Hugo"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/187107518/Les-Miserables",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/187107518/298x396/4da0efb5e8/1761257904?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 2,517 pages | 2,517 pages to go"
+    },
+    {
+      "id": "everand-660266610",
+      "title": "The Classic Hundred Poems: All-Time Favorites",
+      "authors": [
+        "Highbridge Company"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/660266610",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/660266610/396x396/e3aa2c7c7a/1785404575?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 6 hours | 6 hrs left"
+    },
+    {
+      "id": "everand-639032971",
+      "title": "Goethe: A Very Short Introduction",
+      "authors": [
+        "Ritchie Robetson"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/639032971",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/639032971/396x396/30432a987c/1785401846?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 4 hours | 4 hrs left"
+    },
+    {
+      "id": "everand-290266677",
+      "title": "Boltzmanns Atom: The Great Debate That Launched A Revolution In Physics",
+      "authors": [
+        "David Lindley"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/290266677/Boltzmanns-Atom-The-Great-Debate-That-Launched-A-Revolution-In-Physics",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/290266677/298x396/13954e1b3e/1794839177?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks",
+        "physics"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 380 pages | 380 pages to go"
+    },
+    {
+      "id": "everand-684623913",
+      "title": "Genius: The Life and Science of Richard Feynman",
+      "authors": [
+        "James Gleick"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/684623913/Genius-The-Life-and-Science-of-Richard-Feynman",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/684623913/298x396/85a63ae663/1757730275?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 1,025 pages | 1,025 pages to go"
+    },
+    {
+      "id": "everand-163636696",
+      "title": "Writing to Learn: How to Write - and Think - Clearly About Any Subject at All",
+      "authors": [
+        "William Zinsser"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/163636696/Writing-to-Learn-How-to-Write-and-Think-Clearly-About-Any-Subject-at-All",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/163636696/298x396/5646bff087/1797002683?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 340 pages | 340 pages to go"
+    },
+    {
+      "id": "everand-579261459",
+      "title": "Suit Preference: The Abused and Misused Signal",
+      "authors": [
+        "James Marsh Sternberg MD"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/579261459/Suit-Preference-The-Abused-and-Misused-Signal",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/579261459/298x396/42f8c8ddf5/1752110377?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 233 pages | 233 pages to go"
+    },
+    {
+      "id": "everand-535247439",
+      "title": "To Bid or Not To Bid",
+      "authors": [
+        "Larry Cohen"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/535247439/To-Bid-or-Not-To-Bid",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/535247439/298x396/74cc6437e7/1757881009?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 364 pages | 364 pages to go"
+    },
+    {
+      "id": "everand-530538538",
+      "title": "Quantum Field Theory Demystified",
+      "authors": [
+        "David McMahon"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/530538538/Quantum-Field-Theory-Demystified",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/530538538/298x396/3034ee3493/1796183429?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 484 pages | 484 pages to go"
+    },
+    {
+      "id": "everand-524431407",
+      "title": "Tournament Bridge for Advanced Players: Fourth Edition 2021",
+      "authors": [
+        "Ken Casey"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/524431407/Tournament-Bridge-for-Advanced-Players-Fourth-Edition-2021",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/524431407/298x396/b8fadfa16a/1757828220?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 1,137 pages | 1,137 pages to go"
+    },
+    {
+      "id": "everand-678559082",
+      "title": "Putting Ourselves Back in the Equation: Why Physicists Are Studying Human Consciousness and AI to Unravel the Mysteries of the Universe",
+      "authors": [
+        "George Musser"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/678559082/Putting-Ourselves-Back-in-the-Equation-Why-Physicists-Are-Studying-Human-Consciousness-and-AI-to-Unravel-the-Mysteries-of-the-Universe",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/678559082/298x396/bde99b8003/1777090672?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 479 pages | 479 pages to go"
+    },
+    {
+      "id": "everand-575014106",
+      "title": "Trump Promotion: The Uppercut",
+      "authors": [
+        "James Marsh Sternberg MD"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/575014106/Trump-Promotion-The-Uppercut",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/575014106/298x396/931b71ce48/1752116589?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 215 pages | 215 pages to go"
+    },
+    {
+      "id": "everand-368882782",
+      "title": "Who Said That?: The Stories Behind Familiar Expressions",
+      "authors": [
+        "J. Ajlouny"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/368882782/Who-Said-That-The-Stories-Behind-Familiar-Expressions",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/368882782/298x396/873800c739/1757965349?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 118 pages | 118 pages to go"
+    },
+    {
+      "id": "everand-379523089",
+      "title": "The Mind-Gut Connection: How the Hidden Conversation Within Our Bodies Impacts Our Mood, Our Choices, and Our Overall Health",
+      "authors": [
+        "Emeran Mayer"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/379523089/The-Mind-Gut-Connection-How-the-Hidden-Conversation-Within-Our-Bodies-Impacts-Our-Mood-Our-Choices-and-Our-Overall-Health",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/379523089/298x396/1ed495340d/1797184253?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 407 pages | 407 pages to go"
+    },
+    {
+      "id": "everand-535247680",
+      "title": "Countdown to Winning Bridge",
+      "authors": [
+        "Tim Bourke"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/535247680/Countdown-to-Winning-Bridge",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/535247680/298x396/e88bcd3402/1752148468?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 351 pages | 351 pages to go"
+    },
+    {
+      "id": "everand-433020052",
+      "title": "From Eternity to Here: The Quest for the Ultimate Theory of Time",
+      "authors": [
+        "Sean Carroll"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/433020052/From-Eternity-to-Here-The-Quest-for-the-Ultimate-Theory-of-Time",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/433020052/298x396/ed6b59d1c5/1754202960?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks",
+        "physics"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 916 pages | 916 pages to go"
+    },
+    {
+      "id": "everand-336813788",
+      "title": "Roget's Thesaurus of Words for Intellectuals: Synonyms, Antonyms, and Related Terms Every Smart Person Should Know How to Use",
+      "authors": [
+        "David Olsen"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/336813788/Roget-s-Thesaurus-of-Words-for-Intellectuals-Synonyms-Antonyms-and-Related-Terms-Every-Smart-Person-Should-Know-How-to-Use",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/336813788/298x396/3c0a33cfc3/1796921365?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 712 pages | 712 pages to go"
+    },
+    {
+      "id": "everand-637887507",
+      "title": "Time Reborn: From the Crisis in Physics to the Future of the Universe",
+      "authors": [
+        "Lee Smolin"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/637887507",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/637887507/396x396/cf45d3656b/1789667498?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 10 hours | 10 hrs left"
+    },
+    {
+      "id": "everand-689523040",
+      "title": "Lost in Math: How Beauty Leads Physics Astray",
+      "authors": [
+        "Sabine Hossenfelder"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/689523040",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/689523040/396x396/7204555887/1789773035?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 8 hours | 8 hrs left"
+    },
+    {
+      "id": "everand-236831786",
+      "title": "For Whom the Bell Tolls",
+      "authors": [
+        "Ernest Hemingway"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/236831786/For-Whom-the-Bell-Tolls",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/236831786/298x396/628d5ecb17/1784205340?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 719 pages | 719 pages to go"
+    },
+    {
+      "id": "everand-352394702",
+      "title": "Frommer's Istanbul day by day",
+      "authors": [
+        "Terry Richardson"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/352394702/Frommer-s-Istanbul-day-by-day",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/352394702/298x396/dccfd76cb7/1752348143?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 423 pages | 423 pages to go"
+    },
+    {
+      "id": "everand-171086540",
+      "title": "Genius: The Life and Science of Richard Feynman",
+      "authors": [
+        "James Gleick"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/171086540/Genius-The-Life-and-Science-of-Richard-Feynman",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/171086540/298x396/e5b3c7a781/1796671612?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 1,023 pages | 1,023 pages to go"
+    },
+    {
+      "id": "everand-428327755",
+      "title": "Six Impossible Things: The ‘Quanta of Solace’ and the Mysteries of the Subatomic World",
+      "authors": [
+        "John Gribbin"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/428327755/Six-Impossible-Things-The-Quanta-of-Solace-and-the-Mysteries-of-the-Subatomic-World",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/428327755/298x396/739a000b30/1764962771?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 117 pages | 117 pages to go"
+    },
+    {
+      "id": "everand-262790864",
+      "title": "Human Universe",
+      "authors": [
+        "Professor Brian Cox"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/262790864/Human-Universe",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/262790864/298x396/9527c5a84d/1796146639?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 403 pages | 403 pages to go"
+    },
+    {
+      "id": "everand-353164680",
+      "title": "The Joy of X: A Guided Tour of Mathematics, from One to Infinity",
+      "authors": [
+        "Steven Strogatz"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/353164680/The-Joy-of-X-A-Guided-Tour-of-Mathematics-from-One-to-Infinity",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/353164680/298x396/50c7a10794/1764943517?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 376 pages | 376 pages to go"
+    },
+    {
+      "id": "everand-689373029",
+      "title": "Success and Luck: Good Fortune and the Myth of Meritocracy",
+      "authors": [
+        "Robert H Frank"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/689373029",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/689373029/396x396/70534ca763/1789771711?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 5 hours | 5 hrs left"
+    },
+    {
+      "id": "everand-472063383",
+      "title": "Black Hole: How an Idea Abandoned by Newtonians, Hated by Einstein, and Gambled on by Hawking Became Loved",
+      "authors": [
+        "Marcia Bartusiak"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/472063383/Black-Hole-How-an-Idea-Abandoned-by-Newtonians-Hated-by-Einstein-and-Gambled-on-by-Hawking-Became-Loved",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/472063383/298x396/05530df75f/1793216141?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 334 pages | 334 pages to go"
+    },
+    {
+      "id": "everand-433020062",
+      "title": "Head in the Cloud: Dispatches from a Post-Fact World",
+      "authors": [
+        "William Poundstone"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/433020062/Head-in-the-Cloud-Dispatches-from-a-Post-Fact-World",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/433020062/298x396/a2445d7797/1762490333?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 378 pages | 378 pages to go"
+    },
+    {
+      "id": "everand-433019947",
+      "title": "How to Predict the Unpredictable: The Art of Outsmarting Almost Everybody",
+      "authors": [
+        "William Poundstone"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/433019947/How-to-Predict-the-Unpredictable-The-Art-of-Outsmarting-Almost-Everybody",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/433019947/298x396/0c5f0465db/1765425184?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 354 pages | 354 pages to go"
+    },
+    {
+      "id": "everand-433020334",
+      "title": "How to Predict Everything: The Formula Transforming What We Know About Life and the Universe",
+      "authors": [
+        "William Poundstone"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/433020334/How-to-Predict-Everything-The-Formula-Transforming-What-We-Know-About-Life-and-the-Universe",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/433020334/298x396/38edec9557/1762490970?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 406 pages | 406 pages to go"
+    },
+    {
+      "id": "everand-433020268",
+      "title": "Priceless: The Hidden Psychology of Value",
+      "authors": [
+        "William Poundstone"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/433020268/Priceless-The-Hidden-Psychology-of-Value",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/433020268/298x396/9def2b6312/1765425066?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 504 pages | 504 pages to go"
+    },
+    {
+      "id": "everand-508548684",
+      "title": "How Do You Fight a Horse-Sized Duck?: And Other Perplexing Puzzles from the Toughest Interviews in the World",
+      "authors": [
+        "William Poundstone"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/508548684/How-Do-You-Fight-a-Horse-Sized-Duck-And-Other-Perplexing-Puzzles-from-the-Toughest-Interviews-in-the-World",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/508548684/298x396/20ab8de56b/1762781426?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 410 pages | 410 pages to go"
+    },
+    {
+      "id": "everand-224733961",
+      "title": "Olive Kitteridge: The Beloved Pulitzer Prize-Winning Novel",
+      "authors": [
+        "Elizabeth Strout"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/224733961/Olive-Kitteridge-The-Beloved-Pulitzer-Prize-Winning-Novel",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/224733961/298x396/9a6e988467/1795189443?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 376 pages | 376 pages to go"
+    },
+    {
+      "id": "everand-433020155",
+      "title": "The Ends of the World: Volcanic Apocalypses, Lethal Oceans and Our Quest to Understand Earth's Past Mass Extinctions",
+      "authors": [
+        "Peter Brannen"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/433020155/The-Ends-of-the-World-Volcanic-Apocalypses-Lethal-Oceans-and-Our-Quest-to-Understand-Earth-s-Past-Mass-Extinctions",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/433020155/298x396/7768445139/1776344604?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 451 pages | 451 pages to go"
+    },
+    {
+      "id": "everand-395626627",
+      "title": "Quantum Physics: A Beginners Guide to How Quantum Physics Affects Everything around Us",
+      "authors": [
+        "ScreenMagic University"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/395626627/Quantum-Physics-A-Beginners-Guide-to-How-Quantum-Physics-Affects-Everything-around-Us",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/395626627/298x396/3c2c6b81cc/1757934483?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 156 pages | 156 pages to go"
+    },
+    {
+      "id": "everand-485159165",
+      "title": "Exactly: How Precision Engineers Created the Modern World",
+      "authors": [
+        "Simon Winchester"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/485159165/Exactly-How-Precision-Engineers-Created-the-Modern-World",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/485159165/298x396/2d1d76eeae/1796374096?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 635 pages | 635 pages to go"
+    },
+    {
+      "id": "everand-239440081",
+      "title": "500 Words You Should Know",
+      "authors": [
+        "Caroline Taggart"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/239440081/500-Words-You-Should-Know",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/239440081/298x396/47e1f6d74c/1780462977?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 226 pages | 226 pages to go"
+    },
+    {
+      "id": "everand-433020272",
+      "title": "Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime",
+      "authors": [
+        "Sean Carroll"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/433020272/Something-Deeply-Hidden-Quantum-Worlds-and-the-Emergence-of-Spacetime",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/433020272/298x396/316324b931/1752261103?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 468 pages | 468 pages to go"
+    },
+    {
+      "id": "everand-712232952",
+      "title": "Narrative Verse Volume 3",
+      "authors": [
+        "Christina Rossetti"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/712232952",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/audiobook_square_badge/712232952/396x396/02911540af/1772332287?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 1 hour | 1 hr left"
+    },
+    {
+      "id": "everand-320724935",
+      "title": "Island of the Blue Dolphins: The Complete Reader's Edition",
+      "authors": [
+        "Scott O'Dell"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/320724935/Island-of-the-Blue-Dolphins-The-Complete-Reader-s-Edition",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/320724935/298x396/c06621d493/1788506936?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 442 pages | 442 pages to go"
+    },
+    {
+      "id": "everand-391328553",
+      "title": "The Beginning and the End of Everything: From the Big Bang to the End of the Universe",
+      "authors": [
+        "Paul Parsons"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/391328553/The-Beginning-and-the-End-of-Everything-From-the-Big-Bang-to-the-End-of-the-Universe",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/391328553/298x396/e304e55db9/1757939494?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 372 pages | 372 pages to go"
+    },
+    {
+      "id": "everand-485247984",
+      "title": "Foundation",
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/485247984/Foundation",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/485247984/298x396/65edc6fbbb/1797079572?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 316 pages | 316 pages to go"
+    },
+    {
+      "id": "everand-242584963",
+      "title": "Human Universe",
+      "authors": [
+        "Professor Brian Cox"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/242584963/Human-Universe",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/242584963/298x396/5e9dd23a38/1796918598?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 516 pages | 516 pages to go"
+    },
+    {
+      "id": "everand-362368583",
+      "title": "Science: A History in 100 Experiments",
+      "authors": [
+        "John Gribbin"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/362368583/Science-A-History-in-100-Experiments",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/362368583/298x396/9788a832df/1791368583?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 586 pages | 586 pages to go"
+    },
+    {
+      "id": "everand-446013358",
+      "title": "VOX",
+      "authors": [
+        "Christina Dalcher"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/446013358/VOX",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/446013358/298x396/08a3bc7f93/1796912432?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 416 pages | 416 pages to go"
+    },
+    {
+      "id": "everand-234816503",
+      "title": "David Mitchell: Back Story",
+      "authors": [
+        "David Mitchell"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/234816503/David-Mitchell-Back-Story",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/234816503/298x396/688812301e/1796147287?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 488 pages | 488 pages to go"
+    },
+    {
+      "id": "everand-234089815",
+      "title": "Everyday English for Grown-ups: Getting to grips with the basics",
+      "authors": [
+        "Michelle Finlay"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/234089815/Everyday-English-for-Grown-ups-Getting-to-grips-with-the-basics",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/234089815/298x396/c6d43d99d3/1765911568?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 177 pages | 177 pages to go"
+    },
+    {
+      "id": "everand-234816810",
+      "title": "Papillon",
+      "authors": [
+        "Henri Charrière"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/234816810/Papillon",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/234816810/298x396/9fd8732fb6/1797303983?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 928 pages | 928 pages to go"
+    },
+    {
+      "id": "everand-641484965",
+      "title": "The Importance of Being Interested: Adventures in Scientific Curiosity",
+      "authors": [
+        "Robin Ince"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/641484965",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/641484965/396x396/fef45d8b20/1786998906?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 11 hours | 11 hrs left"
+    },
+    {
+      "id": "everand-263910652",
+      "title": "The Sign of the Four",
+      "authors": [
+        "Arthur Conan Doyle"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/263910652/The-Sign-of-the-Four",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/263910652/298x396/d0a15380fe/1758027276?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 197 pages | 197 pages to go"
+    },
+    {
+      "id": "everand-288765941",
+      "title": "30-Second Ancient China: The 50 most important achievements of a timeless civilization, each explained in half a minute",
+      "authors": [
+        "Dr. Yijie Sung"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/288765941/30-Second-Ancient-China-The-50-most-important-achievements-of-a-timeless-civilization-each-explained-in-half-a-minute",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/288765941/298x396/a0478bc317/1752384242?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 251 pages | 251 pages to go"
+    },
+    {
+      "id": "everand-711156677",
+      "title": "Klara and the Sun: The Times and Sunday Times Book of the Year",
+      "authors": [
+        "Kazuo Ishiguro"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/711156677",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/711156677/396x396/c235b0a45b/1796920021?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 10 hours | 10 hrs left"
+    },
+    {
+      "id": "everand-416481665",
+      "title": "Tidelands: THE RICHARD AND JUDY BESTSELLER",
+      "authors": [
+        "Philippa Gregory"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/416481665/Tidelands-THE-RICHARD-AND-JUDY-BESTSELLER",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/416481665/298x396/a3d3b351b4/1795190728?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 628 pages | 628 pages to go"
+    },
+    {
+      "id": "everand-236832013",
+      "title": "Complete Short Stories Of Ernest Hemingway: The Finca Vigia Edition",
+      "authors": [
+        "Ernest Hemingway"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/236832013/Complete-Short-Stories-Of-Ernest-Hemingway-The-Finca-Vigia-Edition",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/236832013/298x396/bb8aa39236/1796056918?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 1,168 pages | 1,168 pages to go"
+    },
+    {
+      "id": "everand-647535855",
+      "title": "Liftoff: Elon Musk and the Desperate Early Days That Launched SpaceX",
+      "authors": [
+        "Eric Berger"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/647535855",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/647535855/396x396/059700c0c8/1778975873?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 9 hours | 9 hrs left"
+    },
+    {
+      "id": "everand-485233910",
+      "title": "The Colour of Bee Larkham’s Murder",
+      "authors": [
+        "Sarah J. Harris"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/485233910/The-Colour-of-Bee-Larkham-s-Murder",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/485233910/298x396/9053bd541a/1796741118?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 551 pages | 551 pages to go"
+    },
+    {
+      "id": "everand-649613065",
+      "title": "A Game of Thrones",
+      "authors": [
+        "George R. R. Martin"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/649613065",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/649613065/396x396/a970d1d73b/1792688649?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 33 hours | 33 hrs left"
+    },
+    {
+      "id": "everand-688680406",
+      "title": "Tarnsman of Gor",
+      "authors": [
+        "John Norman"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/688680406",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/688680406/396x396/384517cdb6/1789774557?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 7 hours | 7 hrs left"
+    },
+    {
+      "id": "everand-140059682",
+      "title": "Tarnsman of Gor",
+      "authors": [
+        "John Norman"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/140059682/Tarnsman-of-Gor",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/140059682/298x396/413b76fdfc/1796952087?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 309 pages | 309 pages to go"
+    },
+    {
+      "id": "everand-281824786",
+      "title": "The Dark Lord of Derkholm",
+      "authors": [
+        "Diana Wynne Jones"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/281824786/The-Dark-Lord-of-Derkholm",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/281824786/298x396/516fa946b1/1795178916?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 491 pages | 491 pages to go"
+    },
+    {
+      "id": "everand-391464984",
+      "title": "Snow White, Blood Red",
+      "authors": [
+        "Neil Gaiman"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/391464984/Snow-White-Blood-Red",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/391464984/298x396/714a5b6a5a/1794622502?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 481 pages | 481 pages to go"
+    },
+    {
+      "id": "everand-419671721",
+      "title": "This Tender Land: A Novel",
+      "authors": [
+        "William Kent Krueger"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/419671721/This-Tender-Land-A-Novel",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/419671721/298x396/9b35e296bd/1796393323?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 621 pages | 621 pages to go"
+    },
+    {
+      "id": "everand-234818013",
+      "title": "How to Talk to Anyone: 92 Little Tricks for Big Success in Relationships",
+      "authors": [
+        "Leil Lowndes"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/234818013/How-to-Talk-to-Anyone-92-Little-Tricks-for-Big-Success-in-Relationships",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/234818013/298x396/dd796deb75/1796739198?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 424 pages | 424 pages to go"
+    },
+    {
+      "id": "everand-26477121",
+      "title": "String Theory For Dummies",
+      "authors": [
+        "Andrew Zimmerman Jones"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/26477121/String-Theory-For-Dummies",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/26477121/298x396/75e22ebafa/1761257160?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 612 pages | 612 pages to go"
+    },
+    {
+      "id": "everand-638513717",
+      "title": "The Lightness Being: Mass, Ether, and the Unification of Forces",
+      "authors": [
+        "Frank Wilcze"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/listen/638513717",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/audiobook_square_badge/638513717/396x396/39604cc4f6/1785399338?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Audiobooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Audiobook · 6 hours | 6 hrs left"
+    },
+    {
+      "id": "everand-362368670",
+      "title": "What We Cannot Know: Explorations at the Edge of Knowledge",
+      "authors": [
+        "Marcus du Sautoy"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/362368670/What-We-Cannot-Know-Explorations-at-the-Edge-of-Knowledge",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/362368670/298x396/9e18409d2d/1796919119?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 661 pages | 661 pages to go"
+    },
+    {
+      "id": "everand-224736365",
+      "title": "She's Come Undone: From the bestselling author of The River Is Waiting",
+      "authors": [
+        "Wally Lamb"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/224736365/She-s-Come-Undone-From-the-bestselling-author-of-The-River-Is-Waiting",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/224736365/298x396/7bd73b63d3/1796056645?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 653 pages | 653 pages to go"
+    },
+    {
+      "id": "everand-336810953",
+      "title": "Habits of a Happy Brain: Retrain Your Brain to Boost Your Serotonin, Dopamine, Oxytocin, & Endorphin Levels",
+      "authors": [
+        "Loretta Graziano Breuning"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/336810953/Habits-of-a-Happy-Brain-Retrain-Your-Brain-to-Boost-Your-Serotonin-Dopamine-Oxytocin-Endorphin-Levels",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/336810953/298x396/f9b4f697e7/1797344911?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 251 pages | 251 pages to go"
+    },
+    {
+      "id": "everand-433020827",
+      "title": "Life in the Universe: A Beginner's Guide",
+      "authors": [
+        "Lewis Dartnell"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/433020827/Life-in-the-Universe-A-Beginner-s-Guide",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/433020827/298x396/cf531135fe/1765425102?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 297 pages | 297 pages to go"
+    },
+    {
+      "id": "everand-390698805",
+      "title": "Don't Panic: Douglas Adams & The Hitchhiker's Guide to the Galaxy",
+      "authors": [
+        "Neil Gaiman"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/390698805/Don-t-Panic-Douglas-Adams-The-Hitchhiker-s-Guide-to-the-Galaxy",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/390698805/298x396/da9b9f729f/1776138613?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 395 pages | 395 pages to go"
+    },
+    {
+      "id": "everand-234814667",
+      "title": "David Attenborough’s First Life: A Journey Back in Time with Matt Kaplan",
+      "authors": [
+        "David Attenborough"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/234814667/David-Attenborough-s-First-Life-A-Journey-Back-in-Time-with-Matt-Kaplan",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/234814667/298x396/03d89ef8c1/1791367472?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 463 pages | 463 pages to go"
+    },
+    {
+      "id": "everand-362368091",
+      "title": "Time Travel",
+      "authors": [
+        "James Gleick"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/362368091/Time-Travel",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/362368091/298x396/d1a2356a56/1796918906?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 390 pages | 390 pages to go"
+    },
+    {
+      "id": "everand-433020340",
+      "title": "The Big Picture: On the Origins of Life, Meaning, and the Universe Itself",
+      "authors": [
+        "Sean Carroll"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/433020340/The-Big-Picture-On-the-Origins-of-Life-Meaning-and-the-Universe-Itself",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/433020340/298x396/fde0cad2c1/1776344599?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 677 pages | 677 pages to go"
+    },
+    {
+      "id": "everand-265160890",
+      "title": "The Mother Tongue: English and How it Got that Way",
+      "authors": [
+        "Bill Bryson"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/265160890/The-Mother-Tongue-English-and-How-it-Got-that-Way",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/265160890/298x396/b7c3a08e46/1797002457?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 409 pages | 409 pages to go"
+    },
+    {
+      "id": "everand-234818379",
+      "title": "7lbs in 7 Days Super Juice Diet",
+      "authors": [
+        "Jason Vale"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/234818379/7lbs-in-7-Days-Super-Juice-Diet",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/234818379/298x396/610d7883a8/1796450424?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 256 pages | 256 pages to go"
+    },
+    {
+      "id": "everand-433020292",
+      "title": "The Neutrino Hunters: The Chase for the Ghost Particle and the Secrets of the Universe",
+      "authors": [
+        "Ray Jayawardhana"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/433020292/The-Neutrino-Hunters-The-Chase-for-the-Ghost-Particle-and-the-Secrets-of-the-Universe",
+      "cover": "https://imgv2-2-f.scribdassets.com/img/word_document/433020292/298x396/160b272bb5/1765425159?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 312 pages | 312 pages to go"
+    },
+    {
+      "id": "everand-326366193",
+      "title": "News of the World: A Novel",
+      "authors": [
+        "Paulette Jiles"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/326366193/News-of-the-World-A-Novel",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/326366193/298x396/629e9e6114/1797002419?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 290 pages | 290 pages to go"
+    },
+    {
+      "id": "everand-254074226",
+      "title": "A Higher Form of Killing: Six Weeks in World War I That Forever Changed the Nature of Warfare",
+      "authors": [
+        "Diana Preston"
+      ],
+      "platform": "everand",
+      "url": "https://www.everand.com/read/254074226/A-Higher-Form-of-Killing-Six-Weeks-in-World-War-I-That-Forever-Changed-the-Nature-of-Warfare",
+      "cover": "https://imgv2-1-f.scribdassets.com/img/word_document/254074226/298x396/5a560d1afc/1771873060?v=1",
+      "status": "want-to-read",
+      "shelves": [
+        "Everand Saved",
+        "Ebooks"
+      ],
+      "year": "",
+      "addedAt": "2026-12-15",
+      "notes": "Ebook · 569 pages | 569 pages to go"
     }
   ]
 }
