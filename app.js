@@ -32,6 +32,7 @@
     shelf: 'all',
     search: '',
     sort: 'added-desc',
+    showAudiobooks: false,
     view: localStorage.getItem('library_view') || 'grid',
   };
 
@@ -43,6 +44,8 @@
     statusFilter: document.getElementById('status-filter'),
     shelfFilter: document.getElementById('shelf-filter'),
     sortSelect: document.getElementById('sort-select'),
+    audiobooksToggle: document.getElementById('audiobooks-toggle'),
+    audiobooksCount: document.getElementById('audiobooks-count'),
     viewBtns: Array.from(document.querySelectorAll('.view-btn')),
     resultsCount: document.getElementById('results-count'),
     clearFiltersBtn: document.getElementById('clear-filters-btn'),
@@ -248,8 +251,32 @@
     return wrapper;
   }
 
+  function isAudiobook(book) {
+    if (book.format && String(book.format).toLowerCase() === 'audiobook') return true;
+    if (Array.isArray(book.shelves) && book.shelves.some((s) => /^audiobooks?$/i.test(s))) return true;
+    if (book.url && /\/(listen|audiobook)\//i.test(book.url)) return true;
+    return false;
+  }
+
+  function getBaseBooks() {
+    return state.showAudiobooks
+      ? state.catalog.books
+      : state.catalog.books.filter((b) => !isAudiobook(b));
+  }
+
+  function renderAudiobooksToggle() {
+    if (!els.audiobooksToggle) return;
+    const audiobookCount = state.catalog.books.filter(isAudiobook).length;
+    els.audiobooksToggle.classList.toggle('hidden', audiobookCount === 0);
+    els.audiobooksToggle.classList.toggle('active', state.showAudiobooks);
+    els.audiobooksToggle.setAttribute('aria-pressed', String(state.showAudiobooks));
+    if (els.audiobooksCount) {
+      els.audiobooksCount.textContent = String(audiobookCount);
+    }
+  }
+
   function renderPlatformTabs() {
-    const books = state.catalog.books;
+    const books = getBaseBooks();
     const counts = new Map();
     for (const b of books) {
       counts.set(b.platform, (counts.get(b.platform) || 0) + 1);
@@ -302,7 +329,7 @@
 
   function renderShelfOptions() {
     const shelfSet = new Set();
-    for (const b of state.catalog.books) {
+    for (const b of getBaseBooks()) {
       for (const s of b.shelves) shelfSet.add(s);
     }
     const shelves = Array.from(shelfSet).sort((a, b) => a.localeCompare(b));
@@ -322,7 +349,7 @@
   function getFilteredBooks() {
     const q = state.search.trim().toLowerCase();
 
-    const filtered = state.catalog.books.filter((b) => {
+    const filtered = getBaseBooks().filter((b) => {
       if (state.platform !== 'all' && b.platform !== state.platform) return false;
       if (state.status !== 'all' && b.status !== state.status) return false;
       if (state.shelf !== 'all' && !b.shelves.includes(state.shelf)) return false;
@@ -359,15 +386,18 @@
   }
 
   function renderBooks() {
+    const baseBooks = getBaseBooks();
     const books = getFilteredBooks();
-    const total = state.catalog.books.length;
+    const total = baseBooks.length;
+    const hiddenAudiobooks = state.showAudiobooks ? 0 : state.catalog.books.length - total;
 
-    const platformCount = new Set(state.catalog.books.map((b) => b.platform)).size;
+    const platformCount = new Set(baseBooks.map((b) => b.platform)).size;
     els.summary.textContent = `${total} ${total === 1 ? 'book' : 'books'} across ${platformCount} ${platformCount === 1 ? 'platform' : 'platforms'}`;
+    const hiddenNote = hiddenAudiobooks > 0 ? ` (${hiddenAudiobooks} audiobooks hidden)` : '';
     els.resultsCount.textContent =
       books.length === total
-        ? `Showing all ${total} ${total === 1 ? 'book' : 'books'}`
-        : `Showing ${books.length} of ${total} books`;
+        ? `Showing all ${total} ${total === 1 ? 'book' : 'books'}${hiddenNote}`
+        : `Showing ${books.length} of ${total} books${hiddenNote}`;
 
     const hasActiveFilter =
       state.platform !== 'all' ||
@@ -596,6 +626,7 @@
   }
 
   function renderAll() {
+    renderAudiobooksToggle();
     renderPlatformTabs();
     renderShelfOptions();
     renderBooks();
@@ -760,6 +791,12 @@
     state.sort = e.target.value;
     renderBooks();
   });
+  if (els.audiobooksToggle) {
+    els.audiobooksToggle.addEventListener('click', () => {
+      state.showAudiobooks = !state.showAudiobooks;
+      renderAll();
+    });
+  }
   els.viewBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
       state.view = btn.dataset.view;

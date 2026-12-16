@@ -89,6 +89,14 @@
             <option value="platform-asc">Platform</option>
           </select>
 
+          <button type="button" id="audiobooks-toggle" class="toggle-pill hidden" aria-pressed="false" title="Show or hide audiobooks">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
+            </svg>
+            <span>Audiobooks</span>
+            <span class="toggle-count" id="audiobooks-count">0</span>
+          </button>
+
           <div class="view-toggle" role="group" aria-label="View layout">
             <button type="button" class="view-btn active" data-view="grid" aria-label="Cover grid view" title="Grid view">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
