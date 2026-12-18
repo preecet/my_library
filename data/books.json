@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:16:00Z",
+  "updatedAt": "2026-12-18T17:20:00Z",
   "platforms": {
     "perlego": {
       "label": "Perlego",
@@ -7624,6 +7624,2364 @@
       "year": "",
       "addedAt": "2026-12-15",
       "notes": "Ebook · 569 pages | 569 pages to go"
+    },
+    {
+      "id": "archive-divgradcurlall00sche",
+      "title": "Div, grad, curl, and all that : an informal text on vector calculus",
+      "authors": [
+        "Schey, H. M. (Harry Moritz), 1930-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/divgradcurlall00sche",
+      "cover": "https://archive.org/services/img/divgradcurlall00sche",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1992,
+      "addedAt": "2026-11-21",
+      "publisher": "New York : W.W. Norton",
+      "isbn": "0393962512",
+      "language": "English"
+    },
+    {
+      "id": "archive-webstersvocabula0000unse",
+      "title": "Webster's vocabulary builder",
+      "authors": [
+        "None"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/webstersvocabula0000unse",
+      "cover": "https://archive.org/services/img/webstersvocabula0000unse",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2006,
+      "addedAt": "2026-11-18",
+      "publisher": "Springfield, Mass. : Federal Street Press",
+      "isbn": "9781596950092",
+      "language": "English"
+    },
+    {
+      "id": "archive-lifeofcosmos00smol",
+      "title": "The life of the cosmos",
+      "authors": [
+        "Lee Smolin"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/lifeofcosmos00smol",
+      "cover": "https://archive.org/services/img/lifeofcosmos00smol",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1997,
+      "addedAt": "2026-11-15",
+      "publisher": "Oxford University Press",
+      "isbn": "9780195108378",
+      "language": "English"
+    },
+    {
+      "id": "archive-itmustbebeautifu00farm",
+      "title": "It must be beautiful : great equations of modern science",
+      "authors": [
+        "Farmelo, Graham"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/itmustbebeautifu00farm",
+      "cover": "https://archive.org/services/img/itmustbebeautifu00farm",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2002,
+      "addedAt": "2026-11-14",
+      "publisher": "London : Granta",
+      "isbn": "1862074798",
+      "language": "English"
+    },
+    {
+      "id": "archive-earthlifethrough02edstan",
+      "title": "Earth and life through time",
+      "authors": [
+        "Stanley, Steven M"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/earthlifethrough02edstan",
+      "cover": "https://archive.org/services/img/earthlifethrough02edstan",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1989,
+      "addedAt": "2026-11-12",
+      "publisher": "New York : W.H. Freeman",
+      "isbn": "0716719754",
+      "language": "English"
+    },
+    {
+      "id": "archive-alexsadventuresi0000bell",
+      "title": "Alex's adventures in numberland",
+      "authors": [
+        "Bellos, Alex, 1969-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/alexsadventuresi0000bell",
+      "cover": "https://archive.org/services/img/alexsadventuresi0000bell",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2010,
+      "addedAt": "2026-11-09",
+      "publisher": "London ; New York : Bloomsbury",
+      "isbn": "9780747597162",
+      "language": "English"
+    },
+    {
+      "id": "archive-alexthroughlooki0000bell",
+      "title": "Alex through the looking-glass : how numbers reflect life and life reflects numbers",
+      "authors": [
+        "Bellos, Alex, 1969- author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/alexthroughlooki0000bell",
+      "cover": "https://archive.org/services/img/alexthroughlooki0000bell",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2014,
+      "addedAt": "2026-11-09",
+      "publisher": "London : Bloomsbury",
+      "isbn": "9781408817773",
+      "language": "English"
+    },
+    {
+      "id": "archive-geology0000roth_e4c7",
+      "title": "Geology",
+      "authors": [
+        "Rothery, David A"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/geology0000roth_e4c7",
+      "cover": "https://archive.org/services/img/geology0000roth_e4c7",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2003,
+      "addedAt": "2026-11-05",
+      "publisher": "London : Hodder & Stoughton Educational",
+      "isbn": "0340867531",
+      "language": "English"
+    },
+    {
+      "id": "archive-geologykeyideas0000roth_n2u2",
+      "title": "Geology : the key ideas",
+      "authors": [
+        "Rothery, David A"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/geologykeyideas0000roth_n2u2",
+      "cover": "https://archive.org/services/img/geologykeyideas0000roth_n2u2",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2010,
+      "addedAt": "2026-11-05",
+      "publisher": "London : Teach Yourself",
+      "isbn": "9781444103120",
+      "language": "English"
+    },
+    {
+      "id": "archive-strangewildernes0000acze",
+      "title": "A strange wilderness : the lives of the great mathematicians",
+      "authors": [
+        "Aczel, Amir D"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/strangewildernes0000acze",
+      "cover": "https://archive.org/services/img/strangewildernes0000acze",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2011,
+      "addedAt": "2026-11-02",
+      "publisher": "New York : Sterling",
+      "isbn": "9781402785849",
+      "language": "English"
+    },
+    {
+      "id": "archive-shadowsofmindsea00penr_0",
+      "title": "Shadows of the mind",
+      "authors": [
+        "Roger Penrose"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/shadowsofmindsea00penr_0",
+      "cover": "https://archive.org/services/img/shadowsofmindsea00penr_0",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1994,
+      "addedAt": "2026-11-02",
+      "publisher": "Oxford University Press",
+      "isbn": "9780198539780",
+      "language": "English"
+    },
+    {
+      "id": "archive-bwb_S0-EDW-118",
+      "title": "The Emperor's New MInd",
+      "authors": [
+        "Roger Penrose"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/bwb_S0-EDW-118",
+      "cover": "https://archive.org/services/img/bwb_S0-EDW-118",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1989,
+      "addedAt": "2026-11-02",
+      "language": "English"
+    },
+    {
+      "id": "archive-entanglementgrea0000acze",
+      "title": "Entanglement : the greatest mystery in physics",
+      "authors": [
+        "Aczel, Amir D"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/entanglementgrea0000acze",
+      "cover": "https://archive.org/services/img/entanglementgrea0000acze",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2002,
+      "addedAt": "2026-11-01",
+      "publisher": "Vancouver : Raincoast Books",
+      "isbn": "1551926474",
+      "language": "English"
+    },
+    {
+      "id": "archive-beyondextremephy0000unse",
+      "title": "Beyond extreme physics",
+      "authors": [],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/beyondextremephy0000unse",
+      "cover": "https://archive.org/services/img/beyondextremephy0000unse",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2008,
+      "addedAt": "2026-10-27",
+      "publisher": "New York : Rosen Pub. Group",
+      "isbn": "9781404214026",
+      "language": "English"
+    },
+    {
+      "id": "archive-drriemannszeros0000sabb",
+      "title": "Dr. Riemann's zeros",
+      "authors": [
+        "Sabbagh, Karl"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/drriemannszeros0000sabb",
+      "cover": "https://archive.org/services/img/drriemannszeros0000sabb",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2002,
+      "addedAt": "2026-10-27",
+      "publisher": "London : Atlantic",
+      "isbn": "1843541009",
+      "language": "English"
+    },
+    {
+      "id": "archive-bwb_S0-ECC-293",
+      "title": "Wonderful Life The Burgess Shale And The Nature Of History",
+      "authors": [
+        "Stephen Jay Gould"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/bwb_S0-ECC-293",
+      "cover": "https://archive.org/services/img/bwb_S0-ECC-293",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1989,
+      "addedAt": "2026-10-23",
+      "language": "English"
+    },
+    {
+      "id": "archive-lecturesonquantu0000chri",
+      "title": "Lectures on Quantum Theory ; Mathematical and Structural Foundations",
+      "authors": [
+        "Chris J. Isham"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/lecturesonquantu0000chri",
+      "cover": "https://archive.org/services/img/lecturesonquantu0000chri",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2001,
+      "addedAt": "2026-10-16",
+      "publisher": "Allied Publishers Pvt. Ltd.",
+      "isbn": "8177641905",
+      "language": "English"
+    },
+    {
+      "id": "archive-decodingrealityu0000vedr_g8e3",
+      "title": "Decoding reality : the universe as quantum information",
+      "authors": [
+        "Vedral, Vlatko"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/decodingrealityu0000vedr_g8e3",
+      "cover": "https://archive.org/services/img/decodingrealityu0000vedr_g8e3",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2012,
+      "addedAt": "2026-10-01",
+      "publisher": "Oxford : Oxford University Press",
+      "isbn": "9780199695744",
+      "language": "English"
+    },
+    {
+      "id": "archive-informationnatur0000unse",
+      "title": "Information and the nature of reality : from physics to metaphysics",
+      "authors": [],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/informationnatur0000unse",
+      "cover": "https://archive.org/services/img/informationnatur0000unse",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2010,
+      "addedAt": "2026-02-01",
+      "publisher": "Cambridge, UK ; New York : Cambridge University Press",
+      "isbn": "9780521762250",
+      "language": "English"
+    },
+    {
+      "id": "archive-eatingsunhowplan0000mort",
+      "title": "Eating the sun : how plants power the planet",
+      "authors": [
+        "Morton, Oliver"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/eatingsunhowplan0000mort",
+      "cover": "https://archive.org/services/img/eatingsunhowplan0000mort",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2008,
+      "addedAt": "2025-09-11",
+      "publisher": "New York, NY : HarperCollins",
+      "isbn": "9780007163649",
+      "language": "English"
+    },
+    {
+      "id": "archive-isbn_9780965068680",
+      "title": "What remains to be discovered : mapping the secrets of the universe, the origins of life, and the future of the human race",
+      "authors": [
+        "Maddox, John, 1925-2009"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/isbn_9780965068680",
+      "cover": "https://archive.org/services/img/isbn_9780965068680",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1998,
+      "addedAt": "2025-02-27",
+      "publisher": "London : Macmillan",
+      "isbn": "0333650085",
+      "language": "English"
+    },
+    {
+      "id": "archive-britishgeneticjo0000moff",
+      "title": "The British : a genetic journey",
+      "authors": [
+        "Moffat, Alistair, 1950- author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/britishgeneticjo0000moff",
+      "cover": "https://archive.org/services/img/britishgeneticjo0000moff",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2013,
+      "addedAt": "2024-12-25",
+      "publisher": "Edinburgh : Birlinn",
+      "isbn": "9781780270753",
+      "language": "English"
+    },
+    {
+      "id": "archive-paulispinstatist0000unse",
+      "title": "Pauli and the spin-statistics theorem",
+      "authors": [],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/paulispinstatist0000unse",
+      "cover": "https://archive.org/services/img/paulispinstatist0000unse",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1997,
+      "addedAt": "2024-05-06",
+      "publisher": "Singapore ; River Edge, N.J. : World Scientific",
+      "isbn": "9810231148",
+      "language": "English"
+    },
+    {
+      "id": "archive-symmetryveryshor0000stew",
+      "title": "Symmetry : a very short introduction",
+      "authors": [
+        "Stewart, Ian, 1945- author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/symmetryveryshor0000stew",
+      "cover": "https://archive.org/services/img/symmetryveryshor0000stew",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2013,
+      "addedAt": "2024-03-07",
+      "publisher": "Oxford : Oxford University Press",
+      "isbn": "9780199651986",
+      "language": "English"
+    },
+    {
+      "id": "archive-quantumcomputing0000rief",
+      "title": "Quantum computing : a gentle introduction",
+      "authors": [
+        "Rieffel, Eleanor, 1965- author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/quantumcomputing0000rief",
+      "cover": "https://archive.org/services/img/quantumcomputing0000rief",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2014,
+      "addedAt": "2024-02-22",
+      "publisher": "Cambridge, Mass. : MIT Press",
+      "isbn": "0262526670",
+      "language": "English"
+    },
+    {
+      "id": "archive-complexanalysisi00ahlf",
+      "title": "Complex analysis, an introduction to the theory of analytic functions of one complex variable",
+      "authors": [
+        "Ahlfors, Lars Valerian, 1907-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/complexanalysisi00ahlf",
+      "cover": "https://archive.org/services/img/complexanalysisi00ahlf",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1953,
+      "addedAt": "2024-02-12",
+      "publisher": "New York, McGraw-Hill",
+      "language": "English"
+    },
+    {
+      "id": "archive-ludwigboltzmannm0000cerc",
+      "title": "Ludwig Boltzmann : the man who trusted atoms",
+      "authors": [
+        "Cercignani, Carlo"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/ludwigboltzmannm0000cerc",
+      "cover": "https://archive.org/services/img/ludwigboltzmannm0000cerc",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1998,
+      "addedAt": "2024-01-11",
+      "publisher": "Oxford ; New York : Clarendon Press",
+      "isbn": "0198501544",
+      "language": "English"
+    },
+    {
+      "id": "archive-winningdeclarerp00trus",
+      "title": "Winning declarer play",
+      "authors": [
+        "Truscott, Dorothy Hayden"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/winningdeclarerp00trus",
+      "cover": "https://archive.org/services/img/winningdeclarerp00trus",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1969,
+      "addedAt": "2023-12-22",
+      "publisher": "New York, Harper & Row",
+      "language": "English"
+    },
+    {
+      "id": "archive-mistakesyoumakea0000rees_w8c0",
+      "title": "The mistakes you make at bridge",
+      "authors": [
+        "Reese, Terence"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/mistakesyoumakea0000rees_w8c0",
+      "cover": "https://archive.org/services/img/mistakesyoumakea0000rees_w8c0",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2006,
+      "addedAt": "2023-12-22",
+      "publisher": "London : Cassell in association with Peter Crawley",
+      "isbn": "9780304368112",
+      "language": "English"
+    },
+    {
+      "id": "archive-bridgemyway0000mahm",
+      "title": "Bridge my way",
+      "authors": [
+        "Mahmood, Zia"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/bridgemyway0000mahm",
+      "cover": "https://archive.org/services/img/bridgemyway0000mahm",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1991,
+      "addedAt": "2023-12-22",
+      "publisher": "London : Faber",
+      "isbn": "0571167217",
+      "language": "English"
+    },
+    {
+      "id": "archive-improveyourbridg0000klin",
+      "title": "Improve your bridge memory",
+      "authors": [
+        "Klinger, Ron"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/improveyourbridg0000klin",
+      "cover": "https://archive.org/services/img/improveyourbridg0000klin",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1985,
+      "addedAt": "2023-12-21",
+      "publisher": "London : V. Gollancz in association with P. Crawley",
+      "isbn": "0575032804",
+      "language": "English"
+    },
+    {
+      "id": "archive-mathematicstoday0000unse_k5h5",
+      "title": "Mathematics today : twelve informal essays",
+      "authors": [],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/mathematicstoday0000unse_k5h5",
+      "cover": "https://archive.org/services/img/mathematicstoday0000unse_k5h5",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1978,
+      "addedAt": "2023-12-07",
+      "publisher": "New York : Springer-Verlag",
+      "isbn": "0387903054",
+      "language": "English"
+    },
+    {
+      "id": "archive-understandingana0000abbo",
+      "title": "Understanding analysis",
+      "authors": [
+        "Abbott, Stephen, 1964-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/understandingana0000abbo",
+      "cover": "https://archive.org/services/img/understandingana0000abbo",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2008,
+      "addedAt": "2023-11-24",
+      "publisher": "Beijing : World Publishing Corporation",
+      "isbn": "9787506292795",
+      "language": "chi"
+    },
+    {
+      "id": "archive-euclideannoneucl0000gree_l9j8",
+      "title": "Euclidean and non-Euclidean geometries; development and history",
+      "authors": [
+        "Greenberg, Marvin J"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/euclideannoneucl0000gree_l9j8",
+      "cover": "https://archive.org/services/img/euclideannoneucl0000gree_l9j8",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1974,
+      "addedAt": "2023-11-16",
+      "publisher": "San Francisco, W. H. Freeman",
+      "isbn": "0716704544",
+      "language": "English"
+    },
+    {
+      "id": "archive-RoadToRealityRobertPenrose",
+      "title": "Road To Reality Robert Penrose",
+      "authors": [
+        "Robert Pinrose"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/RoadToRealityRobertPenrose",
+      "cover": "https://archive.org/services/img/RoadToRealityRobertPenrose",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": "",
+      "addedAt": "2023-11-07",
+      "language": "English"
+    },
+    {
+      "id": "archive-relativitythermo0000rich_p4l0",
+      "title": "Relativity thermodynamics and cosmology",
+      "authors": [
+        "Richard C. Tolman"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/relativitythermo0000rich_p4l0",
+      "cover": "https://archive.org/services/img/relativitythermo0000rich_p4l0",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1934,
+      "addedAt": "2023-10-10",
+      "language": "English"
+    },
+    {
+      "id": "archive-bridgeoddsforpra0000kels",
+      "title": "Bridge odds for practical players",
+      "authors": [
+        "Kelsey, H. W. (Hugh Walter)"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/bridgeoddsforpra0000kels",
+      "cover": "https://archive.org/services/img/bridgeoddsforpra0000kels",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2001,
+      "addedAt": "2023-09-11",
+      "publisher": "London : Cassell & Co. in association with Peter Crawley",
+      "isbn": "0304357782",
+      "language": "English"
+    },
+    {
+      "id": "archive-considerphlebas00bank",
+      "title": "Consider Phlebas",
+      "authors": [
+        "Banks, Iain"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/considerphlebas00bank",
+      "cover": "https://archive.org/services/img/considerphlebas00bank",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1987,
+      "addedAt": "2023-08-11",
+      "publisher": "London : Macmillan",
+      "isbn": "0333441389",
+      "language": "English"
+    },
+    {
+      "id": "archive-chemistryoflife0000rose",
+      "title": "The chemistry of life",
+      "authors": [
+        "Rose, Steven P. R. (Steven Peter Russell), 1938-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/chemistryoflife0000rose",
+      "cover": "https://archive.org/services/img/chemistryoflife0000rose",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1966,
+      "addedAt": "2023-08-10",
+      "publisher": "Harmondsworth, Penguin",
+      "language": "English"
+    },
+    {
+      "id": "archive-introductiontoth0000schr_k1f1",
+      "title": "An introduction to thermal physics",
+      "authors": [
+        "Schroeder, Daniel V"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/introductiontoth0000schr_k1f1",
+      "cover": "https://archive.org/services/img/introductiontoth0000schr_k1f1",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2000,
+      "addedAt": "2023-07-21",
+      "publisher": "San Francisco, CA : Addison Wesley",
+      "isbn": "0201380277",
+      "language": "English"
+    },
+    {
+      "id": "archive-timerebornfromcr0000smol_r5s2",
+      "title": "Time reborn : from the crisis in physics to the future of the universe",
+      "authors": [
+        "Smolin, Lee, 1955- author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/timerebornfromcr0000smol_r5s2",
+      "cover": "https://archive.org/services/img/timerebornfromcr0000smol_r5s2",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2013,
+      "addedAt": "2023-07-02",
+      "publisher": "Toronto : Vintage Canada",
+      "isbn": "9780307400727",
+      "language": "English"
+    },
+    {
+      "id": "archive-playdefensenewap00kant_0",
+      "title": "Play and Defense, A New Approach.",
+      "authors": [
+        "Eddie Kantar"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/playdefensenewap00kant_0",
+      "cover": "https://archive.org/services/img/playdefensenewap00kant_0",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1994,
+      "addedAt": "2023-06-28",
+      "publisher": "Griffin Publishing,U.S.",
+      "isbn": "9781882180073",
+      "language": "English"
+    },
+    {
+      "id": "archive-memoryfrommindto0000squi",
+      "title": "Memory : from mind to molecules",
+      "authors": [
+        "Squire, Larry R"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/memoryfrommindto0000squi",
+      "cover": "https://archive.org/services/img/memoryfrommindto0000squi",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1999,
+      "addedAt": "2023-06-26",
+      "publisher": "New York : Scientific American Library : Distributed by W. H. Freeman and Co.",
+      "isbn": "0716750716",
+      "language": "English"
+    },
+    {
+      "id": "archive-insearchofmemory0000kand_y2o0",
+      "title": "In search of memory : the emergence of a new science of mind",
+      "authors": [
+        "Kandel, Eric R"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/insearchofmemory0000kand_y2o0",
+      "cover": "https://archive.org/services/img/insearchofmemory0000kand_y2o0",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2006,
+      "addedAt": "2023-06-02",
+      "publisher": "New York : W.W. Norton & Co.",
+      "isbn": "0393058638",
+      "language": "English"
+    },
+    {
+      "id": "archive-memoryfrommindto0000squi_s9q4",
+      "title": "Memory : from mind to molecules",
+      "authors": [
+        "Squire, Larry R"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/memoryfrommindto0000squi_s9q4",
+      "cover": "https://archive.org/services/img/memoryfrommindto0000squi_s9q4",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1999,
+      "addedAt": "2023-05-30",
+      "publisher": "New York : Scientific American Library : Distributed by W.H. Freeman and Co.",
+      "isbn": "0716750716",
+      "language": "English"
+    },
+    {
+      "id": "archive-insearchofmemory00kand",
+      "title": "In search of memory",
+      "authors": [
+        "Eric R. Kandel"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/insearchofmemory00kand",
+      "cover": "https://archive.org/services/img/insearchofmemory00kand",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2006,
+      "addedAt": "2023-05-30",
+      "publisher": "W. W. Norton & Company",
+      "isbn": "9780393058635",
+      "language": "English"
+    },
+    {
+      "id": "archive-winchester0000badc",
+      "title": "Winchester",
+      "authors": [
+        "Badcock, Colin"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/winchester0000badc",
+      "cover": "https://archive.org/services/img/winchester0000badc",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1988,
+      "addedAt": "2023-05-27",
+      "publisher": "Cambridge, England : Pevensey",
+      "isbn": "0907115527",
+      "language": "English"
+    },
+    {
+      "id": "archive-twyforddownroads0000brya",
+      "title": "Twyford Down : roads, campaigning, and environmental law",
+      "authors": [
+        "Bryant, Barbara"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/twyforddownroads0000brya",
+      "cover": "https://archive.org/services/img/twyforddownroads0000brya",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1996,
+      "addedAt": "2023-05-23",
+      "publisher": "London ; New York : E & FN Spon",
+      "isbn": "0419202706",
+      "language": "English"
+    },
+    {
+      "id": "archive-girlontrain0000hawk_x7q8",
+      "title": "The girl on the train",
+      "authors": [
+        "Hawkins, Paula"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/girlontrain0000hawk_x7q8",
+      "cover": "https://archive.org/services/img/girlontrain0000hawk_x7q8",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2016,
+      "addedAt": "2023-04-30",
+      "publisher": "London : Black Swan",
+      "isbn": "1784161756",
+      "language": "English"
+    },
+    {
+      "id": "archive-mostofgoodstuffm0000unse",
+      "title": "Most of the good stuff : memories of Richard Feynman",
+      "authors": [],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/mostofgoodstuffm0000unse",
+      "cover": "https://archive.org/services/img/mostofgoodstuffm0000unse",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1993,
+      "addedAt": "2023-04-25",
+      "publisher": "New York : American Institute of Physics",
+      "isbn": "0883188708",
+      "language": "English"
+    },
+    {
+      "id": "archive-startrek100blis",
+      "title": "Star trek 1",
+      "authors": [
+        "Blish, James"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/startrek100blis",
+      "cover": "https://archive.org/services/img/startrek100blis",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1967,
+      "addedAt": "2023-04-16",
+      "publisher": "Toronto ; New York : Bantam Books",
+      "language": "English"
+    },
+    {
+      "id": "archive-doubletroubleall00broc",
+      "title": "Double trouble",
+      "authors": [
+        "Sally Brock"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/doubletroubleall00broc",
+      "cover": "https://archive.org/services/img/doubletroubleall00broc",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1993,
+      "addedAt": "2023-04-03",
+      "publisher": "Faber",
+      "isbn": "9780571168590",
+      "language": "English"
+    },
+    {
+      "id": "archive-mostincomprehens0000coll",
+      "title": "A most incomprehensible thing : notes towards a very gentle introduction to the mathematics of relativity",
+      "authors": [
+        "Collier, Peter, 1956-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/mostincomprehens0000coll",
+      "cover": "https://archive.org/services/img/mostincomprehens0000coll",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2017,
+      "addedAt": "2023-03-24",
+      "publisher": "[Harlow, England] : Incomprehensible Books",
+      "isbn": "9780957389465",
+      "language": "English"
+    },
+    {
+      "id": "archive-quantum0000alkh",
+      "title": "Quantum",
+      "authors": [
+        "Al-Khalili, Jim, 1962-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/quantum0000alkh",
+      "cover": "https://archive.org/services/img/quantum0000alkh",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2004,
+      "addedAt": "2023-03-14",
+      "publisher": "London : Weidenfeld & Nicolson",
+      "isbn": "1841882380",
+      "language": "English"
+    },
+    {
+      "id": "archive-humanuniverse0000coxb",
+      "title": "Human universe",
+      "authors": [
+        "Cox, Brian, 1968-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/humanuniverse0000coxb",
+      "cover": "https://archive.org/services/img/humanuniverse0000coxb",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2014,
+      "addedAt": "2023-03-14",
+      "publisher": "London : William Collins",
+      "isbn": "9780007488803",
+      "language": "English"
+    },
+    {
+      "id": "archive-quantumcomputing0000aaro",
+      "title": "Quantum computing since Democritus",
+      "authors": [
+        "Aaronson, Scott"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/quantumcomputing0000aaro",
+      "cover": "https://archive.org/services/img/quantumcomputing0000aaro",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2013,
+      "addedAt": "2023-02-28",
+      "publisher": "Cambridge : Cambridge University Press",
+      "isbn": "9780521199568",
+      "language": "English"
+    },
+    {
+      "id": "archive-physicsoflifeevo0000beja",
+      "title": "The physics of life : the evolution of everything",
+      "authors": [
+        "Bejan, Adrian, 1948- author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/physicsoflifeevo0000beja",
+      "cover": "https://archive.org/services/img/physicsoflifeevo0000beja",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2016,
+      "addedAt": "2023-02-16",
+      "publisher": "New York City : St. Martins Press",
+      "isbn": "9781250078827",
+      "language": "English"
+    },
+    {
+      "id": "archive-wonder0000dono_r9u4",
+      "title": "WONDER",
+      "authors": [
+        "DONOGHUE, EMMA"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/wonder0000dono_r9u4",
+      "cover": "https://archive.org/services/img/wonder0000dono_r9u4",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2017,
+      "addedAt": "2023-02-15",
+      "publisher": "[Place of publication not identified] PICADOR",
+      "isbn": "1509820787",
+      "language": "English"
+    },
+    {
+      "id": "archive-introductiontoco0000ryde",
+      "title": "Introduction to cosmology",
+      "authors": [
+        "Ryden, Barbara Sue"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/introductiontoco0000ryde",
+      "cover": "https://archive.org/services/img/introductiontoco0000ryde",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2003,
+      "addedAt": "2023-02-10",
+      "publisher": "San Francisco : Addison-Wesley",
+      "isbn": "0805389121",
+      "language": "English"
+    },
+    {
+      "id": "archive-cosmicperspectiv0000unse_u8z7",
+      "title": "The cosmic perspective",
+      "authors": [],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/cosmicperspectiv0000unse_u8z7",
+      "cover": "https://archive.org/services/img/cosmicperspectiv0000unse_u8z7",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2003,
+      "addedAt": "2023-02-10",
+      "publisher": "Menlo Park, Calif. ; Harlow : Benjamin Cummings",
+      "isbn": "0805387382",
+      "language": "English"
+    },
+    {
+      "id": "archive-nightwatchpracti0000dick_r0q7",
+      "title": "NightWatch : a practical guide to viewing the universe",
+      "authors": [
+        "Dickinson, Terence"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/nightwatchpracti0000dick_r0q7",
+      "cover": "https://archive.org/services/img/nightwatchpracti0000dick_r0q7",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2006,
+      "addedAt": "2023-02-10",
+      "publisher": "Buffalo ; Richmond Hill, Ont. : Firefly Books",
+      "isbn": "9781554071470",
+      "language": "English"
+    },
+    {
+      "id": "archive-gunsgermssteelfa0000diam_b5r6",
+      "title": "Guns, germs, and steel : the fates of human societies",
+      "authors": [
+        "Diamond, Jared M"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/gunsgermssteelfa0000diam_b5r6",
+      "cover": "https://archive.org/services/img/gunsgermssteelfa0000diam_b5r6",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2005,
+      "addedAt": "2023-02-09",
+      "publisher": "New York : Norton",
+      "isbn": "0393061310",
+      "language": "English"
+    },
+    {
+      "id": "archive-athomeshorthisto00bill",
+      "title": "At home : a short history of private life",
+      "authors": [
+        "Bryson, Bill"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/athomeshorthisto00bill",
+      "cover": "https://archive.org/services/img/athomeshorthisto00bill",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2011,
+      "addedAt": "2023-01-17",
+      "publisher": "New York : Anchor Books",
+      "isbn": "9780767919395",
+      "language": "English"
+    },
+    {
+      "id": "archive-nonlineardynamic00stro",
+      "title": "Nonlinear dynamics and chaos : with applications to physics, biology, chemistry, and engineering",
+      "authors": [
+        "Strogatz, Steven H. (Steven Henry)"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/nonlineardynamic00stro",
+      "cover": "https://archive.org/services/img/nonlineardynamic00stro",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2000,
+      "addedAt": "2022-12-29",
+      "publisher": "Cambridge, MA : Westview Press",
+      "isbn": "0738204536",
+      "language": "English"
+    },
+    {
+      "id": "archive-logicianengineer0000nahi",
+      "title": "The logician and the engineer : how George Boole and Claude Shannon created the information age",
+      "authors": [
+        "Nahin, Paul J"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/logicianengineer0000nahi",
+      "cover": "https://archive.org/services/img/logicianengineer0000nahi",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2013,
+      "addedAt": "2022-12-18",
+      "publisher": "Princeton : Princeton University Press",
+      "isbn": "9780691151007",
+      "language": "English"
+    },
+    {
+      "id": "archive-blackholehowidea0000bart_p5x5",
+      "title": "Black hole : how an idea abandoned by Newtonians, hated by Einstein, and gambled on by Hawking became loved",
+      "authors": [
+        "Bartusiak, Marcia, 1950-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/blackholehowidea0000bart_p5x5",
+      "cover": "https://archive.org/services/img/blackholehowidea0000bart_p5x5",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2015,
+      "addedAt": "2022-12-07",
+      "publisher": "New Haven : Yale University Press",
+      "isbn": "9780300210859",
+      "language": "English"
+    },
+    {
+      "id": "archive-throughwindow0000barn_z4h3",
+      "title": "Through the window",
+      "authors": [
+        "Barnes, Julian, author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/throughwindow0000barn_z4h3",
+      "cover": "https://archive.org/services/img/throughwindow0000barn_z4h3",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2012,
+      "addedAt": "2022-10-16",
+      "publisher": "Toronto : Vintage Canada",
+      "isbn": "9780345813008",
+      "language": "English"
+    },
+    {
+      "id": "archive-goldenhill0000spuf",
+      "title": "Golden Hill",
+      "authors": [
+        "Spufford, Francis, 1964- author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/goldenhill0000spuf",
+      "cover": "https://archive.org/services/img/goldenhill0000spuf",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2016,
+      "addedAt": "2022-10-16",
+      "publisher": "London : Faber & Faber",
+      "isbn": "9780571225194",
+      "language": "English"
+    },
+    {
+      "id": "archive-daughtersofjerus0000mend",
+      "title": "Daughters of Jerusalem",
+      "authors": [
+        "Mendelson, Charlotte, 1972-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/daughtersofjerus0000mend",
+      "cover": "https://archive.org/services/img/daughtersofjerus0000mend",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2008,
+      "addedAt": "2022-10-16",
+      "publisher": "London : Picador",
+      "isbn": "9780330452762",
+      "language": "English"
+    },
+    {
+      "id": "archive-stoner0000will",
+      "title": "Stoner",
+      "authors": [
+        "Williams, John, 1922-1994"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/stoner0000will",
+      "cover": "https://archive.org/services/img/stoner0000will",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2012,
+      "addedAt": "2022-10-16",
+      "publisher": "London : Vintage",
+      "isbn": "9780099561545",
+      "language": "English"
+    },
+    {
+      "id": "archive-strangerschild0000holl_a6q5",
+      "title": "The stranger's child",
+      "authors": [
+        "Hollinghurst, Alan"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/strangerschild0000holl_a6q5",
+      "cover": "https://archive.org/services/img/strangerschild0000holl_a6q5",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2012,
+      "addedAt": "2022-10-16",
+      "publisher": "Toronto : Vintage Canada",
+      "isbn": "9780307398437",
+      "language": "English"
+    },
+    {
+      "id": "archive-greenroadnovel0000enri",
+      "title": "The Green Road : a novel",
+      "authors": [
+        "Enright, Anne, 1962- author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/greenroadnovel0000enri",
+      "cover": "https://archive.org/services/img/greenroadnovel0000enri",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2015,
+      "addedAt": "2022-10-16",
+      "publisher": "New York ; London : W.W. Norton & Company",
+      "isbn": "9780393248210",
+      "language": "English"
+    },
+    {
+      "id": "archive-hopetragedy0000ausl_p0l8",
+      "title": "Hope : a tragedy",
+      "authors": [
+        "Auslander, Shalom"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/hopetragedy0000ausl_p0l8",
+      "cover": "https://archive.org/services/img/hopetragedy0000ausl_p0l8",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2012,
+      "addedAt": "2022-10-16",
+      "publisher": "London : Picador",
+      "isbn": "9781447207665",
+      "language": "English"
+    },
+    {
+      "id": "archive-empiresofsea0000crow",
+      "title": "Empires of the sea",
+      "authors": [
+        "Crowley, Roger, 1951-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/empiresofsea0000crow",
+      "cover": "https://archive.org/services/img/empiresofsea0000crow",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2009,
+      "addedAt": "2022-10-16",
+      "publisher": "Rearsby : Clipper Large Print",
+      "isbn": "9781407437453",
+      "language": "English"
+    },
+    {
+      "id": "archive-thishouseofgrief0000garn",
+      "title": "This house of grief : the story of a murder trial",
+      "authors": [
+        "Garner, Helen, 1942- author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/thishouseofgrief0000garn",
+      "cover": "https://archive.org/services/img/thishouseofgrief0000garn",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2014,
+      "addedAt": "2022-10-16",
+      "publisher": "Melbourne, Australia : Text Publishing",
+      "isbn": "9781922079206",
+      "language": "English"
+    },
+    {
+      "id": "archive-harewithambereye0000dewa_w3g8",
+      "title": "The hare with amber eyes : a hidden inheritance",
+      "authors": [
+        "De Waal, Edmund"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/harewithambereye0000dewa_w3g8",
+      "cover": "https://archive.org/services/img/harewithambereye0000dewa_w3g8",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2011,
+      "addedAt": "2022-10-16",
+      "publisher": "New York : Picador",
+      "isbn": "9780312569372",
+      "language": "English"
+    },
+    {
+      "id": "archive-tenwaystoimprove0000bird_x5f7",
+      "title": "Ten ways to improve your bridge",
+      "authors": [
+        "Bird, David, 1946-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/tenwaystoimprove0000bird_x5f7",
+      "cover": "https://archive.org/services/img/tenwaystoimprove0000bird_x5f7",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2008,
+      "addedAt": "2022-09-21",
+      "publisher": "London : Weidenfeld & Nicolson",
+      "isbn": "9780297844938",
+      "language": "English"
+    },
+    {
+      "id": "archive-goingoffalarming0000bake_n3q4",
+      "title": "Going off alarming",
+      "authors": [
+        "Baker, Danny, 1957- author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/goingoffalarming0000bake_n3q4",
+      "cover": "https://archive.org/services/img/goingoffalarming0000bake_n3q4",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2014,
+      "addedAt": "2022-09-01",
+      "publisher": "London : Phoenix",
+      "isbn": "9781780226088",
+      "language": "English"
+    },
+    {
+      "id": "archive-newquantumuniver0000heya",
+      "title": "The new quantum universe",
+      "authors": [
+        "Hey, Anthony J. G"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/newquantumuniver0000heya",
+      "cover": "https://archive.org/services/img/newquantumuniver0000heya",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2003,
+      "addedAt": "2022-08-28",
+      "publisher": "Cambridge, U.K. ; New York : Cambridge University Press",
+      "isbn": "0521564182",
+      "language": "English"
+    },
+    {
+      "id": "archive-illustrateddicti0000unse_n7x0",
+      "title": "Illustrated dictionary of essential knowledge",
+      "authors": [],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/illustrateddicti0000unse_n7x0",
+      "cover": "https://archive.org/services/img/illustrateddicti0000unse_n7x0",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1995,
+      "addedAt": "2022-08-26",
+      "publisher": "London : Reader's Digest Association",
+      "isbn": "0276421531",
+      "language": "English"
+    },
+    {
+      "id": "archive-oxfordcompaniont00hump",
+      "title": "The Oxford companion to children's literature",
+      "authors": [
+        "Carpenter, Humphrey",
+        "Prichard, Mari"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/oxfordcompaniont00hump",
+      "cover": "https://archive.org/services/img/oxfordcompaniont00hump",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1999,
+      "addedAt": "2022-08-19",
+      "publisher": "Oxford ; New York : Oxford University Press",
+      "isbn": "0198602286",
+      "language": "English"
+    },
+    {
+      "id": "archive-meadowlandprivat0000lewi",
+      "title": "Meadowland : the private life of an English field",
+      "authors": [
+        "Lewis-Stempel, John, author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/meadowlandprivat0000lewi",
+      "cover": "https://archive.org/services/img/meadowlandprivat0000lewi",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2015,
+      "addedAt": "2022-08-19",
+      "publisher": "London : Black Swan",
+      "isbn": "9780552778992",
+      "language": "English"
+    },
+    {
+      "id": "archive-dispatchesfromco0000unse",
+      "title": "Dispatches from continent seven : an anthology of Antarctic science",
+      "authors": [],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/dispatchesfromco0000unse",
+      "cover": "https://archive.org/services/img/dispatchesfromco0000unse",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2016,
+      "addedAt": "2022-08-05",
+      "publisher": "Wellington, New Zealand : Awa Press",
+      "isbn": "9781927249055",
+      "language": "English"
+    },
+    {
+      "id": "archive-privatelifeofbra0000gree_x1w3",
+      "title": "The private life of the brain",
+      "authors": [
+        "Greenfield, Susan"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/privatelifeofbra0000gree_x1w3",
+      "cover": "https://archive.org/services/img/privatelifeofbra0000gree_x1w3",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2000,
+      "addedAt": "2022-07-31",
+      "publisher": "London : Allen Lane/The Penguin Press",
+      "isbn": "0713991925",
+      "language": "English"
+    },
+    {
+      "id": "archive-favouritepoems0000davi",
+      "title": "Favourite poems",
+      "authors": [
+        "Davidson, George W., compiler"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/favouritepoems0000davi",
+      "cover": "https://archive.org/services/img/favouritepoems0000davi",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2015,
+      "addedAt": "2022-07-20",
+      "publisher": "London : Arcturus",
+      "isbn": "9781784047610",
+      "language": "English"
+    },
+    {
+      "id": "archive-quipsquotesquizz0000unse_y5p8",
+      "title": "Quips, quotes and quizzes : features from the world's most widely read magazine",
+      "authors": [],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/quipsquotesquizz0000unse_y5p8",
+      "cover": "https://archive.org/services/img/quipsquotesquizz0000unse_y5p8",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1998,
+      "addedAt": "2022-07-20",
+      "publisher": "Westmount, Que. : Reader's Digest Association (Canada)",
+      "isbn": "0888505957",
+      "language": "English"
+    },
+    {
+      "id": "archive-lecturesonquantu0000isha",
+      "title": "Lectures on quantum theory : mathematical and structural foundations",
+      "authors": [
+        "Isham, C. J"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/lecturesonquantu0000isha",
+      "cover": "https://archive.org/services/img/lecturesonquantu0000isha",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1995,
+      "addedAt": "2022-07-09",
+      "publisher": "[London] : Imperial College Press ; Singapore ; River Edge, NJ : Distributed by World Scientific Pub. Co.",
+      "isbn": "1860940013",
+      "language": "English"
+    },
+    {
+      "id": "archive-landwherelemonsg0000attl",
+      "title": "The land where lemons grow : the story of Italy and its citrus fruit",
+      "authors": [
+        "Attlee, Helena, 1958- author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/landwherelemonsg0000attl",
+      "cover": "https://archive.org/services/img/landwherelemonsg0000attl",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2014,
+      "addedAt": "2022-06-26",
+      "publisher": "Woodstock, Vermont : The Countryman Press",
+      "isbn": "9781581572902",
+      "language": "English"
+    },
+    {
+      "id": "archive-calculus4thediti00mich",
+      "title": "calculus4thediti00mich",
+      "authors": [],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/calculus4thediti00mich",
+      "cover": "https://archive.org/services/img/calculus4thediti00mich",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": "",
+      "addedAt": "2022-06-25",
+      "available": false,
+      "availabilityNote": "No longer available"
+    },
+    {
+      "id": "archive-jinnfromhyperspa0000gard",
+      "title": "The Jinn from hyperspace and other scribblings--both serious and whimsical",
+      "authors": [
+        "Gardner, Martin, 1914-2010"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/jinnfromhyperspa0000gard",
+      "cover": "https://archive.org/services/img/jinnfromhyperspa0000gard",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2008,
+      "addedAt": "2022-06-25",
+      "publisher": "Amherst, N.Y. : Prometheus Books",
+      "isbn": "9781591025658",
+      "language": "English"
+    },
+    {
+      "id": "archive-quantumuniverse0000heya_o6y9",
+      "title": "The quantum universe",
+      "authors": [
+        "Hey, Anthony J. G"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/quantumuniverse0000heya_o6y9",
+      "cover": "https://archive.org/services/img/quantumuniverse0000heya_o6y9",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1987,
+      "addedAt": "2022-06-25",
+      "publisher": "Cambridge [Cambridgeshire] ; New York : Cambridge University Press",
+      "isbn": "0521267447",
+      "language": "English"
+    },
+    {
+      "id": "archive-visionshowscienc00mich",
+      "title": "Visions : how science will revolutionize the 21st century",
+      "authors": [
+        "Kaku, Michio"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/visionshowscienc00mich",
+      "cover": "https://archive.org/services/img/visionshowscienc00mich",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1997,
+      "addedAt": "2022-06-24",
+      "publisher": "New York : Anchor Books",
+      "isbn": "9780965840576",
+      "language": "English"
+    },
+    {
+      "id": "archive-poemforday366poe0000unse",
+      "title": "Poem for the day : 366 poems, old and new, worth learning by heart",
+      "authors": [],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/poemforday366poe0000unse",
+      "cover": "https://archive.org/services/img/poemforday366poe0000unse",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1994,
+      "addedAt": "2022-06-23",
+      "publisher": "London : Sinclair-Stevenson",
+      "isbn": "185619499X",
+      "language": "English"
+    },
+    {
+      "id": "archive-100tipsforbetter0000mend",
+      "title": "100 tips for better bridge",
+      "authors": [
+        "Mendelson, Paul"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/100tipsforbetter0000mend",
+      "cover": "https://archive.org/services/img/100tipsforbetter0000mend",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1995,
+      "addedAt": "2022-06-23",
+      "publisher": "London : Stanley Paul",
+      "isbn": "0091807670",
+      "language": "English"
+    },
+    {
+      "id": "archive-rightwaytoplaybr0000mend",
+      "title": "The right way to play bridge : the complete reference to successful Acol bidding and the key principles of play : for improving players",
+      "authors": [
+        "Mendelson, Paul"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/rightwaytoplaybr0000mend",
+      "cover": "https://archive.org/services/img/rightwaytoplaybr0000mend",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1994,
+      "addedAt": "2022-06-23",
+      "publisher": "Tadworth : Right Way",
+      "isbn": "0716020289",
+      "language": "English"
+    },
+    {
+      "id": "archive-lastlecture00paus",
+      "title": "The last lecture",
+      "authors": [
+        "Pausch, Randy",
+        "Zaslow, Jeffrey"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/lastlecture00paus",
+      "cover": "https://archive.org/services/img/lastlecture00paus",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2008,
+      "addedAt": "2022-06-22",
+      "publisher": "New York : Hyperion",
+      "isbn": "9781401323257",
+      "language": "English"
+    },
+    {
+      "id": "archive-oceanatendoflane0000gaim",
+      "title": "The ocean at the end of the lane",
+      "authors": [
+        "Gaiman, Neil, author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/oceanatendoflane0000gaim",
+      "cover": "https://archive.org/services/img/oceanatendoflane0000gaim",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2013,
+      "addedAt": "2022-06-22",
+      "publisher": "New York, NY : William Morrow",
+      "isbn": "9780062255655",
+      "language": "English"
+    },
+    {
+      "id": "archive-discoveryofsubat00wein_0",
+      "title": "The discovery of subatomic particles",
+      "authors": [
+        "Steven Weinberg"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/discoveryofsubat00wein_0",
+      "cover": "https://archive.org/services/img/discoveryofsubat00wein_0",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2003,
+      "addedAt": "2022-06-21",
+      "publisher": "Cambridge University Press",
+      "isbn": "9780521823517",
+      "language": "English"
+    },
+    {
+      "id": "archive-B-001-000-178",
+      "title": "Elementary Particles and the Laws of Physics. The 1986 Dirac Memorial Lectures",
+      "authors": [
+        "Richard P. Feynman, Steven Weinberg"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/B-001-000-178",
+      "cover": "https://archive.org/services/img/B-001-000-178",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1989,
+      "addedAt": "2022-06-21",
+      "language": "English"
+    },
+    {
+      "id": "archive-gdelescherbach00hofs",
+      "title": "Gödel, Escher, Bach : an eternal golden braid",
+      "authors": [
+        "Hofstadter, Douglas R., 1945-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/gdelescherbach00hofs",
+      "cover": "https://archive.org/services/img/gdelescherbach00hofs",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1980,
+      "addedAt": "2022-06-21",
+      "publisher": "New York : Vintage Books",
+      "isbn": "0394745027",
+      "language": "English"
+    },
+    {
+      "id": "archive-100essentialthin0000barr_p7z6",
+      "title": "100 essential things you didn't know you didn't know about maths and the arts",
+      "authors": [
+        "Barrow, John D., 1952-2020, author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/100essentialthin0000barr_p7z6",
+      "cover": "https://archive.org/services/img/100essentialthin0000barr_p7z6",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2014,
+      "addedAt": "2022-06-21",
+      "publisher": "London : The Bodley Head",
+      "isbn": "9781847922311",
+      "language": "English"
+    },
+    {
+      "id": "archive-infinitebookshor0000barr_d6m2",
+      "title": "The infinite book : a short guide to the boundless, timeless and endless",
+      "authors": [
+        "Barrow, John D., 1952-2020"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/infinitebookshor0000barr_d6m2",
+      "cover": "https://archive.org/services/img/infinitebookshor0000barr_d6m2",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2005,
+      "addedAt": "2022-06-21",
+      "publisher": "London : Vintage",
+      "isbn": "0099443724",
+      "language": "English"
+    },
+    {
+      "id": "archive-beginningofinfin0000deut_u7w8",
+      "title": "The beginning of infinity : explanations that transform the world",
+      "authors": [
+        "Deutsch, David, 1953-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/beginningofinfin0000deut_u7w8",
+      "cover": "https://archive.org/services/img/beginningofinfin0000deut_u7w8",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2011,
+      "addedAt": "2022-06-21",
+      "publisher": "New York : Viking",
+      "isbn": "9780670022755",
+      "language": "English"
+    },
+    {
+      "id": "archive-fabricofreality0000deut",
+      "title": "The fabric of reality",
+      "authors": [
+        "Deutsch, David"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/fabricofreality0000deut",
+      "cover": "https://archive.org/services/img/fabricofreality0000deut",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1998,
+      "addedAt": "2022-06-21",
+      "publisher": "London : Penguin",
+      "isbn": "0140146903",
+      "language": "English"
+    },
+    {
+      "id": "archive-bringbackkingnew0000pilc",
+      "title": "Bring back the king : the new science of de-extinction",
+      "authors": [
+        "Pilcher, Helen, author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/bringbackkingnew0000pilc",
+      "cover": "https://archive.org/services/img/bringbackkingnew0000pilc",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2016,
+      "addedAt": "2022-06-18",
+      "publisher": "London ; New York, NY : Bloomsbury Sigma",
+      "isbn": "9781472912251",
+      "language": "English"
+    },
+    {
+      "id": "archive-dayinlifeofbrain0000gree_m2t7",
+      "title": "A day in the life of the brain : the neuroscience of consciousness from dawn till dusk",
+      "authors": [
+        "Greenfield, Susan, author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/dayinlifeofbrain0000gree_m2t7",
+      "cover": "https://archive.org/services/img/dayinlifeofbrain0000gree_m2t7",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2016,
+      "addedAt": "2022-06-18",
+      "publisher": "[London] : Allen Lane, an imprint of Penguin Books",
+      "isbn": "0241256674",
+      "language": "English"
+    },
+    {
+      "id": "archive-blackholebluesan0000levi",
+      "title": "Black hole blues (and other songs from outer space)",
+      "authors": [
+        "Levin, Janna, author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/blackholebluesan0000levi",
+      "cover": "https://archive.org/services/img/blackholebluesan0000levi",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2016,
+      "addedAt": "2022-06-18",
+      "publisher": "New York : Alfred A. Knopf",
+      "isbn": "9780307958198",
+      "language": "English"
+    },
+    {
+      "id": "archive-empireofthingsre0000unse_v7z7",
+      "title": "The empire of things : regimes of value and material culture",
+      "authors": [],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/empireofthingsre0000unse_v7z7",
+      "cover": "https://archive.org/services/img/empireofthingsre0000unse_v7z7",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2001,
+      "addedAt": "2022-06-18",
+      "publisher": "Santa Fe, N.M. : School of American Research Press",
+      "isbn": "1930618050",
+      "language": "English"
+    },
+    {
+      "id": "archive-timekeepers0000garf_x6o3",
+      "title": "Timekeepers",
+      "authors": [
+        "Garfield, Simon, author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/timekeepers0000garf_x6o3",
+      "cover": "https://archive.org/services/img/timekeepers0000garf_x6o3",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2016,
+      "addedAt": "2022-06-18",
+      "publisher": "Edinburgh : Canongate",
+      "isbn": "9781782113195",
+      "language": "English"
+    },
+    {
+      "id": "archive-riddleoflabyrint0000foxm",
+      "title": "Riddle of the labyrinth : the deciphering of Linear B and the discovery of a lost civilisation",
+      "authors": [
+        "Fox, Margalit, author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/riddleoflabyrint0000foxm",
+      "cover": "https://archive.org/services/img/riddleoflabyrint0000foxm",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2013,
+      "addedAt": "2022-06-15",
+      "publisher": "London : Profile Books",
+      "isbn": "9781781251324",
+      "language": "English"
+    },
+    {
+      "id": "archive-backwashsqueezeo00mcph",
+      "title": "The backwash squeeze & other improbable feats : a newcomer's journey into the world of bridge",
+      "authors": [
+        "McPherson, Edward"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/backwashsqueezeo00mcph",
+      "cover": "https://archive.org/services/img/backwashsqueezeo00mcph",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2007,
+      "addedAt": "2022-01-18",
+      "publisher": "New York : HarperCollins",
+      "isbn": "9780061127649",
+      "language": "English"
+    },
+    {
+      "id": "archive-mysteryofmissing00quin",
+      "title": "The mystery of the missing antimatter",
+      "authors": [
+        "Quinn, Helen R",
+        "Nir, Yossi"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/mysteryofmissing00quin",
+      "cover": "https://archive.org/services/img/mysteryofmissing00quin",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2008,
+      "addedAt": "2021-12-02",
+      "publisher": "Princeton, N.J. ; Woodstock, Oxfordshire [England] : Princeton University Press",
+      "isbn": "9780691133096",
+      "language": "English"
+    },
+    {
+      "id": "archive-betweeninnerspac00barr",
+      "title": "Between inner space and outer space : essays on science, art, and philosophy",
+      "authors": [
+        "Barrow, John D., 1952-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/betweeninnerspac00barr",
+      "cover": "https://archive.org/services/img/betweeninnerspac00barr",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1999,
+      "addedAt": "2021-11-18",
+      "publisher": "Oxford [England] ; New York : Oxford University Press",
+      "isbn": "0198502540",
+      "language": "English"
+    },
+    {
+      "id": "archive-oldmanstoygravit0000zeea",
+      "title": "An old man's toy : gravity at work and play in Einstein's universe",
+      "authors": [
+        "Zee, A"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/oldmanstoygravit0000zeea",
+      "cover": "https://archive.org/services/img/oldmanstoygravit0000zeea",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1989,
+      "addedAt": "2021-11-18",
+      "publisher": "New York : Macmillan",
+      "isbn": "0026334402",
+      "language": "English"
+    },
+    {
+      "id": "archive-unityofforcesinu0001zeea",
+      "title": "Unity of forces in the universe",
+      "authors": [
+        "Zee, A"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/unityofforcesinu0001zeea",
+      "cover": "https://archive.org/services/img/unityofforcesinu0001zeea",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1982,
+      "addedAt": "2021-11-18",
+      "publisher": "Singapore : World Scientific",
+      "isbn": "9971950391",
+      "language": "English"
+    },
+    {
+      "id": "archive-gravitationcosmo00stev_0",
+      "title": "Gravitation and cosmology : principles and applications of the general theory of relativity",
+      "authors": [
+        "Weinberg, Steven, 1933-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/gravitationcosmo00stev_0",
+      "cover": "https://archive.org/services/img/gravitationcosmo00stev_0",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 1972,
+      "addedAt": "2021-11-17",
+      "publisher": "New York : Wiley",
+      "isbn": "0471925675",
+      "language": "English"
+    },
+    {
+      "id": "archive-void0000clos",
+      "title": "The void",
+      "authors": [
+        "Close, F. E"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/void0000clos",
+      "cover": "https://archive.org/services/img/void0000clos",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2007,
+      "addedAt": "2021-11-17",
+      "publisher": "New York : Oxford University Press",
+      "isbn": "9780199225903",
+      "language": "English"
+    },
+    {
+      "id": "archive-luciferslegacyme0000clos",
+      "title": "Lucifer's legacy : the meaning of asymmetry",
+      "authors": [
+        "Close, F. E"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/luciferslegacyme0000clos",
+      "cover": "https://archive.org/services/img/luciferslegacyme0000clos",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2000,
+      "addedAt": "2021-11-17",
+      "publisher": "Oxford ; New York : Oxford University Press",
+      "isbn": "0198503806",
+      "language": "English"
+    },
+    {
+      "id": "archive-antimatter0000clos",
+      "title": "Antimatter",
+      "authors": [
+        "Close, F. E"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/antimatter0000clos",
+      "cover": "https://archive.org/services/img/antimatter0000clos",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2009,
+      "addedAt": "2021-11-17",
+      "publisher": "Oxford ; New York : Oxford University Press",
+      "isbn": "9780199550166",
+      "language": "English"
+    },
+    {
+      "id": "archive-halflifedividedl0000clos",
+      "title": "Half-life : the divided life of Bruno Pontecorvo, physicist or spy",
+      "authors": [
+        "Close, F. E., author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/halflifedividedl0000clos",
+      "cover": "https://archive.org/services/img/halflifedividedl0000clos",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2015,
+      "addedAt": "2021-11-17",
+      "publisher": "New York, NY : Basic Books, a member of the Perseus Books Group",
+      "isbn": "9780465069989",
+      "language": "English"
+    },
+    {
+      "id": "archive-infinitypuzzlequ0000clos",
+      "title": "The infinity puzzle : quantum field theory and the hunt for an orderly universe",
+      "authors": [
+        "Close, F. E"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/infinitypuzzlequ0000clos",
+      "cover": "https://archive.org/services/img/infinitypuzzlequ0000clos",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2011,
+      "addedAt": "2021-11-17",
+      "publisher": "New York : Basic Books",
+      "isbn": "9780465021444",
+      "language": "English"
+    },
+    {
+      "id": "archive-higgsinventiondi0000bagg",
+      "title": "Higgs : the invention and discovery of the 'god particle'",
+      "authors": [
+        "Baggott, J. E"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/higgsinventiondi0000bagg",
+      "cover": "https://archive.org/services/img/higgsinventiondi0000bagg",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2012,
+      "addedAt": "2021-11-17",
+      "publisher": "Oxford : Oxford University Press",
+      "isbn": "0199603499",
+      "language": "English"
+    },
+    {
+      "id": "archive-particleodysseyj0000clos",
+      "title": "The particle odyssey : a journey to the heart of the matter",
+      "authors": [
+        "Close, F. E"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/particleodysseyj0000clos",
+      "cover": "https://archive.org/services/img/particleodysseyj0000clos",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2002,
+      "addedAt": "2021-11-17",
+      "publisher": "Oxford [England] ; New York : Oxford University Press",
+      "isbn": "0198504861",
+      "language": "English"
+    },
+    {
+      "id": "archive-supersymmetrysqu00kane",
+      "title": "Supersymmetry",
+      "authors": [
+        "G. L. Kane"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/supersymmetrysqu00kane",
+      "cover": "https://archive.org/services/img/supersymmetrysqu00kane",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2000,
+      "addedAt": "2021-11-17",
+      "publisher": "Perseus Pub.",
+      "isbn": "9780738202037",
+      "language": "English"
+    },
+    {
+      "id": "archive-neutrinohuntersc0000jaya_k8i0",
+      "title": "The neutrino hunters : the chase for the ghost particle and the secrets of the universe",
+      "authors": [
+        "Jayawardhana, Ray, author"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/neutrinohuntersc0000jaya_k8i0",
+      "cover": "https://archive.org/services/img/neutrinohuntersc0000jaya_k8i0",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2015,
+      "addedAt": "2021-11-17",
+      "publisher": "Richmond : Oneworld",
+      "isbn": "9781780746470",
+      "language": "English"
+    },
+    {
+      "id": "archive-birthoftheoremma0000vill",
+      "title": "Birth of a theorem : a mathematical adventure",
+      "authors": [
+        "Villani, Cédric, 1973-"
+      ],
+      "platform": "internet-archive",
+      "url": "https://archive.org/details/birthoftheoremma0000vill",
+      "cover": "https://archive.org/services/img/birthoftheoremma0000vill",
+      "status": "want-to-read",
+      "shelves": [
+        "Archive Favorites"
+      ],
+      "year": 2015,
+      "addedAt": "2021-11-17",
+      "publisher": "New York : Faber and Faber, Inc. an affiliate of Farrar, Straus and Giroux",
+      "isbn": "9780865477674",
+      "language": "English"
     }
   ]
 }
