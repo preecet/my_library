@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:43:00Z",
+  "updatedAt": "2026-12-18T17:16:00Z",
   "platforms": {
     "perlego": {
       "label": "Perlego",
@@ -2140,7 +2140,9 @@
       "addedAt": "2026-12-02",
       "publisher": "House of Anansi Press",
       "isbn": "9781770892255",
-      "language": "English"
+      "language": "English",
+      "available": false,
+      "availabilityNote": "Unavailable in your region"
     },
     {
       "id": "perlego-5230982",
@@ -3090,7 +3092,9 @@
       "addedAt": "2026-12-02",
       "publisher": "Icon Books",
       "isbn": "9781837731121",
-      "language": "English"
+      "language": "English",
+      "available": false,
+      "availabilityNote": "Unavailable in your region"
     },
     {
       "id": "perlego-4741391",
@@ -3637,10 +3641,11 @@
       ],
       "year": 2014,
       "addedAt": "2026-12-02",
-      "notes": "No longer available on Perlego",
       "publisher": "Bradt Travel Guides",
       "isbn": "9781784771010",
-      "language": "English"
+      "language": "English",
+      "available": false,
+      "availabilityNote": "No longer available"
     },
     {
       "id": "perlego-3513382",
@@ -4270,10 +4275,11 @@
       ],
       "year": 2024,
       "addedAt": "2026-12-02",
-      "notes": "No longer available on Perlego",
       "publisher": "Ideapress Publishing",
       "isbn": "9781646871735",
-      "language": "English"
+      "language": "English",
+      "available": false,
+      "availabilityNote": "No longer available"
     },
     {
       "id": "perlego-3884537",

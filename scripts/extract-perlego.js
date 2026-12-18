@@ -74,9 +74,18 @@
           .filter(Boolean)
       : [];
 
-    // Detect reading status hints if present
+    // Detect reading status & availability hints if present
     let status = 'want-to-read';
+    let available = true;
+    let availabilityNote = '';
     const cardText = card.textContent.toLowerCase();
+    if (cardText.includes('unavailable in your region')) {
+      available = false;
+      availabilityNote = 'Unavailable in your region';
+    } else if (cardText.includes('no longer available')) {
+      available = false;
+      availabilityNote = 'No longer available';
+    }
     if (cardText.includes('continue reading') || /\b[1-9]\d?%\b/.test(cardText)) {
       status = 'reading';
     } else if (cardText.includes('finished') || cardText.includes('100%')) {
@@ -85,7 +94,7 @@
 
     const existing = seen.get(bookId);
     if (!existing) {
-      seen.set(bookId, {
+      const entry = {
         id: `perlego-${bookId}`,
         title,
         authors,
@@ -95,7 +104,12 @@
         status,
         shelves: [defaultShelf],
         addedAt: new Date().toISOString().slice(0, 10),
-      });
+      };
+      if (!available) {
+        entry.available = false;
+        entry.availabilityNote = availabilityNote;
+      }
+      seen.set(bookId, entry);
     } else {
       // Merge richer metadata if a second link for the same book has cover or author
       if (!existing.cover && cover) existing.cover = cover;

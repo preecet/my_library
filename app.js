@@ -139,6 +139,18 @@
       year: raw.year || '',
       addedAt: raw.addedAt || '',
       notes: raw.notes || '',
+      available:
+        raw.available === false ||
+        /no longer available|unavailable/i.test(raw.availabilityNote || raw.notes || '')
+          ? false
+          : true,
+      availabilityNote:
+        raw.availabilityNote ||
+        (/unavailable in your region/i.test(raw.notes || '')
+          ? 'Unavailable in your region'
+          : /no longer available|unavailable/i.test(raw.notes || '')
+            ? 'No longer available'
+            : ''),
     };
   }
 
@@ -360,6 +372,7 @@
           b.shelves.join(' '),
           b.publisher,
           getPlatformMeta(b.platform).label,
+          b.available === false ? `unavailable ${b.availabilityNote}` : '',
         ]
           .join(' ')
           .toLowerCase();
@@ -427,7 +440,7 @@
 
       if (state.view === 'list') {
         const row = document.createElement('article');
-        row.className = 'book-row';
+        row.className = `book-row${book.available === false ? ' is-unavailable' : ''}`;
         row.tabIndex = 0;
 
         const thumb = document.createElement('div');
@@ -462,6 +475,13 @@
         status.textContent = statusLabel;
         meta.appendChild(status);
 
+        if (book.available === false) {
+          const unavail = document.createElement('span');
+          unavail.className = 'unavailable-pill';
+          unavail.textContent = book.availabilityNote || 'Unavailable';
+          meta.appendChild(unavail);
+        }
+
         for (const shelf of book.shelves.slice(0, 3)) {
           const tag = document.createElement('span');
           tag.className = 'shelf-tag';
@@ -495,7 +515,7 @@
         frag.appendChild(row);
       } else {
         const card = document.createElement('article');
-        card.className = 'book-card';
+        card.className = `book-card${book.available === false ? ' is-unavailable' : ''}`;
         card.tabIndex = 0;
 
         const coverWrap = document.createElement('div');
@@ -507,6 +527,14 @@
         pBadge.textContent = pMeta.label;
         pBadge.style.borderLeft = `3px solid ${pMeta.color}`;
         coverWrap.appendChild(pBadge);
+
+        if (book.available === false) {
+          const uBadge = document.createElement('span');
+          uBadge.className = 'cover-unavailable-badge';
+          uBadge.textContent = book.availabilityNote || 'Unavailable';
+          uBadge.title = book.availabilityNote || 'No longer available';
+          coverWrap.appendChild(uBadge);
+        }
 
         const body = document.createElement('div');
         body.className = 'book-body';
@@ -574,6 +602,13 @@
     sChip.className = `status-pill status-${book.status}`;
     sChip.textContent = statusLabel;
     els.modalBadges.appendChild(sChip);
+
+    if (book.available === false) {
+      const uChip = document.createElement('span');
+      uChip.className = 'unavailable-pill';
+      uChip.textContent = book.availabilityNote || 'Unavailable';
+      els.modalBadges.appendChild(uChip);
+    }
 
     els.modalTitle.textContent = book.title;
     els.modalAuthors.textContent = book.authors.length ? `by ${book.authors.join(', ')}` : '';
@@ -732,8 +767,10 @@
           map.set(key, {
             ...existing,
             ...b,
-            // Preserve existing reading status & verified cover when merging from RIS
+            // Preserve existing reading status, availability, & verified cover when merging from RIS
             status: isRis ? existing.status : b.status || existing.status,
+            available: isRis ? existing.available : b.available,
+            availabilityNote: isRis ? existing.availabilityNote : b.availabilityNote || existing.availabilityNote,
             cover: existing.cover || b.cover,
             shelves: Array.from(new Set([...(existing.shelves || []), ...(b.shelves || [])])),
           });
