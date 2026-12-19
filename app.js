@@ -6,6 +6,7 @@
     everand: { label: 'Everand', color: '#1e7b85', baseUrl: 'https://www.everand.com' },
     'internet-archive': { label: 'Internet Archive', color: '#4b5563', baseUrl: 'https://archive.org' },
     kindle: { label: 'Kindle', color: '#d97706', baseUrl: 'https://read.amazon.co.uk' },
+    physical: { label: 'Physical', color: '#2f6f4e' },
   };
 
   const STATUS_LABELS = {
