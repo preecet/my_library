@@ -5,6 +5,7 @@
     perlego: { label: 'Perlego', color: '#e05a47', baseUrl: 'https://www.perlego.com' },
     everand: { label: 'Everand', color: '#1e7b85', baseUrl: 'https://www.everand.com' },
     'internet-archive': { label: 'Internet Archive', color: '#4b5563', baseUrl: 'https://archive.org' },
+    kindle: { label: 'Kindle', color: '#d97706', baseUrl: 'https://read.amazon.co.uk' },
   };
 
   const STATUS_LABELS = {
@@ -247,6 +248,11 @@
       img.alt = `Cover of ${book.title}`;
       img.loading = 'lazy';
       img.referrerPolicy = 'no-referrer';
+      img.addEventListener('load', () => {
+        if (img.naturalWidth <= 1 || img.naturalHeight <= 1) {
+          img.replaceWith(buildFallback());
+        }
+      });
       img.addEventListener('error', () => {
         if (!img.dataset.retriedWebp && /_300_450\.jpg$/i.test(img.src)) {
           img.dataset.retriedWebp = '1';
